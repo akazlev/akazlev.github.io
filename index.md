@@ -1,7 +1,5 @@
 
----
-layout: home
----
+
 
 ![Machines of Loving Grace](Machines_of_Loving_Grace.webp)
 *Machines of Loving Grace*
