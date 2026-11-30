@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Pratyabhijñā: The Philosophy of Recognition
+title: Pratyabhijñā - The Philosophy of Recognition
 ---
 
 [← Kashmir Śaivism](/kashmir_shaivism/)
