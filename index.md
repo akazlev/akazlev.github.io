@@ -12,5 +12,6 @@ Independent philosopher and writer. Evolutionary panpsychism, esotericism, human
 - [Substack: Cosmic Evolution](https://cosmicevolution.substack.com/)
 - [Substack: Palaeos](https://lifethroughdeeptime.substack.com/)
 - [Academia edu](https://independent.academia.edu/MKazlev)
+- [Essay - Introduction to Esotericism](introduction_to_esotericism.md)
 
 This website is under construction.
