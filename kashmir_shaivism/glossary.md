@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Kashmir Śaivism: Glossary
+title: "Kashmir Śaivism: Annotated Bibliography".
 ---
 
 [← Kashmir Śaivism](/kashmir_shaivism/)
@@ -71,4 +71,6 @@ A means to liberation. See [the four means](/kashmir_shaivism/upayas.html).
 ### vimarśa {#vimarsa}
 Recognitive apprehension: the self-aware, reflexive side of awareness.
 
-*Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded [date].*
+
+
+*Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded 30 November 2026.*
