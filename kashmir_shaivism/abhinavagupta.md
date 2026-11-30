@@ -26,4 +26,4 @@ His achievement was to bring Kaula tantric practice and the Pratyabhijñā philo
 
 See the [bibliography](/kashmir_shaivism/bibliography.html), and the [four means](/kashmir_shaivism/upayas.html) for his teaching on practice.
 
-*Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded [date].*
+*Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded 30 November 2026.*
