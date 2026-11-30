@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Kashmir Śaivism: Annotated Bibliography".
+title: Kashmir Śaivism – Glossary
 ---
 
 [← Kashmir Śaivism](/kashmir_shaivism/)
