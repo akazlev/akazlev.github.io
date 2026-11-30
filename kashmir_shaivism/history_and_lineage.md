@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Kashmir Śaivism: History and Lineage
+title: Kashmir Śaivism - History and Lineage
 ---
 
 [← Kashmir Śaivism](/kashmir_shaivism/)
