@@ -13,12 +13,13 @@ Because this is such a large project, it will likely be a while before all the p
 
 ### Current contents
 
-- [Introduction to Esotericism](introduction_to_esotericism.md)
-- [Neoplatonism](neoplatonism/index.md)
-- [Kashmir Shaivism](kashmir_shaivism.md)
+- [Introduction to Esotericism](introduction_to_esotericism.md) - short general intro essay 
+- [Neoplatonism](/neoplatonism/) – Plotinus to Proclus, and the later tradition
+- [Kashmir Shaivism](/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
+- [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
 
 More to be added...
 
 
 *Page by M Alan Kazlev;
-uploaded 30 November 2026*
+uploaded 30 November 2026, last modified 1 December*
