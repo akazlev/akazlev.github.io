@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Spanda: The Doctrine of Vibration
+title: Spanda - The Doctrine of Vibration
 ---
 
 [← Kashmir Śaivism](/kashmir_shaivism/)
