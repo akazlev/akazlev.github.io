@@ -1,4 +1,13 @@
 <footer class="site-footer">
+  <div class="wrapper">
+    {% unless page.url == '/' %}
+    <p style="text-align:center;"><a href="/">← Back to home</a></p>
+    {% endunless %}
+    {% assign parts = page.url | split: '/' %}
+    {% if parts.size > 2 %}
+    <p style="text-align:center;"><a href="/{{ parts[1] }}/">← Back to {{ parts[1] | replace: '_', ' ' | capitalize }}</a></p>
+    {% endif %}
+  </div>
   <div class="wrapper" style="display:flex; justify-content:space-between; gap:2em; flex-wrap:wrap;">
     <p>Original text licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
     <p style="max-width:45%; text-align:right;">{{ site.description }}</p>
