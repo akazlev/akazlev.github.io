@@ -7,4 +7,7 @@
 - [The four means (upāyas)](/kashmir_shaivism/upayas.html)
 - [Glossary](/kashmir_shaivism/glossary.html)
 - [Annotated bibliography](/kashmir_shaivism/bibliography.html)
+
+
   
+*Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded 30 November 2026.*
