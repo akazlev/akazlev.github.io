@@ -17,6 +17,8 @@ Because this is such a large project, it will likely be a while before all the p
 - [Neoplatonism](/neoplatonism/) – Plotinus to Proclus, and the later tradition
 - [Kashmir Shaivism](/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
 - [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
+- [Kabbalah](/kabbalah/) – the Zohar, Luria, and the Christian and Hermetic traditions
+- [Authors](/authors/) – contributors to Kheper.net
 
 More to be added...
 
