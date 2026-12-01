@@ -29,4 +29,4 @@ The task of the bodhisattva who says "My great vow is to save all beings" (that 
 
 [^early]: The original text reads "Theravadins/Hinayanists". "Hinayana" ("lesser vehicle") is a term used by Mahayana writers of the schools they criticised, and is now avoided. See [Theravada Buddhism](/buddhism/theravada.html).
 
-*Restored from Kheper.net, first uploaded 4 November 1998. The Kheper.net page names Evgeny Torchinov as author and links to his home page. The last paragraph, with its comparison to Kabbalah, appeared on the Kheper.net page. Markdown and formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev. Added 1 December 2026.*
+*Restored from Kheper.net, first uploaded 4 November 1998. The Kheper.net page names Evgeny Torchinov as author and links to his home page. Markdown and formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev. Added 1 December 2026.*
