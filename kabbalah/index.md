@@ -5,7 +5,7 @@ title: Kabbalah
 
 *This section is under construction. The pages marked "restored" were first written for Kheper.net between 1998 and 2001. The others are new.*
 
-![The Tree of Life according to the Ari, Rabbi Isaac Luria](/assets/kabbalah/ari-tree.gif)
+![The Tree of Life according to the Ari, Rabbi Isaac Luria](/kabbalah/ari-tree.gif)
 
 *The Tree of Life according to the Ari, Rabbi Isaac Luria. Diagram © Dr. Bryan Griffith Dobbs 1999; used here with attribution, as it appeared on the original Kheper.net.*
 
