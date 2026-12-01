@@ -5,7 +5,7 @@ title: Arvan Harvat
 
 Arvan Harvat is the pen name of a writer who contributed to Kheper.net. His real name is not given.
 
-This page is a placeholder, to be completed when his contributions are restored.
+His essay [Dreaming another dimension](/buddhism/dreaming.html), a reply to a question about illusion and dreams in Buddhism, was first posted to the Psychosynthesis mailing list in August 1999. This page is to be completed when more of his contributions are restored.
 
 ## Notes
 

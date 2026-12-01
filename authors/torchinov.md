@@ -32,6 +32,14 @@ Torchinov also took an interest in Jewish mysticism. In the late 1990s he took p
 
 The page on [tikkun](/kabbalah/tikkun.html) also quotes a short passage of his on the Lurianic process of redemption.
 
+## Interest in Buddhism
+
+His own field was Buddhism, and Kheper.net carried three of his pieces, with his copyright credit:
+
+- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html), from Theravada to Tathagatagarbha
+- [The Yogacara school of the Mahayana Buddhist philosophy: trends and subdivisions](/buddhism/yogacara_torchinov.html), a paper read at the Second International Academic Conference on Xuanzang Studies (Tongchuan, China, March 1999)
+- [The Buddha nature](/buddhism/buddha_nature.html)
+
 ## Legacy
 
 A website in Russian, torchinov.com, preserves his scholarly legacy, and a conference in his name (the "Torchinov Readings") has been held at St Petersburg State University. A Russian paper by Roman Svetlov, *The Scientific Legacy of Evgeny Torchinov and His Typology of Religions* (published ten years after his death), discusses his life and methods.
