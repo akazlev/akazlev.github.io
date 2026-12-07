@@ -21,6 +21,7 @@ Because this is such a large project, it will likely be a while before all the p
 - [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature, and essays by Evgeny Torchinov and Arvan Harvat
 - [Tibetan Buddhism](/tibetan_buddhism/) – history, Vajrayana, the four orders, Dzogchen and Mahamudra, the bardo
 - [Far Eastern Buddhism](/far_eastern_buddhism/) – China, Korea and Japan: Tiantai, Huayan, Chan and Zen, Pure Land
+- [Maximal Metaphysics](/metaphysics/) – the Big Picture in four parts, with the Notation for a Maximal Metaphysics (new, draft)
 - [Authors](/authors/) – contributors to Kheper.net
 
 More to be added...
