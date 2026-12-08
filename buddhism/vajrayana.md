@@ -33,4 +33,4 @@ Buddhism came to Tibet from the seventh century, and the first monastery, Samye,
 
 ## Notes
 
-*New page. This is a short overview. For more, see the section on [Tibetan Buddhism](/tibetan_buddhism/), especially [Vajrayana: the tantric path](/tibetan_buddhism/vajrayana.html). Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*
+*New page. This is a short overview. For more, see the section on [Tibetan Buddhism](/buddhism/vajrayana/), especially [Vajrayana: the tantric path](/buddhism/vajrayana/vajrayana.html). Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*

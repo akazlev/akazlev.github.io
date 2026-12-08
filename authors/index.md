@@ -16,7 +16,7 @@ Kheper.net carried work by writers other than its editor, M Alan Kazlev, among t
 
 ## Scholars quoted from the Donmeh West list
 
-The Kabbalah pages also draw on posts by two scholars who took part in the Donmeh West discussions: Pinchas Giller, on the difficulty of translating the Zohar, and Avraham Elqayam, on Nathan of Gaza and the Lurianic tzimtzum. They have no pages of their own here; see [the Zohar](/kabbalah/zohar.html) and [the tzimtzum](/kabbalah/tzimtzum_torchinov.html).
+The Kabbalah pages also draw on posts by two scholars who took part in the Donmeh West discussions: Pinchas Giller, on the difficulty of translating the Zohar, and Avraham Elqayam, on Nathan of Gaza and the Lurianic tzimtzum. They have no pages of their own here; see [the Zohar](/jewish_mysticism/kabbalah/zohar.html) and [the tzimtzum](/jewish_mysticism/kabbalah/tzimtzum_torchinov.html).
 
 ## Copyright
 

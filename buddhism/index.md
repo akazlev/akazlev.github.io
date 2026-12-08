@@ -7,7 +7,7 @@ title: Buddhism
 
 Buddhism is the tradition that goes back to Siddhartha Gautama, the Buddha ("the awakened one"), who taught in the Ganges plain of northern India around the fifth century BCE. It teaches that suffering arises from craving and ignorance, and that it can be ended by a path of ethical conduct, meditation and insight. In the two and a half thousand years since, it has divided into three broad streams: the Theravada of Sri Lanka and Southeast Asia, the Mahayana of China, Korea, Japan and Vietnam, and the Vajrayana of Tibet and the Himalayas.
 
-Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of their own: [Tibetan Buddhism](/tibetan_buddhism/) and [Far Eastern Buddhism](/far_eastern_buddhism/). This section covers the common ground, the Indian schools and the doctrines that run through all of them.
+Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of their own: [Tibetan Buddhism](/buddhism/vajrayana/) and [Far Eastern Buddhism](/buddhism/far_eastern/). This section covers the common ground, the Indian schools and the doctrines that run through all of them.
 
 ## Contents
 
@@ -32,7 +32,7 @@ Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of the
 
 **The Vajrayana**
 
-- [Vajrayana (Tibetan Buddhism)](/buddhism/vajrayana.html) – new, short overview; see the [Tibetan Buddhism](/tibetan_buddhism/) section for more
+- [Vajrayana (Tibetan Buddhism)](/buddhism/vajrayana.html) – new, short overview; see the [Tibetan Buddhism](/buddhism/vajrayana/) section for more
 
 **Buddhism compared and applied**
 
@@ -46,7 +46,7 @@ Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of the
 
 Some of these pages are essays by other writers, and each carries its author's copyright. The writers have pages of their own: [Authors](/authors/).
 
-Related pages: [Tibetan Buddhism](/tibetan_buddhism/), [Far Eastern Buddhism](/far_eastern_buddhism/), [Kabbalah](/kabbalah/), [Neoplatonism](/neoplatonism/).
+Related pages: [Tibetan Buddhism](/buddhism/vajrayana/), [Far Eastern Buddhism](/buddhism/far_eastern/), [Kabbalah](/jewish_mysticism/kabbalah/), [Neoplatonism](/western_esotericism/neoplatonism/).
 
 ## Notes
 

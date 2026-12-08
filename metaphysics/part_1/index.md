@@ -17,14 +17,14 @@ Version 3.1 · 6 December 2026
 
 ## Contents
 
-- [1. Purpose and methodological introduction](/metaphysics/purpose_and_methodological_introduction.html)
-- [1.3 Metaphysical synthesis and some spiritual teachings](/metaphysics/metaphysical_synthesis.html)
-- [2. Minimal metaphysics](/metaphysics/minimal_metaphysics.html)
-- [3. Maximal Metaphysics](/metaphysics/maximal_metaphysics.html)
-- [3.2 Different ways of knowing](/metaphysics/ways_of_knowing.html)
-- [3.3 Four directions of manifestation - Involution, Emanation, Prakriti, and Evolution](/metaphysics/directions_of_manifestation.html)
-- [3.5 Maximal Metaphysics - a cosmic diagram](/metaphysics/three_diagrams.html)
-- [3.10 The four degrees of Reality](/metaphysics/maximal_metaphysics_2.html)
+- [1. Purpose and methodological introduction](/metaphysics/philosophy/purpose_and_methodological_introduction.html)
+- [1.3 Metaphysical synthesis and some spiritual teachings](/metaphysics/philosophy/metaphysical_synthesis.html)
+- [2. Minimal metaphysics](/metaphysics/minimal/minimal_metaphysics.html)
+- [3. Maximal Metaphysics](/metaphysics/maximal/maximal_metaphysics.html)
+- [3.2 Different ways of knowing](/metaphysics/philosophy/ways_of_knowing.html)
+- [3.3 Four directions of manifestation - Involution, Emanation, Prakriti, and Evolution](/metaphysics/maximal/directions_of_manifestation.html)
+- [3.5 Maximal Metaphysics - a cosmic diagram](/metaphysics/maximal/three_diagrams.html)
+- [3.10 The four degrees of Reality](/metaphysics/maximal/maximal_metaphysics_2.html)
 - [4. The Coordinate System](/metaphysics/coordinates.html)
 - [4.2 Shiva–Shakti, Atma–Maya, Purusha–Prakriti.](/metaphysics/self-unniverse_pairs.html)
 - [4.3 Universal, Cosmic, and Individual](/metaphysics/universal-cosmic-individual.html)

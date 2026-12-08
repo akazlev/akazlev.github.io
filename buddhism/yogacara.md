@@ -37,7 +37,7 @@ The Yogacara metaphysic, formulated in India, was developed further in China. Th
 
 In Chinese, because of Mencian Confucian and Zhuangzi Daoist preconceptions, it came to mean "Buddha nature", an ontological reality or essence, like the Vedantic Atman.[^lai] The alaya-vijnana then came to be seen as a lower or impure level of consciousness, the "tainted consciousness" (*shi*), relative to the tathagatagarbha, the innately pure Absolute Buddha Mind (*xin*) or Buddha nature. The tathagatagarbha, or Mind, thus became a "ninth consciousness", an original principle above the other eight. This idea of the superiority of Mind (*xin*) over consciousness (*shi*) was used by the Mind-Only schools of Huayan and Chan to claim superiority over the consciousness-only school of Weishi (Chinese Yogacara).
 
-In all this we see the development of an emanationist cosmology more like that of [Neoplatonism](/neoplatonism/) or Kashmir Shaivism than original Yogacara. But the anti-metaphysical emphasis of even the most elaborate Buddhist schools prevented this modified Yogacara from ever becoming as sophisticated as those other two systems.
+In all this we see the development of an emanationist cosmology more like that of [Neoplatonism](/western_esotericism/neoplatonism/) or Kashmir Shaivism than original Yogacara. But the anti-metaphysical emphasis of even the most elaborate Buddhist schools prevented this modified Yogacara from ever becoming as sophisticated as those other two systems.
 
 ## Vijnanavada and the West
 

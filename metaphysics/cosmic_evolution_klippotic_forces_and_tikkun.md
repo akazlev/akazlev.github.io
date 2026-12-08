@@ -524,7 +524,7 @@ This unifies Kashmir Shaivism, Neoplatonism, Aurobindonian Supramental descent, 
 ## Related pages on this site
 
 - [Klippotic zone](/cosmology/klippotic_zone.html)
-- [Kabbalah](/kabbalah/)
+- [Kabbalah](/jewish_mysticism/kabbalah/)
 
 ## Notes
 
