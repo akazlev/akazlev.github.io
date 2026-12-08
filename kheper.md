@@ -34,13 +34,8 @@ Because this is such a large project, it will likely be a while before all the p
 - [Islamic esotericism](/islamic_esotericism/) – Sufism, Suhrawardi, Corbin, Ismailism
 - [The Perennial Philosophy](/perennial_philosophy/) – and the Traditionalist school
 - [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
-
-**Asia**
-
 - [India](/india/) – Kashmir Shaivism, Advaita, Samkhya, Tantra, the chakras, the gurus, Radhasoami, Meher Baba
-- [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature
-- [Tibetan Buddhism](/buddhism/vajrayana/) – history, Vajrayana, the four orders, Dzogchen and Mahamudra, the bardo
-- [Far Eastern Buddhism](/buddhism/far_eastern/) – China, Korea and Japan: Tiantai, Huayan, Chan and Zen, Pure Land
+- [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature 
 - [The Far East](/far_east/) – Taoism, the I Ching, Chinese philosophy
 
 **The future**
