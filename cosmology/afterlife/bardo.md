@@ -2,6 +2,7 @@
 layout: page
 title: "20.6 Buddhism - Mechanics of Karma - Transition Between Realms"
 redirect_from:
+  - /metaphysics/afterlife/bardo.html
   - /metaphysics/bardo.html
 ---
 

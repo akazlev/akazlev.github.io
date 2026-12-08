@@ -14,4 +14,5 @@ title: The microcosm
 
 **See also:**
 
+- [Afterlife: the after-death states (in cosmology)](/cosmology/afterlife/)
 - [Spiritual transformation in all traditions](/transformation/)

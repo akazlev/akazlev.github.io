@@ -56,3 +56,4 @@ Mental becomes Noetic, Psychic becomes Pathic, and Nervous becomes Orectic; Phys
 - [Orectic (Big Picture Metaphysics)](/cosmology/orectic/)
 - [Overmind (Big Picture Metaphysics)](/cosmology/overmind/)
 - [17. The Subtle Physical](/cosmology/subtle_physical_big_picture.html)
+- [Afterlife](/cosmology/afterlife/): after-death states in the different traditions (see also [the microcosm](/microcosm/))

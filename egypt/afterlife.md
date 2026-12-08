@@ -46,7 +46,7 @@ The dead person, whose parts are the ka, ba, akh and the rest (see [the Egyptian
 
 **See also:**
 
-- [Ancient Egyptian afterlife](/metaphysics/afterlife/)
+- [Ancient Egyptian afterlife](/cosmology/afterlife/egyptian.html)
 
 ## Notes
 

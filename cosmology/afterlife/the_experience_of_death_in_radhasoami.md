@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "20.6 The experience of death in Radhasoami"
+redirect_from:
+  - /metaphysics/afterlife/the_experience_of_death_in_radhasoami.html
 ---
 
 The following is based on Google Gemini search summary (27 July 2026). More on Radhasoami later.

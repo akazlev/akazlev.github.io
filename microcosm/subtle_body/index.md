@@ -180,3 +180,7 @@ The teachings compared on the original overview page:
 ## Notes
 
 *By M Alan Kazlev. Reproduced from Kheper.net, where it was first uploaded on 19 July 1998; this edition has been substantially revised and was last modified on 4 December 2026. Typographical errors have been corrected, including the spelling of Steiner's first name. The closing overview section is the separate Kheper "Subtle Bodies" page, first uploaded on 6 December 1998. Images and the Kheper navigation panels were not supplied. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*
+
+**See also:**
+
+- [Afterlife: the after-death states (in cosmology)](/cosmology/afterlife/)
