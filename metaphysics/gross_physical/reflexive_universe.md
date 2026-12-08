@@ -80,7 +80,7 @@ The degrees of freedom principle is a different layer to consciousness scales wi
 
 As with Edward Haskell (see following chapter), Arthur M. Young presents a cosmic evolution model like my five domain paradigm, albeit differing in details.
 
-Perhaps Domain A applies to IV Matter only, the previous three stages being earlier and less involute domains. This also matches Chaisson's model, although Rocky planets apparently have more information density than stars as shown in table xxx.
+Perhaps Domain A applies to IV Matter only, the previous three stages being earlier and less involute domains. This also matches Chaisson's model, although Rocky planets apparently have more information density than stars.
 
 ## Notes
 
