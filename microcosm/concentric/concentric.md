@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "11. Inner consciousness"
+title: "Inner consciousness"
 redirect_from:
   - /metaphysics/concentric/concentric.html
 ---
 
-## 11.1 The Concentric Axis
+## The Concentric Axis
 
 In addition to the "vertical" series of being, associated here with prakritic density grades, Sri Aurobindo also has a "concentric" series of psychic being (divine soul, which may or may not be equivalent to the Neoplatonic equivalent), purusha (inmost self, distinct from, evening influenced by, Samkhya), inner prakriti, and outer prakriti.
 
@@ -13,7 +13,7 @@ This constitutes an unusual interpretation of both purusha and prakriti. Instead
 
 I originally called this the Z axis Inward/outward, or inner consciousness, but renamed it H (capital Eta) from Greek Entos / "within". It represents the inward, concentric depth of the individual sentient being. Claude however uses an alternative approach, using the calligraphic letter ℬ. The letter β is from *bathys*, "deep", as in depth psychology and Heraclitus B45. Here depth means inwardness, not downwardness.
 
-## 11.2. Mandukya Upanishad
+## Mandukya Upanishad
 
 The Mandukya Upanishad is a late Upanishad that maps the human experience into four states (Avasthas) of consciousness. It teaches that the true Self (Atman) transcends everyday experience, with the first three states representing changing reality and the fourth representing our ultimate, unchanging divine nature.
 
@@ -75,7 +75,7 @@ From there they were incorporated into popular Vedanta/Yoga psychology, and fina
 
 The three bodies represent Okhemas, however they are on the inward axis and hence perpendicular to the prakritic density axis.
 
-## 11.3 Aurobindo Integral Psychology
+## Aurobindo Integral Psychology
 
 Aurobindo’s work is revolutionary in so many ways. One of these is that he is the first to specifically distinguish, in several of his letters to disciples - the distinction between the standard vertical or prakritic series of planes of existence, an inward or concentric series. This latter is described as follows:
 
@@ -89,7 +89,7 @@ Aurobindo’s work is revolutionary in so many ways. One of these is that he is 
 
 In contrast to Samkhya, purushas are not transcendent but evolutionary, and the distinction between purusha and prakriti is more of a gradation than a duality.
 
-## 11.4 Barbara Brennan four dimensions of the human energy field
+## Barbara Brennan four dimensions of the human energy field
 
 Finally, I’ve mentioned the energy healer **Barbara Brennan** a few times, as she provides one of the most comprehensive and detailed accounts of the subtle body to date, an improvement even on earlier Theosophical (e.g. Leadbeater, who seems to be the main inspiration) and New Age authors. Her healing system focuses on what she calls the Human Energy Field (HEF) - although the term is rather anthropocentric, it would be better to say Biological Energy Field, or Life Energy Field - and centers on understanding and working with the HEF. This has four interconnected dimensions, the physical, aura, Hara, and Core Star.
 
@@ -103,11 +103,11 @@ Finally, I’ve mentioned the energy healer **Barbara Brennan** a few times, as 
 
 As with the Mandukya Upanishad, the first two dimensions also follow the prakritic density gradation of Gross to Subtle. Only Aurobindo emphasises that the Outer Being includes physical, vital, and mental.
 
-## 11.5 Synthesis 
+## Synthesis 
 
 I’ve used three data points here, the Mandukya Upanishad, Sri Aurobindo’s Integral Psychology, and Barbara Brennan's four dimensions of the human energy field (which should really be called the Sentient Energy Field). Putting this all together, and allowing that these are all different systems with different purposes and origins, gives the following “concentric” (outer-inner) series:
 
-### 3.3 The concentric series ℬ
+### The concentric series ℬ
 The letter β is from *bathys*, "deep", as in depth psychology and Heraclitus B45. Depth means inwardness, not downwardness.
 
 In order of inwardness:

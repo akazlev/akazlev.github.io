@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "4.2 Shiva–Shakti, Atma–Maya, Purusha–Prakriti."
+title: "Shiva–Shakti, Atma–Maya, Purusha–Prakriti."
 redirect_from:
   - /metaphysics/self-unniverse_pairs.html
 ---

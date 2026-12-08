@@ -34,9 +34,9 @@ This section treats him as a figure in the history of Indian and Sufi religion. 
 
 **See also:**
 
-- [21.5 Meher Baba](/transformation/meher_baba.html)
-- [21.9 Meher Baba - The Dangers and Traps of the Fourth Plane](/transformation/meher_baba_fourth_plane.html)
-- [6.6 Addendum - Meher Baba](/metaphysics/addendum_meher_baba.html)
+- [Meher Baba](/transformation/meher_baba.html)
+- [Meher Baba - The Dangers and Traps of the Fourth Plane](/transformation/meher_baba_fourth_plane.html)
+- [Addendum - Meher Baba](/transformation/addendum_meher_baba.html)
 - [Spiritual transformation in all traditions](/transformation/)
 
 ## Notes

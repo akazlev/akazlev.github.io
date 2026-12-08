@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "15.1 Gross physical (Hylic)"
+title: "Gross physical (Hylic)"
 redirect_from:
+  - /metaphysics/gross_physical/hylic.html
   - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/gross_physical_hylic.html
 ---
 

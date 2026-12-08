@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "20.6 The experience of death in Radhasoami"
+title: "The experience of death in Radhasoami"
 redirect_from:
   - /metaphysics/afterlife/the_experience_of_death_in_radhasoami.html
 ---

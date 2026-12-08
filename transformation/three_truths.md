@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.1 The Three Truths"
+title: "The Three Truths"
 redirect_from:
   - /metaphysics/enlightenment/three_truths.html
   - /metaphysics/spiritual_enlightenment_p4/the_three_truths.html

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "3.10 The four degrees of Reality"
+title: "The four degrees of Reality"
 redirect_from:
   - /metaphysics/maximal_metaphysics_2.html
 ---
@@ -21,7 +21,7 @@ Kashmir Shaivism focuses on the first two, especially the second.
 
 Sri Aurobindo's Supramentalisation is about the reverse of the last mentioned. This is the hardest to achieve.
 
-## 3.11 Simplest maximal metaphysics to provide the metaphysical foundation
+## Simplest maximal metaphysics to provide the metaphysical foundation
 
 The following table, slightly modified, was drawn up by me (on 22 August 2026, for the *Meet Your Inner Cast* book on typology but is too advanced for a non-technical book, so I’ve included it here. It combines Kashmir Shaivism, Aurobindo Evolutionary Vedanta, my occult cosmology inspired by Theon, and the distinction and interaction between vertical chakras (primary axis of the subtle physical) and horizontal tetra-polar elements which result in the psychological types on the supra-material level.
 
@@ -163,7 +163,7 @@ Causation proceeds downwards:
 
 Fig. 3-4. Stages of manifestation. This diagram includes material from Kashmir Shaivism, Sri Aurobindo, and various other sources.
 
-## 3.12 An expanded big picture metaphysics - My newest universal explanation 
+## An expanded big picture metaphysics - My newest universal explanation 
 
 For me, α (shown in fig. 3-3) is not only the fundamental epistemic datum but also a fundamental starting point of any big picture synthesis.
 
@@ -249,7 +249,7 @@ The four options here are
 
 - Divinise world (Supramental)
 
-## 3.13 Five dimensions of realisation
+## Five dimensions of realisation
 
 **Yoga + Faculty of being that is transmuted**
 

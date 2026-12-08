@@ -1,11 +1,13 @@
 ---
 layout: page
-title: "16. Spiritual enlightenment"
+title: "Spiritual enlightenment"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment.html
 ---
 
 *Claude this chapter needs updating along the lines of the others.*
 
-## 16.1 The Gnostic or Epistemic Index 
+## The Gnostic or Epistemic Index 
 
 Knowledge in this system is not a static representation but an enactive participation. The degree of knowing is carried by m<sub>2</sub> (vidyā, limited knowing), a component of σ. The Gnostic Index survives only as a name for four bands of m<sub>2</sub>, so no separate operator is needed.
 
@@ -27,7 +29,7 @@ The Gnostic Index is different from Claude and my first person accounts describe
 
 buddhism/theravada/jhanas.html
 
-## 16.2 Meditative States (Jhanas) and the Heavens
+## Meditative States (Jhanas) and the Heavens
 
 The Form and Formless realms are not just physical places; they are the exact cosmic manifestations of advanced meditative states called **Jhanas**.
 
@@ -64,7 +66,7 @@ Interestingly, Jhanas are inner states, corresponding to ℬ_kāraṇa, but this
 
 indian/realisation.md
 
-## 16.3 Types of Realisation 
+## Types of Realisation 
 
 There are a number of types of Realisation, and often advocates of one type can’t understand or incorporate the others. Adi Da as we’ve seen didn't understand Aurobindo or the concept of Supramentalisation. Aurobindo and the Mother (Mirra) told their disciples not to visit Ramana (whose Ashram was nearby), much to Ramana’s bemusement when it was related to him (perhaps by an Aurobindo disciple who broke the rule). Kashmir Shaivism is perhaps closer to Aurobindo than Advaita (both affirm reality of the world) but still different to both. Vivekananda attempted a synthesis with his four yogas but these are still too limited.
 

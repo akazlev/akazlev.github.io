@@ -1,6 +1,8 @@
 ---
 layout: page
-title: "6.6 Addendum - Meher Baba"
+title: "Addendum - Meher Baba"
+redirect_from:
+  - /metaphysics/addendum_meher_baba.html
 ---
 
 This was added after writing the above, when I considered how to incorporate Meher Baba’s teachings.

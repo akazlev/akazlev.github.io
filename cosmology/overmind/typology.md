@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "22.2 A typology of henadic deities"
+title: "A typology of henadic deities"
 redirect_from:
   - /metaphysics/cosmology/overmind/typology.html
 ---
@@ -267,7 +267,7 @@ This may also refer to heaven states, e.g. Paul the Apostle’s reference of bei
 
 Because of Henadic seria, it's generally not possible to directly place higher entities. Lower entities can be more easily identified as they're anchored in the klippotic zones.
 
-## 22.4 Two types of emanation
+## Two types of emanation
 
 It seems here that there are two distinct types of emanation; I refer to these as hypostatic emanation and instantiational emanation.
 

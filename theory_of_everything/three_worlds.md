@@ -24,7 +24,7 @@ Just as with subjective consciousness, so the intersubjective dimension includes
 
 **See also:**
 
-- [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
+- [The Reflexive Universe](/cosmology/gross_physical/reflexive_universe.html)
 
 ## Notes
 

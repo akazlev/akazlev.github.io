@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.8 Between Avidya and enlightenment - the intermediate zone"
+title: "Between Avidya and enlightenment - the intermediate zone"
 redirect_from:
   - /metaphysics/enlightenment/intermediate_zone.html
   - /metaphysics/spiritual_enlightenment_p4/between_avidya_and_enlightenment_the.html

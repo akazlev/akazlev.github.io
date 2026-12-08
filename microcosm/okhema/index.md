@@ -8,7 +8,7 @@ redirect_from:
 
 Pages in this section:
 
-- [10.3 The five koshas](/microcosm/okhema/koshas.html)
+- [The five koshas](/microcosm/okhema/koshas.html)
 
 **See also:**
 

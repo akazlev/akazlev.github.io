@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "15.6 Superintelligence and Superconsciousness"
+title: "Superintelligence and Superconsciousness"
 redirect_from:
+  - /metaphysics/gross_physical/superintelligence.html
   - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/superintelligence_and_superconsciousness.html
 ---
 

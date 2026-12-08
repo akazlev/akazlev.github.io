@@ -10,7 +10,7 @@ title: The microcosm
 - [Okhema (Big Picture Metaphysics)](/microcosm/okhema/)
 - [The Subtle Body](/microcosm/subtle_body/)
 - [Augoeides](/microcosm/augoeides.html)
-- [14. The Sentient Being](/microcosm/sentient_being.html)
+- [The Sentient Being](/microcosm/sentient_being.html)
 
 **See also:**
 

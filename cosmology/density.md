@@ -1,9 +1,11 @@
 ---
 layout: page
-title: "10. The Prakritic spectrum"
+title: "The Prakritic spectrum"
+redirect_from:
+  - /metaphysics/density.html
 ---
 
-## 10.1 Planes, bodies, vehicles, density grades
+## Planes, bodies, vehicles, density grades
 
 This was my original Y-axis which then became the O-axis and is now renamed the P-axis, P for both prakriti and plane (of consciousness or existence). This is the density axis of Prakriti, the **Occult planes of existence**. The prakritic gradations were not emanated but rather unfold like the Samkhyan tattvas. Another analogy is the Gurdjieff-Ouspensky Hierarchy of “hydrogens”.
 
@@ -40,7 +42,7 @@ Each of these is divided into four degrees, each into four subdegrees. Theosophy
 
 What Theosophists and the New Age call the **Astral** is in the Theon system the “nervous degree of the physical”. Interestingly, there's no clear distinction in Théon’s system between the Theosophical etheric and astral. Theon cosmic philosophy is based on out of body exploration, which bypasses the embodied gross + etheric/subtle distinction. In the new Kheper pages I distinguish Orectic ontocosm from the Eidolic (Astral proper) and Morpheidolic (Formative) planes of the Physical Ontocosm, while distinguishing the Astral and Formative from the Subtle Physical and Etheric or Life subplanes (Zoeidolic, Zoetic, and Hylzoetic) and the latter from the gross physical (Hylic). The Zoeidolic and Morpheidolic are synonymous with Blavatsky's Linga/Sukshma Sharira.
 
-## 10.2 The Prakritic axis
+## The Prakritic axis
 
 This includes ontological universes, that is, cosmic planes of existence (ontocosms), and okhemas (the gross or subtle body).
 

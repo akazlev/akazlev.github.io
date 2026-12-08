@@ -1,11 +1,13 @@
 ---
 layout: page
-title: "22. Gods, densities, and emanation"
+title: "Gods, densities, and emanation"
+redirect_from:
+  - /metaphysics/henads.html
 ---
 
 <!-- suggested final location: /western_esotericism/neoplatonism/henads.md -->
 
-## 22.1 Proclus and the nature of the Gods
+## Proclus and the nature of the Gods
 
 I find Proclus' concept of henads useful in understanding how the gods exist and function across the density gradations. This is explained in the following materia:
 

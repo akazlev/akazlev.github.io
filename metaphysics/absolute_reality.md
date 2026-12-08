@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "5. The Absolute Reality"
+title: "The Absolute Reality"
 redirect_from:
   - /metaphysics/the_absolute_reality.html
 ---

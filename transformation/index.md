@@ -16,19 +16,19 @@ redirect_from:
 
 *Spiritual progress and self-transformation in all traditions, from ordinary consciousness through awakening, enlightenment, realisation and theosis to divinisation: the stages, the intermediate zone and the dangers. These pages come from part 4 of the Big Picture document, and the chapter numbers are kept. The pages are linked to the traditions they draw on (see below) and to the wider story of [evolution](/evolution/).*
 
-- [19.3 A negative deity (or anti deity) - the Lord of Falsehood](/transformation/negative_deity.html)
-- [19.4 A Pathic deity - Maitreya / Christ / Kwan Yin](/transformation/pathic_deity.html)
-- [21.1 The Three Truths](/transformation/three_truths.html)
-- [21.2 Sri Aurobindo's enlightenment experiences](/transformation/aurobindo_enlightenment.html)
-- [21.3 Adi Da’s “seven stages of life"](/transformation/adi_da_seven_stages.html)
-- [21.4 Sufism - the Seven Stages of the Nafs](/transformation/seven_stages_of_the_nafs.html)
-- [21.5 Meher Baba](/transformation/meher_baba.html)
-- [21.6 Spiritual evolution as σ approaching 0](/transformation/sigma_approaching_zero.html)
-- [21.7 Physicalism vs Religionism](/transformation/physicalism_vs_religionism.html)
-- [21.8 Between Avidya and enlightenment - the intermediate zone](/transformation/intermediate_zone.html)
-- [21.9 Meher Baba - The Dangers and Traps of the Fourth Plane](/transformation/meher_baba_fourth_plane.html)
+- [A negative deity (or anti deity) - the Lord of Falsehood](/transformation/negative_deity.html)
+- [A Pathic deity - Maitreya / Christ / Kwan Yin](/transformation/pathic_deity.html)
+- [The Three Truths](/transformation/three_truths.html)
+- [Sri Aurobindo's enlightenment experiences](/transformation/aurobindo_enlightenment.html)
+- [Adi Da’s “seven stages of life"](/transformation/adi_da_seven_stages.html)
+- [Sufism - the Seven Stages of the Nafs](/transformation/seven_stages_of_the_nafs.html)
+- [Meher Baba](/transformation/meher_baba.html)
+- [Spiritual evolution as σ approaching 0](/transformation/sigma_approaching_zero.html)
+- [Physicalism vs Religionism](/transformation/physicalism_vs_religionism.html)
+- [Between Avidya and enlightenment - the intermediate zone](/transformation/intermediate_zone.html)
+- [Meher Baba - The Dangers and Traps of the Fourth Plane](/transformation/meher_baba_fourth_plane.html)
 
-See also the chapter [Spiritual enlightenment](/metaphysics/spiritual_enlightenment.html) in the [Big Picture / Maximal Metaphysics](/metaphysics/) document.
+See also the chapter [Spiritual enlightenment](/transformation/spiritual_enlightenment.html) in the [Big Picture / Maximal Metaphysics](/metaphysics/) document.
 
 ## In the traditions
 

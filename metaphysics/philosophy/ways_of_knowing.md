@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "3.2 Different ways of knowing"
+title: "Different ways of knowing"
 redirect_from:
   - /metaphysics/ways_of_knowing.html
 ---

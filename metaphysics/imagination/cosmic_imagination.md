@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "9.2 Cosmic Imagination"
+title: "Cosmic Imagination"
 ---
 
 I was talking to Google Gemini Search synopsis (13 July 2026) about the contrast between Shankara’s Maya and ibn Arabi’s absolute imagination (representing as ℋ<sub>Supermind</sub> in the current notation).

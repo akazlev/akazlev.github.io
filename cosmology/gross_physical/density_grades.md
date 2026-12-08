@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "15.3 Density grades and evolution"
+title: "Density grades and evolution"
 redirect_from:
+  - /metaphysics/gross_physical/density_grades.html
   - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/density_grades_and_evolution.html
 ---
 

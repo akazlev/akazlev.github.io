@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "4.3 Universal, Cosmic, and Individual"
+title: "Universal, Cosmic, and Individual"
 redirect_from:
   - /metaphysics/universal-cosmic-individual.html
 ---

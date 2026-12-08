@@ -32,8 +32,8 @@ The restored pages on this site (the Sant Mat philosophy and the history of the 
 
 **See also:**
 
-- [21.6 Radhasoami](/cosmology/afterlife/radhasoami.html)
-- [20.6 The experience of death in Radhasoami](/cosmology/afterlife/the_experience_of_death_in_radhasoami.html)
+- [Radhasoami](/cosmology/afterlife/radhasoami.html)
+- [The experience of death in Radhasoami](/cosmology/afterlife/the_experience_of_death_in_radhasoami.html)
 
 ## Notes
 

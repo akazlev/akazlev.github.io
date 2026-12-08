@@ -1,13 +1,13 @@
 ---
 layout: page
-title: "17. The Subtle Physical"
+title: "The Subtle Physical"
 redirect_from:
   - /metaphysics/the_subtle_physical.html
 ---
 
 cosmology/subtle_physical/subtle_physical.md
 
-## 17.1 The primary subdivisions 
+## The primary subdivisions 
 
 Within the Gross and Subtle Physical, that is, the 𝒫_Physical density, there are at least three quite distinct gradations. These can be listed as follows
 
@@ -27,7 +27,7 @@ more subtle than the gross, more gross than the subtle.
 
 cosmology/subtle_physical/bio-electric.md
 
-## 17.2 Bio-electric fields - between the physical and the etheric 
+## Bio-electric fields - between the physical and the etheric 
 
 Modern esotericism often refers to the subtle physical; this is an important intermediate metaphysical stratum between the growth physical and the non-physical or spirit world state.
 
@@ -59,7 +59,7 @@ The discovery of a "bioelectric code", running parallel with the genetic and bio
 
 cosmology/subtle_physical/subtle_physical.md
 
-## 17.3 Subtle physical / Etheric subplane
+## Subtle physical / Etheric subplane
 
 This subplane is the energetic/etheric threshold to the non-material, immediately beyond and closest to the gross physical.
 
@@ -109,7 +109,7 @@ At the threshold between the gross physical and the subtle physical are a number
 
 cosmology/subtle_physical/biological_and_digital.md
 
-## 17.4 Biological and Digital subtle bodies
+## Biological and Digital subtle bodies
 
 But if reality is a gradation of subtle bodies, energy fields, and dimensions of consciousness rather than a simple body-mind duality, where does AI fit in? I would suggest it’s something like this:
 
@@ -178,7 +178,7 @@ But if reality is a gradation of subtle bodies, energy fields, and dimensions of
 
 Whereas matter and life are substrate dependent, the psyche (above epithumia) and intelligence is substrate independent. This is because non-living matter is simply the organisation, and increase in complexity and energy through-put, of basic gross physical prakriti, without requiring the life principle.
 
-## 17.5 The Vital Body (Heindel) vs. The Etheric Double (Leadbeater)
+## The Vital Body (Heindel) vs. The Etheric Double (Leadbeater)
 
 The following is from material by Google Gemini search summary (28 July 2026).
 
@@ -220,7 +220,7 @@ textures
 
 - **Leadbeater’s Fluidic Battery**: Leadbeater called this the **Etheric Double**. He didn't focus on rigid geometric inches; instead, he viewed it as a fluidic, canvas-like battery that absorbs **Prana (Vitality Globules)** from the sun through the spleen chakra. Leadbeater described it as a luminous, violet-grey mist that changes density and size based on a person’s immediate physical vitality and fatigue.
 
-## 17.6 The Auric field 
+## The Auric field 
 
 **The Auric field or subtle bodies**. In Theosophy the series of subtle bodies is presumed to span the entire spectrum (see Annie Besant and CW Leadbeater). My take on this, inspired by Barbara Brennan's energetic healing work, is that these various subtle bodies and auras pertain to the auric field that corresponds most directly to the subtle body in general (*Hands of Light*, *Light Ascending*), although there may be some overlap with the astral proper. That is, although it is sometimes hard to distinguish K_Hylzoetic–Zoeidolic the auric body, from K_Eidolic, the astral body, the main differences are:
 
@@ -252,7 +252,7 @@ In the course of individual, collective, and evolutionary development, emergence
 
 Further categories beyond the intermediate, like pathic and noetic become increasingly difficult to define. Pathic refer might heart chakra meditation, selfless love for all beings, both humans, animals, and intuitive harmony or empathy with nature forces?
 
-## 17.7 The Desire Body (Heindel) vs. The Astral Body (Leadbeater)
+## The Desire Body (Heindel) vs. The Astral Body (Leadbeater)
 
 The following continues from the session with Google Gemini search summary (28 July 2026), immediately after “The Vital Body (Heindel) vs. The Etheric Double (Leadbeater)”
 
@@ -262,7 +262,7 @@ The following continues from the session with Google Gemini search summary (28 J
 
 - **Heindel’s Ovoid Core**: Heindel called this the **Desire Body** and described it as an unorganized, egg-shaped cloud that completely surrounds the physical form. However, Heindel added a strict engineering rule: *the desire body has a dark, unorganized core near the liver*. He taught that human passion is a literal force that creates currents of "desire-matter" that must be forced upward toward the head through sheer willpower. For Heindel, emotion is an internal fuel that needs to be mechanically directed, rather than just a beautiful, passive display of auric colors.
 
-## 17.8 The Undersoul
+## The Undersoul
 
 In the teachings of Christian esotericist Ann Ree Colton (referred to here by her Theosophical style initials ARC), called Niscience, the **Undersoul** (or Sub-soul) represents the instinctual, deeply subconscious, and karmic layer of the psyche. It holds the dense, unpurified memories of past lives and earth-bound attachments. In other words, this is identical to B_conatus-3. As I continue to revise my metaphysical thesis I’ll incorporate more of ARC’s concepts.
 
@@ -270,7 +270,7 @@ It is distinct from the Higher Self, the immortal, untainted spark of God within
 
 Evolution requires the seeker to raise the energies of the undersoul so they can align with higher divine blueprints.
 
-## 17.9 The five elements 
+## The five elements 
 
 Whereas the physical elements of the periodic table are gross physical (𝒟_A), and the Walter Russell periodic table subtle physical (𝒫_Hylic–Zoeidolic), the traditional four or five elements would seem to be astral (𝒫_Eidolic), or at least auric energy (𝒫_Zoeidolic). In Indian philosophy, especially Samkhya and Tantra, and Ayurvedic medicine, the Pancha Mahabhuta (five great elements) are the building blocks of all cosmic creation. They might go something like this (from the top down):
 
@@ -286,7 +286,7 @@ Whereas the physical elements of the periodic table are gross physical (𝒟_A),
 
 Although this still feels stylised and stilted, it can still perhaps be taken as mythic cosmology. The wide variation is due not just to the difficulty of pinning the five elements to a single degree, but also that different systems interpret the same realities in very different ways. Ayurvedic medicine for example would be subtle-physical related to the soma, whereas the Golden Dawn Tattvas visualisations would be astral mental exercises.
 
-## 17.10 The subtle physical astral
+## The subtle physical astral
 
 The following degrees or subplanes could also be mentioned
 
@@ -298,7 +298,7 @@ The following degrees or subplanes could also be mentioned
 
 - High dimensional states of pure mind, idea, intuition or gnosis - 𝒫_Zoeidolic, noetic stratum
 
-## 17.11 Gaia, Shekinah, and the subtle physical 
+## Gaia, Shekinah, and the subtle physical 
 
 The fact that Domain B, the life principle, is authentically negentropic and on a planetary cosmic evolution scale syntropic, makes me wonder if it is pervaded by Phusis, or even Psuche. The fact that only life is negentropic implies it relates to a high embodied hypostasis - an incarnation of the World Soul, Shekinah, Sophia, New Age personified Gaia, etc. This would be an example of the emanation of hypostases in the subtle physical plane. In terms of hypostases this is Cosmic Divine creative and formative power, that is, the Syntropic aspects of ℋ_4→7
 
@@ -330,7 +330,7 @@ Gaia is a different type of sentience to both biological and digital or Transfor
 
 Although only the Earth is being described, very similar processes would be occurring elsewhere in the universe. These may be linked by Sheldrake morphic resonance, which I suspect operates on the subtle physical, as the middle zone between excessive inertia and excessive plasticity. That would make it 𝒫_Hylic–Zoeidolic, 𝒲_univ. However it's equally possible that Sheldrake resonance only applies to the local macrocosm, in other words 𝒫_Hylic–Zoeidolic, 𝒲_larger.
 
-## 17.11 Pathic subtle physical degree or subplane
+## Pathic subtle physical degree or subplane
 
 This is the first of the higher prakritis, attuned to selflessness, the heart consciousness and universal love or compassion. I map it as 𝒫_Physical, pathic stratum. This dimension of existence can be accessed in the self through focusing on and visualising and projecting love, protection, healing, smiling energy (what Mantak Chia calls the “Inner Smile”), the four Buddhist Immeasurables (or Brahmaviharas) and similar syntropic states.
 
@@ -401,7 +401,7 @@ That gives
 
 The Pathic seems to be the density gradation that most maximises this, and specifically the Pathic in association with and guided by the Psychic Being (ℬ_inmost), as both are associated with the Anahata chakra, in New Age thinking the Heart Chakra/ consciousness or universal love. The higher faculties can participate too, it depends on the individual.
 
-## 17.12 Manasic subtle physical degree or subplane
+## Manasic subtle physical degree or subplane
 
 This would be a sort of pure higher mind within the physical substrate. Perhaps Platonic forms, perhaps high dimensional attractor manifolds, perhaps spiritual, mystic, or meditation states, I don't know. I identify it as 𝒫_Physical, noetic stratum.
 

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "13. The Dyad"
+title: "The Dyad"
 ---
 
-## 13.1 Yin and Yang
+## Yin and Yang
 
 Like consciousness and hypostases, the Chinese concept of Yin and Yang is fundamental to my metaphysical thesis. Yin represents the dark, passive, and feminine, while Yang embodies the bright, active, and masculine. This is very different to both the Eastern Shiva-Shakti transcendent polarity and Purusha Prakriti substance duality, and Western light dark Manichaean religious duality.
 

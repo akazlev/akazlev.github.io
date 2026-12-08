@@ -8,4 +8,4 @@ redirect_from:
 
 Pages in this section:
 
-- [11. Inner consciousness](/microcosm/concentric/concentric.html)
+- [Inner consciousness](/microcosm/concentric/concentric.html)

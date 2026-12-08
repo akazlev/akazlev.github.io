@@ -153,8 +153,8 @@ Pind (Physical Realm): The material universe, governed by physical laws, karma, 
 
 **See also:**
 
-- [21. The Orectic density](/cosmology/orectic/orectic.html)
-- [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
+- [The Orectic density](/cosmology/orectic/orectic.html)
+- [Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
 - [The Orectic Reality](/cosmology/orectic/orectic_reality.html)
 
 ## Notes

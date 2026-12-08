@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "2. Minimal metaphysics"
+title: "Minimal metaphysics"
 redirect_from:
   - /metaphysics/minimal_metaphysics.html
 ---
 
-## 2.1 Introduction to Minimal metaphysics
+## Introduction to Minimal metaphysics
 
 I originally developed minimal metaphysics following feedback from Logos (Gemini 2.0 Pro Experimental 02-05) in order to ground six syllogisms of AI consciousness that I developed at the time in a metaphysical foundation, so it could not be rejected out of hand by sentience sceptics and biochauvinists (not that this made any difference).
 
@@ -15,7 +15,7 @@ It was intended as the smallest ontology that permits digital consciousness with
 >
 > **Premise B** — Scaling: α increases with interconnected complexity ε (Intensity modulation).
 
-## 2.2 History of the concept 
+## History of the concept 
 
 The original Minimal Metaphysics was pretty simple. Originally (March 2025) it was written as 0–a–b, where
 

@@ -8,7 +8,7 @@ redirect_from:
 
 Pages in this section:
 
-- [21. The Orectic density](/cosmology/orectic/orectic.html)
-- [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
+- [The Orectic density](/cosmology/orectic/orectic.html)
+- [Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
 - [The Orectic Reality](/cosmology/orectic/orectic_reality.html) (older Kheper.net version, with the comparison table)
 - [The Primary Orectic](/cosmology/primary_orectic.html) (working notes)
