@@ -7,7 +7,7 @@ redirect_from:
 
 **Arvan Harvat**
 
-*See also [Part 2](/psychology/psychosynthesis/comparative2.html). Part 1 is not yet restored.*
+*See also [Part 2](/psychology/psychosynthesis/comparative2.html).*
 
 The aim of this post is to clarify Psychosynthesis (personal and spiritual), putting it into perspective delineated by its own map of mind, the "egg" diagram (see the [egg diagram](/psychology/psychosynthesis/psychosynthesis.html)). The numbering in the diagram is:
 

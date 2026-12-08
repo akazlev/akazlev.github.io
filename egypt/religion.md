@@ -44,7 +44,6 @@ Behind all the theologies stands *ma'at*: truth, justice, and the right order of
 - [The ka, ba and akh](/egypt/soul.html)
 - [Kheper – becoming](/egypt/kheper.html)
 - [Egypt and Western esotericism](/egypt/hermetic_legacy.html)
-- Tony Bermanseder's *Some Quabalistic Comments on Anubis and other Egyptian Gods* (not yet restored)
 
 ## Notes
 

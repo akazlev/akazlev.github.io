@@ -15,7 +15,7 @@ redirect_from:
 - [Robert Monroe, out-of-body explorer](/cosmology/astral/robert_monroe.html)
 - Links and books (not in the capture)
 
-Related topics: the Imaginal World and the Subtle Body (not yet restored); see also [Cosmology](/cosmology/), [Occultism](/occultism/), [Spiritualism](/western_esotericism/spiritualism/), [Theosophy's subtle bodies](/western_esotericism/theosophy/subtle_bodies.html), [Mapping the astral](/cosmology/mapping_the_astral.html) and [Islamic esotericism](/islamic_esotericism/).
+Related topics: see also [Cosmology](/cosmology/), [Occultism](/occultism/), [Spiritualism](/western_esotericism/spiritualism/), [Theosophy's subtle bodies](/western_esotericism/theosophy/subtle_bodies.html), [Mapping the astral](/cosmology/mapping_the_astral.html) and [Islamic esotericism](/islamic_esotericism/).
 
 ## Notes
 

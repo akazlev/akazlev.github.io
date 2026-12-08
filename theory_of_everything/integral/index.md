@@ -26,7 +26,6 @@ To explain the diagram. At the bottom there is evolution to date. That is where 
 - [Ramalingam, Sri Aurobindo and Mirra: the original Integral philosophy and yoga (the Higher Divinisation stage)](/india/tamil_siddhas/ramalingam.html)
 - [Integral Transformation (Realisation to Higher Divinisation)](/aurobindo/integral_transformation.html)
 - [An Informal Integral Canon: selected books on Integral philosophy](/theory_of_everything/integral/canon.html)
-- Links pertaining to the Integral approach (not yet restored)
 
 ## The stages of transformation
 

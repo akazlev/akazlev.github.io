@@ -10,7 +10,6 @@ Esoteric, occult and yogic teachings refer to a "subtle body", or a series of su
 
 **The subtle (Zoeidolic) bodies**
 
-- The Aura *(page not yet restored)*
 - [The Etheric Body](/microcosm/subtle_body/etheric_body.html) (Zoetic and Zoeidolic)
 - [The Emotional Body](/microcosm/subtle_body/emotional_body.html) (Zoeidolic)
 - [The Mental Body](/microcosm/subtle_body/mental_body.html) (Zoeidolic)
@@ -168,7 +167,6 @@ The teachings compared on the original overview page:
 
 *[Image not supplied: Alex Grey, "Psychic Energy System", shown on the original overview page.]*
 
-*See also (pages not yet restored):* The Aura; The Energy Bodies; Energetic Protection; Chakra Energies and Energy Balancing; The Circulation of the Light.
 
 
 [^clair]: Editorial note: controlled testing has not supported this. In the best-known test, published in *JAMA* in 1998 (Rosa, Rosa, Sarner and Barrett), 21 practitioners of Therapeutic Touch, who claim to sense a human energy field, located the experimenter's hand correctly in 44% of 280 trials, no better than chance. The subtle body remains a doctrine of esoteric traditions, not an established physical finding.
