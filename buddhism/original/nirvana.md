@@ -26,6 +26,11 @@ The Buddha refused to say whether a liberated being "exists" after death. He sai
 
 Whether nirvana is an extinction or an absolute reality has been argued within Buddhism and by its interpreters. The negative language of the early texts allows both readings. The essay on [Christianity and Buddhism](/buddhism/christianity_and_buddhism.html) treats it as impersonal; the Tathagatagarbha texts make it a positive state.
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+- [The Three Truths](/transformation/three_truths.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*

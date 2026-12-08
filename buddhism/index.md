@@ -48,6 +48,10 @@ Some of these pages are essays by other writers, and each carries its author's c
 
 Related pages: [Tibetan Buddhism](/buddhism/vajrayana/), [Far Eastern Buddhism](/buddhism/far_eastern/), [Kabbalah](/jewish_mysticism/kabbalah/), [Neoplatonism](/western_esotericism/neoplatonism/).
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *Restored from Kheper.net, where the Buddhism index was first uploaded on 15 December 1999. Markdown, corrections and new material by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Content and html by M Alan Kazlev. Added 1 December 2026.*

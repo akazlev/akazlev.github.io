@@ -28,6 +28,10 @@ Evolution is the central organising idea of modern biology and, for many, of mod
 
 [Panpsychism](/evolution/panpsychism/), including [evolutionary panpsychism](/evolution/panpsychism/evolutionary_panpsychism.html); [Aurobindo](/aurobindo/); [Samkhya](/india/samkhya/), for its evolution-and-liberation theme.
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *New section. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev.*

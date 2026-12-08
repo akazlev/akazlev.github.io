@@ -60,6 +60,10 @@ I use the term Higher Divinisation a general term to refer to what Sri Aurobindo
 
 *Links to other Kheper pages, and external links, have not yet been restored. Diagrams from the original are not in the capture.*
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 2 December 2009. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

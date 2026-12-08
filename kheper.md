@@ -21,6 +21,7 @@ Because this is such a large project, it will likely be a while before all the p
 - [Theory of Everything](/theory_of_everything/) – Arthur Young, Gooch, the integral movement, unified science
 - [World Views](/worldviews/) – monism, dualism, emanation and the alternatives
 - [Evolution](/evolution/) – cosmic, biological and cultural evolution, emergence, panpsychism, Teilhard, Gaia
+- [Spiritual transformation](/transformation/) – stages of spiritual progress and self-transformation in all traditions, from ordinary consciousness to divinisation
 - [Philosophy](/philosophy/) · [Psychology](/psychology/) · [Science and mind](/science_and_mind/)
 
 **Esotericism and occultism**

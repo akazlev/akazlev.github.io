@@ -11,3 +11,7 @@ title: The microcosm
 - [The Subtle Body](/microcosm/subtle_body/)
 - [Augoeides](/microcosm/augoeides.html)
 - [14. The Sentient Being](/microcosm/sentient_being.html)
+
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
