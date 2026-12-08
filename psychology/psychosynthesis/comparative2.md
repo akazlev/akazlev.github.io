@@ -7,7 +7,7 @@ redirect_from:
 
 **Arvan Harvat**
 
-*Part 1 is not yet restored. See also [Part 3](/psychology/psychosynthesis/comparative3.html).*
+*See also [Part 3](/psychology/psychosynthesis/comparative3.html).*
 
 ## Disclaimer
 

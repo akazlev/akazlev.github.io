@@ -7,10 +7,7 @@ title: Evolution overview (Kheper version)
 
 ## Aspects of evolution
 
-- Physical Evolution (not yet restored)
 - [Imaginal Evolution](/evolution/imaginal.html)
-- Evolution of Consciousness (not yet restored)
-- Spiritual Evolution (not yet restored)
 - Sri Aurobindo's Evolutionary Philosophy (see [Aurobindo](/aurobindo/))
 
 The word evolution has many meanings. There is physical-material evolution (chemical, biological, social, technological, cosmic), an Imaginal (subtle-physical and etheric) evolution, and a spiritual evolution, including evolution of the Divine Soul. All these aspects of evolution ultimately lead to a greater and greater embodiment of the Good, no matter how much to the contrary things may sometimes appear down here. The ultimate goal is the Divinisation of the universe.

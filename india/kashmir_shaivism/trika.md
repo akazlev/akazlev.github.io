@@ -11,11 +11,9 @@ The particular form of Tantric mysticism and metaphysics known as Pratyabhijna (
 
 ## Contents of Kazlev's overview
 
-- The Shaivite philosophy of Shakti and Shiva (not yet restored)
 - [Panchakritya, or the five acts of Shiva](/india/kashmir_shaivism/five_acts.html)
 - [The unfolding of consciousness](/india/kashmir_shaivism/unfolding.html)
 - [Stages of self-limitation of consciousness](/india/kashmir_shaivism/self_limitation.html)
-- Consciousness and worlds (not yet restored)
 - [Kashmir Shaivism and Neoplatonism: contrasts](/india/kashmir_shaivism/neoplatonism_contrasts.html)
 - [Kashmir Shaivism and psychedelic cosmology](/india/kashmir_shaivism/psychedelic_cosmology.html)
 

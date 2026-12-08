@@ -11,7 +11,6 @@ Psychosynthesis is the psychology of Roberto Assagioli, which combines personal 
 ## Contents
 
 - [What is Psychosynthesis](/psychology/psychosynthesis/psychosynthesis.html)
-- Comparative Psychosynthesis, Part 1, by Arvan Harvat (not yet restored)
 - [Comparative Psychosynthesis, Part 2](/psychology/psychosynthesis/comparative2.html), by Arvan Harvat
 - [Comparative Psychosynthesis, Part 3](/psychology/psychosynthesis/comparative3.html), by Arvan Harvat
 - [Some grudges and doubts](/psychology/psychosynthesis/grudges_doubts.html), by Arvan Harvat
