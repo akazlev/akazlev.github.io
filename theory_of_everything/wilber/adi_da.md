@@ -20,6 +20,12 @@ And so it goes.
 [^claim]: This is Kazlev's reading. Wikipedia says that Wilber has repeatedly praised Adi Da's work while expressing reservations about Adi Da as a teacher, and that Adi Da was an influence on the esoteric aspects of his theory. It does not say that *The Atman Project* was derived from Adi Da's seven stages.
 [^case]: The original page linked to both essays on Wilber's site, and the links are dead. The essays are not reproduced here.
 
+---
+
+**Related pages:**
+
+- [21.3 Adi Da’s “seven stages of life\"](/metaphysics/enlightenment/adi_da_seven_stages.html)
+
 ## Notes
 
 *Reproduced from Kheper.net, where the page was first uploaded on a date that is not recorded. Typographical errors have been corrected. The email from Martin J Miller, which Kazlev quoted at length, is summarised and not reproduced. The two footnotes are new. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

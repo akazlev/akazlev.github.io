@@ -35,6 +35,12 @@ Many Sufi writers add further stages, commonly to make seven, beginning with the
 
 [^sufismorg]: *sufism.org*, which counts five levels.
 
+---
+
+**Related pages:**
+
+- [21.4 Sufism - the Seven Stages of the Nafs](/metaphysics/enlightenment/seven_stages_of_the_nafs.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev.*

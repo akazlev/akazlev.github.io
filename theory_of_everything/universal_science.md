@@ -47,6 +47,12 @@ See also [Anthroposophy](/western_esotericism/anthroposophy/).
 [^oop]: Editorial note. "Out of print" reflects the situation when the page was written (2000). The book was published by Pergamon Press in 1980.
 [^pm]: Editorial note. Teilhard took part in the 1929 excavations at Zhoukoudian that yielded Peking Man, and the page's judgement of his palaeontological standing is Kazlev's own.
 
+---
+
+**Related pages:**
+
+- [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 11 February 2000. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

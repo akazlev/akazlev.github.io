@@ -58,6 +58,13 @@ The Soul is the lowest hypostasis, the lowest irradiation of the Divine. Deficie
 
 (Titles as in the Loeb edition; see the [bibliography](/western_esotericism/neoplatonism/bibliography.html).) For an overview by a specialist, see Paul Kalligas, "Plotinus", *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/plotinus/>.
 
+---
+
+**Related pages:**
+
+- [8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds](/metaphysics/hypostases.html)
+- [22. Gods, densities, and emanation](/metaphysics/henads.html)
+
 ## Notes
 
 [^v16]: Plotinus, *Ennead* V.1.6, trans. Joseph Katz, *The Philosophy of Plotinus* (New York: Appleton-Century-Crofts, 1950), p. 15.

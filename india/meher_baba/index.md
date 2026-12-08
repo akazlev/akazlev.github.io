@@ -30,6 +30,14 @@ This section treats him as a figure in the history of Indian and Sufi religion. 
 
 [^size]: Ray Kerkhove, "Unstructured Networking in a Charisma-based New Religious Movement: The 'Baba Lovers'", *Journal for the Academic Study of Religion* 20(2), 2007, pp. 159–174, argues that the movement never developed a hierarchical structure and remains a loose network. For Sufism Reoriented see [that page](/india/meher_baba/sufism_reoriented.html).
 
+---
+
+**Related pages:**
+
+- [21.5 Meher Baba](/metaphysics/enlightenment/meher_baba.html)
+- [21.9 Meher Baba - The Dangers and Traps of the Fourth Plane](/metaphysics/enlightenment/meher_baba_fourth_plane.html)
+- [6.6 Addendum - Meher Baba](/metaphysics/addendum_meher_baba.html)
+
 ## Notes
 
 *Index restored and expanded from the Kheper.net page "Meher Baba", first uploaded on 18 October 1998. The poem, the cosmic diagram and the anecdote of the ant that were listed on the original are not included. Changed and expanded by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

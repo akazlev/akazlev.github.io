@@ -50,6 +50,12 @@ He also argued from cosmology that the universe could be modelled as a torus wit
 - Satyori, "Arthur M. Young" (names of the seven stages).
 - Young, Arthur M. *The Reflexive Universe: Evolution of Consciousness*. New York: Delacorte Press, 1976.
 
+---
+
+**Related pages:**
+
+- [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic) from the sources listed above; reviewed by M Alan Kazlev.*

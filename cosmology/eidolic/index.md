@@ -9,3 +9,10 @@ redirect_from:
 Pages in this section:
 
 - [Eidolic (Astral)](/cosmology/eidolic/eidolic.html)
+
+---
+
+**Related pages:**
+
+- [The astral - Morpheidolic and Eidolic](/cosmology/astral.html)
+- [Mapping the astral](/cosmology/mapping_the_astral.html)

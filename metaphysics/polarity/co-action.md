@@ -159,6 +159,12 @@ Spanda:
 
 *The following chapter has been updated by Claude Sonnet 5.5 from my original and is included here for the sake of completeness*
 
+---
+
+**Related pages:**
+
+- [The nine co-actions](/theory_of_everything/unified_science/coaction.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

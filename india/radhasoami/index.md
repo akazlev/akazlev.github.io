@@ -28,6 +28,13 @@ Radha Soami (also Radhasoami, Radhaswami) is a north Indian religious movement f
 
 The restored pages on this site (the Sant Mat philosophy and the history of the masters) came from material sent to Kheper by a correspondent, who also drew the elaborate diagrams of the regions that were once on the site. The diagrams have not yet been restored here. The pages listed above that are marked as written by Claude are neutral surveys based on published scholarship and on the movement's own literature. They are not a statement of the site owner's own view.
 
+---
+
+**Related pages:**
+
+- [21.6 Radhasoami](/metaphysics/afterlife/radhasoami.html)
+- [20.6 The experience of death in Radhasoami](/metaphysics/afterlife/the_experience_of_death_in_radhasoami.html)
+
 ## Notes
 
 *Written by Claude Sonnet 5.5 (Anthropic) as a neutral overview from the published scholarship and reference works listed under further reading; reviewed by M Alan Kazlev. Where the sources disagree, the page says so.*

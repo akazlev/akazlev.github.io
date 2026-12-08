@@ -28,6 +28,12 @@ Elsewhere, regarding this, she refers to twelve planes of existence, each of whi
 [^r2]: *Mother's Agenda*, vol. 4, pp. 143-4.
 [^tab]: Editorial note. The table is reconstructed from the recovered page. Kazlev confirms that Supermind comprises three planes, so the three rows under Supermind are its three planes (their individual names and colours were not recovered), and the higher group now counts seven: four of Ananda and three of Supermind. The recovered table has fourteen rows where the text says twelve planes (seven higher and five lower); the lower group has seven rows against five, an inconsistency that remains unresolved. The original merged cells are not preserved, so the grouping may differ from the original. The passage the Mother gave on 18 May 1963 (*Mother's Agenda*, vol. 4) describes four whites (white, white with a touch of pink, silvery white and golden white), three successive blues for Mind, Higher Mind and Illumined Mind, a pale yellow, the many colours of the Overmind, and violet for the most material Nature. See also the [Aurobindo cosmology](/aurobindo/cosmology.html).
 
+---
+
+**Related pages:**
+
+- [21.8 Mirra’s description of the vital world](/metaphysics/vital_world.html)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 28 May 1998. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

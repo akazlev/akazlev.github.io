@@ -528,6 +528,14 @@ This unifies Kashmir Shaivism, Neoplatonism, Aurobindonian Supramental descent, 
 - [Klippotic zone](/cosmology/klippotic_zone.html)
 - [Kabbalah](/jewish_mysticism/kabbalah/)
 
+---
+
+**Related pages:**
+
+- [The Breaking of the Vessels and the Klippot](/jewish_mysticism/kabbalah/klippot.html)
+- [Tikkun – the Repair of the World](/jewish_mysticism/kabbalah/tikkun.html)
+- [The Redemption of the Universe – the Cosmological Process](/jewish_mysticism/kabbalah/tikkun_cosmic.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

@@ -82,6 +82,14 @@ As with Edward Haskell (see following chapter), Arthur M. Young presents a cosmi
 
 Perhaps Domain A applies to IV Matter only, the previous three stages being earlier and less involute domains. This also matches Chaisson's model, although Rocky planets apparently have more information density than stars.
 
+---
+
+**Related pages:**
+
+- [Arthur M. Young and the Reflexive Universe](/theory_of_everything/arthur_young.html)
+- [The three worlds](/theory_of_everything/three_worlds.html)
+- [Universal Science](/theory_of_everything/universal_science.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

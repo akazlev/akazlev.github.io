@@ -36,6 +36,12 @@ In modern Jewish usage *tikkun olam* ("repair of the world") has come to mean so
 
 Several writers have compared the Lurianic idea of a cosmos that must be repaired, and of a final state richer than the first, with other doctrines of cosmic completion: the Gnostic story of a fall and liberation, Sri Aurobindo's doctrine of the supramental transformation, and Teilhard de Chardin's Omega Point. The resemblances concern the form of the story, and the differences in content are large.
 
+---
+
+**Related pages:**
+
+- [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
+
 ## Notes
 
 [^torch]: © E. A. Torchinov. From the Kheper.net Tikkun page, where it was credited to him with a link to his website, which is no longer available. See [Evgeny Torchinov](/authors/torchinov.html).

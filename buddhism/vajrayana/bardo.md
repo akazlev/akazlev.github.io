@@ -30,6 +30,12 @@ It was first translated into English by Kazi Dawa Samdup and edited by W. Y. Eva
 
 The bardo of dreams is the practice of **dream yoga**, one of the Six Yogas of Naropa (see [Kagyu](/buddhism/vajrayana/kagyu.html)): the practitioner learns to recognise the dream as a dream, and to use that recognition for meditation. Arvan Harvat's essay on the Buddhist understanding of the dream state, [Dreaming another dimension](/buddhism/dreaming.html), discusses this and the Trikaya.
 
+---
+
+**Related pages:**
+
+- [20.6 Buddhism - Mechanics of Karma - Transition Between Realms](/metaphysics/afterlife/bardo.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*

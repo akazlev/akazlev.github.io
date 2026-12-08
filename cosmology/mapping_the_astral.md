@@ -100,6 +100,13 @@ Table 6. The Gross and Subtle Physical, Astral, and Devachanic, according to Lea
 
 [^gem]: Editorial note: the Gemini account of Leadbeater's planes that this sentence refers to was not in the draft as uploaded; only the four-level correspondence below survives.
 
+---
+
+**Related pages:**
+
+- [The astral - Morpheidolic and Eidolic](/cosmology/astral.html)
+- [Eidolic (Big Picture Metaphysics)](/cosmology/eidolic/)
+
 ## Notes
 
 *Working draft dated 3 December 2026. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

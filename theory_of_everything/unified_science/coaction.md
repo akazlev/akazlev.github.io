@@ -37,6 +37,12 @@ The scheme was drawn from ecology, where the pair names are familiar, but Haskel
 - Library catalogue records for *Full Circle* (it is an expansion of the 1969 twenty-first anniversary symposium of the Council for Unified Research and Education).
 - Wikipedia, "Edward Haskell".
 
+---
+
+**Related pages:**
+
+- [13.2 The Co-Action Compass](/metaphysics/polarity/co-action.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources listed above; reviewed by M Alan Kazlev.*

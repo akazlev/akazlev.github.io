@@ -42,6 +42,12 @@ The dead person, whose parts are the ka, ba, akh and the rest (see [the Egyptian
 - Jan Assmann, *Death and Salvation in Ancient Egypt*, trans. David Lorton (Ithaca: Cornell University Press, 2005).
 - Erik Hornung, *The Ancient Egyptian Books of the Afterlife*, trans. David Lorton (Ithaca: Cornell University Press, 1999).
 
+---
+
+**Related pages:**
+
+- [Ancient Egyptian afterlife](/metaphysics/afterlife/)
+
 ## Notes
 
 [^bd]: The Egyptian title is *Peret em hru*, "Coming Forth by Day". The first modern editor, Karl Richard Lepsius (1842), gave it the title *Totenbuch*, "Book of the Dead".

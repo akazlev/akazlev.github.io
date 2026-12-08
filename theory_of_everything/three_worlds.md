@@ -20,6 +20,12 @@ Just as with subjective consciousness, so the intersubjective dimension includes
 - [Magic, myth and reason](/evolution/cultural/magic_myth_reason.html)
 - [Theory of Everything](/theory_of_everything/)
 
+---
+
+**Related pages:**
+
+- [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
+
 ## Notes
 
 *From the unsorted draft material supplied. Typographical errors have been corrected, and the table, which was garbled in the draft, has been rebuilt from its cells. The draft labelled the intersubjective column as "UL" in the Wilber row; it has been given as LL, the collective interior, to match the text. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

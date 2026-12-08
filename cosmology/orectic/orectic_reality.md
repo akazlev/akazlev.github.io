@@ -119,6 +119,14 @@ According to Theon it’s either the lowest degree or the lower three (depending
 
 [^nis]: Editorial note: the original reads "Nescience". Ann Ree Colton's teaching is called Niscience, and the page's own link points to it under that name; the spelling has been corrected.
 
+---
+
+**Related pages:**
+
+- [21. The Orectic density](/cosmology/orectic/orectic.html)
+- [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
+- [The Primary Orectic](/cosmology/primary_orectic.html)
+
 ## Notes
 
 *By M Alan Kazlev. Reproduced from Kheper.net, where it was first uploaded on 19 June 2005; this edition has been substantially revised and was last modified on 4 December 2026. Typographical errors have been corrected, including "Hayim" standardised to "Hayyim" and "Anne Ree Colton" to "Ann Ree Colton". Images and the Kheper navigation panels were not supplied. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*
