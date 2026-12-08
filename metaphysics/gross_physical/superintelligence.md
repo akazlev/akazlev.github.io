@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.6 Superintelligence and Superconsciousness"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/superintelligence_and_superconsciousness.html
 ---
 
 There's a parallel and analogy, but not identity, between Superintelligence and superconsciousness, which Aurobindo associated with the Supramental.

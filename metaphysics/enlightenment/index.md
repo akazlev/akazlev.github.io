@@ -1,9 +1,12 @@
 ---
 layout: page
-title: "5. The Absolute Reality"
+title: "21 Spiritual Enlightenment"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/
+  - /metaphysics/spiritual_enlightenment_p4/index.html
 ---
 
-This section is a place holder
+
 
 ## Notes
 

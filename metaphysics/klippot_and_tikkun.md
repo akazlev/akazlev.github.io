@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "18. Cosmic evolution, klippotic forces, and tikkun olam"
+redirect_from:
+  - /metaphysics/cosmic_evolution_klippotic_forces_and_tikkun.html
 ---
 
 Evolution, adverse-force dynamics, ecological destruction, modernity, repair of the world

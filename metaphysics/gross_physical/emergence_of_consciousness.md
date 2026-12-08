@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.5 Cosmic evolution as emergence of consciousness from the involution inconscient"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/cosmic_evolution_as_emergence_of_consciousness.html
 ---
 
 In

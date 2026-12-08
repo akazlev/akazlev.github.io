@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.9 Meher Baba - The Dangers and Traps of the Fourth Plane"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/meher_baba_the_dangers_and_traps_of_the_fourth.html
 ---
 
 A parallel account of the “intermediate zone” is provided by Meher Baba. In *God Speaks*, Meher Baba singles out the **fourth plane of involution** as the most perilous threshold in the entire cosmic journey. Situated at the exact border between the Subtle World (energy) and the Mental World (mind), it is a spiritual chasm that tests a seeker's restraint to the absolute limit.

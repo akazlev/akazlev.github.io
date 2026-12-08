@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "4.3 Universal, Cosmic, and Individual"
+redirect_from:
+  - /metaphysics/universal-cosmic-individual.html
 ---
 
 When I was reading Sri Aurobindo, I came across another triad - Transcendent, Cosmic, and Individual. In revising and extending this document I decided to ask Google Gemini search summary, but couldn't remember Transcendent and instead typed Universal. For me, Universal and Cosmic are distinct. It turns out Sri Aurobindo had a different typology. From the response (I’ve corrected my error by replacing the AI's universal with cosmic):

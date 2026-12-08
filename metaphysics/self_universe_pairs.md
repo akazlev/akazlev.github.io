@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "4.2 Shiva–Shakti, Atma–Maya, Purusha–Prakriti."
+redirect_from:
+  - /metaphysics/self-unniverse_pairs.html
 ---
 
 In terms of spiritual awakening and realisation of the Absolute, it might be said that there are three distinct “Self-Universe” dualities, each formulated by a different metaphysical system and each describing a different aspect of transcendent consciousness and creative manifestation:

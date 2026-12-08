@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.5 Meher Baba"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/meher_baba.html
 ---
 
 As mentioned, Meher Baba has “Ten States of God”, that is the stages of involution and evolution (although he uses different terminology), from unmanifest origin to the fully realised god man or avatar. While there may be quibbles over various details, it represents a profound mapping of the cosmic cycle. It goes as follows:
