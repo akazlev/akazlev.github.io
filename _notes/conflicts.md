@@ -45,4 +45,4 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 - The archive upload kept the existing live version of 213 pages that were in both; the zip versions were not compared against them.
 - The 34 open flags were resolved on 8 December 2026 (comments removed from the pages; rulings recorded in `/metaphysics/notation.md`, section 7 and change log).
 - Chat-residue cleanup in the four parts is still pending your answer.
-- `gurus/poonja.md` year and the credit-line wording are still open.
+- Poonja upload year stays as noted on the page; the credit-line wording is kept as it is (M Alan, 9 December 2026).
