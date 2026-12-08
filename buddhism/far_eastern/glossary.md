@@ -9,7 +9,7 @@ Terms are given in Chinese (pinyin), with the Japanese or Korean forms where the
 
 **Chan** (Korean *Seon*, Japanese *Zen*). The meditation school. See [Chan and Zen](/buddhism/far_eastern/chan_zen.html).
 
-**fo xing** (Japanese *busshō*). Buddha nature. See [The Buddha nature](/buddhism/buddha_nature.html).
+**fo xing** (Japanese *busshō*). Buddha nature. See [The Buddha nature](/buddhism/mahayana/buddha_nature.html).
 
 **gong'an** (Japanese *koan*). A story of the ancient masters used as an object of inquiry.
 
@@ -17,7 +17,7 @@ Terms are given in Chinese (pinyin), with the Japanese or Korean forms where the
 
 **Jingtu** (Japanese *Jodo*). Pure Land. See [Pure Land Buddhism](/buddhism/far_eastern/pure_land.html).
 
-**kong** (Japanese *kū*). Emptiness; the Chinese translation of *shunyata*. See [Shunyata](/buddhism/shunyata.html).
+**kong** (Japanese *kū*). Emptiness; the Chinese translation of *shunyata*. See [Shunyata](/buddhism/mahayana/shunyata.html).
 
 **nianfo** (Japanese *nembutsu*). The recitation of the name of the Buddha Amitabha.
 
@@ -27,7 +27,7 @@ Terms are given in Chinese (pinyin), with the Japanese or Korean forms where the
 
 **Tiantai** (Japanese *Tendai*). The school of the *Lotus Sutra*.
 
-**Weishi** (also *Faxiang*; Japanese *Hosso*). The Chinese Yogacara. See [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html).
+**Weishi** (also *Faxiang*; Japanese *Hosso*). The Chinese Yogacara. See [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html).
 
 **xin** (Japanese *shin*). Mind, heart.
 

@@ -21,7 +21,7 @@ Honen (1133–1212) founded the independent Jodo school and taught that only the
 
 ## Understanding the Pure Land
 
-The tradition has long understood the Pure Land in two ways, as a place beyond this world to which the dead may go, and as the nature of the mind. The Mahayana teaching of the three bodies places Amitabha's Pure Land in the realm of the Sambhogakaya. See [The three bodies of the Buddha](/buddhism/trikaya.html).
+The tradition has long understood the Pure Land in two ways, as a place beyond this world to which the dead may go, and as the nature of the mind. The Mahayana teaching of the three bodies places Amitabha's Pure Land in the realm of the Sambhogakaya. See [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 
 Pure Land is often cited as a Buddhist form of salvation by grace, in contrast to the self-effort of other schools, which bears on the argument in [The nature of the soul and salvation in Christianity and Buddhism](/buddhism/christianity_and_buddhism.html), where the essay says Buddhism has no equivalent of divine grace. Honen and Shinran called their way "other-power" (*tariki*), against the "self-power" (*jiriki*) of the other paths.
 

@@ -17,7 +17,7 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 3. **Astral.** `/cosmology/astral.md` and `/cosmology/mapping_the_astral.md` (old) vs `/cosmology/astral/` (old folder) vs `/cosmology/eidolic/` (new Big Picture "Eidolic (Astral)").
 4. **Reflexive universe / Arthur Young.** `/metaphysics/gross_physical/reflexive_universe.md` (15.4) vs `/theory_of_everything/arthur_young.md`, `three_worlds.md`, `universal_science.md`. Possibly move 15.4 into `theory_of_everything/` and leave a short pointer.
 5. **Co-action compass (Haskell).** `/metaphysics/polarity/co-action.md` (13.2) vs `/theory_of_everything/unified_science/coaction.md` and `coaction.svg`.
-6. **Intermediate zone.** `/metaphysics/enlightenment/intermediate_zone.md` (21.8) vs `/aurobindo/intermediate_zone.md`.
+6. **Intermediate zone.** `/transformation/intermediate_zone.md` (21.8) vs `/aurobindo/intermediate_zone.md`.
 7. **Vital world.** `/metaphysics/vital_world.md` (21.8 Mirra's description) vs `/aurobindo/mirra_cosmology.md`.
 8. **Overmental gods.** `/metaphysics/overmental_gods.md` and `/cosmology/overmind/` vs `/aurobindo/cosmology.md`.
 9. **Hypostases and henads.** `/metaphysics/hypostases.md` and `/metaphysics/henads.md` vs `/western_esotericism/neoplatonism/hypostases.md`, `triads.md`, `proclus.md`.
@@ -25,9 +25,9 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 11. **Egyptian afterlife.** `/metaphysics/afterlife/index.md` vs `/egypt/afterlife.md` (a different text, not an overwrite).
 12. **Bardo.** `/metaphysics/afterlife/bardo.md` vs `/buddhism/vajrayana/bardo.md`.
 13. **Radhasoami.** `/metaphysics/afterlife/radhasoami.md` and `the_experience_of_death_in_radhasoami.md` vs `/india/radhasoami/` (teachings, cosmology).
-14. **Meher Baba.** `/metaphysics/addendum_meher_baba.md`, `/metaphysics/enlightenment/meher_baba.md` and `meher_baba_fourth_plane.md` vs `/india/meher_baba/` (stages, ten_states, universal_body).
-15. **Adi Da.** `/metaphysics/enlightenment/adi_da_seven_stages.md` vs `/theory_of_everything/wilber/adi_da.md`.
-16. **Nafs.** `/metaphysics/enlightenment/seven_stages_of_the_nafs.md` vs `/islamic_esotericism/sufism/nafs.md`.
+14. **Meher Baba.** `/metaphysics/addendum_meher_baba.md`, `/transformation/meher_baba.md` and `meher_baba_fourth_plane.md` vs `/india/meher_baba/` (stages, ten_states, universal_body).
+15. **Adi Da.** `/transformation/adi_da_seven_stages.md` vs `/theory_of_everything/wilber/adi_da.md`.
+16. **Nafs.** `/transformation/seven_stages_of_the_nafs.md` vs `/islamic_esotericism/sufism/nafs.md`.
 17. **Koshas.** `/microcosm/okhema/koshas.md` vs any Vedanta pages in `/india/`.
 18. **Gebser / integral.** `/evolution/cultural/gebser.md` (outline put Gebser under the integral movement).
 19. **Traditionalism.** `/perennial_philosophy/traditionalism.md` (page) and `/perennial_philosophy/traditionalism/` (folder with its own index).
@@ -37,10 +37,8 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 ## B. Pages that may be in the wrong place
 
 - `/metaphysics/gross_physical/` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
-- `/metaphysics/enlightenment/` is mostly microcosm material (spiritual realisation); consider `/microcosm/`.
 - `/metaphysics/afterlife/` may belong in `/cosmology/` or `/microcosm/`.
 - `/occultism/index.md` still carries a note about a missing Tree of Life diagram.
-- Buddhism core pages (`theravada`, `mahayana`, `vajrayana`, `nirvana`, etc.) are still flat in `/buddhism/`; the outline wants `original/`, `mahayana/`, `theravada/` subfolders.
 - `/metaphysics/` still has about 25 chapter pages flat at the top level.
 
 ## C. Housekeeping

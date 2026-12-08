@@ -8,7 +8,7 @@ redirect_from:
 
 *This section is under construction. All its pages are new.*
 
-Far Eastern Buddhism is the Mahayana Buddhism of China, Korea and Japan, with Vietnam, which received it from China. Buddhism reached China in the first centuries CE, along the trade routes of Central Asia, and over the following centuries Chinese thinkers made it their own. They built new schools on the Indian sutras, and from China these passed to Korea and Japan. Torchinov observes that in the Far East the doctrine of the Tathagatagarbha, the Buddha nature in all beings, became the core of the Tiantai, Huayan and Chan schools. See [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html).
+Far Eastern Buddhism is the Mahayana Buddhism of China, Korea and Japan, with Vietnam, which received it from China. Buddhism reached China in the first centuries CE, along the trade routes of Central Asia, and over the following centuries Chinese thinkers made it their own. They built new schools on the Indian sutras, and from China these passed to Korea and Japan. Torchinov observes that in the Far East the doctrine of the Tathagatagarbha, the Buddha nature in all beings, became the core of the Tiantai, Huayan and Chan schools. See [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html).
 
 ## Contents
 
@@ -30,7 +30,7 @@ Far Eastern Buddhism is the Mahayana Buddhism of China, Korea and Japan, with Vi
 - [Glossary](/buddhism/far_eastern/glossary.html)
 - [Bibliography](/buddhism/far_eastern/bibliography.html)
 
-For the Indian background see [Buddhism](/buddhism/), in particular [Yogacara](/buddhism/yogacara.html) and [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html), by Evgeny Torchinov, and for the Tibetan tradition see [Tibetan Buddhism](/buddhism/vajrayana/).
+For the Indian background see [Buddhism](/buddhism/), in particular [Yogacara](/buddhism/mahayana/yogacara.html) and [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html), by Evgeny Torchinov, and for the Tibetan tradition see [Tibetan Buddhism](/buddhism/vajrayana/).
 
 ## Notes
 

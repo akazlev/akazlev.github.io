@@ -1,6 +1,8 @@
 ---
 layout: page
 title: The Buddha and His Teaching
+redirect_from:
+  - /buddhism/buddha.html
 ---
 
 ## The Buddha
@@ -22,9 +24,9 @@ The Buddha's teaching is called the Dharma (Pali *Dhamma*). It is usually summar
 - **The Noble Eightfold Path.** Right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness and right concentration. It is grouped into ethical conduct (*sila*), meditation (*samadhi*) and wisdom (*prajna*).
 - **The three marks of existence.** All conditioned things are impermanent (*anicca*), unsatisfactory (*dukkha*) and without self (*anatta*).
 - **Dependent origination** (*pratityasamutpada*). Every phenomenon arises in dependence on conditions. The classical formula is a chain of twelve links, from ignorance through craving and clinging to birth, ageing and death.
-- **The five aggregates** (*skandhas*). What we call a person is form, feeling, perception, volitional formations and consciousness. None of them is a self. See [the Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html).
+- **The five aggregates** (*skandhas*). What we call a person is form, feeling, perception, volitional formations and consciousness. None of them is a self. See [the Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html).
 - **Karma and rebirth.** Intentional action has consequences that carry on through a series of lives, until craving and ignorance end.
-- **Nirvana.** The ending of craving, hatred and delusion, which is the goal. See [Nirvana](/buddhism/nirvana.html).
+- **Nirvana.** The ending of craving, hatred and delusion, which is the goal. See [Nirvana](/buddhism/original/nirvana.html).
 
 The Buddha declined to answer a set of metaphysical questions, such as whether the world is eternal or whether the enlightened one exists after death, on the ground that they do not lead to liberation. Later schools did not keep to this silence, and many of the pages in this section describe the metaphysics they built.
 
@@ -32,7 +34,7 @@ The Buddha declined to answer a set of metaphysical questions, such as whether t
 
 A Buddhist "takes refuge" in the Buddha, the Dharma and the Sangha, the community of monks and nuns (in a wider sense, of all practitioners). The tradition has two orders of followers, those who leave home to follow the monastic discipline (*vinaya*) and the lay supporters.
 
-See also: [History of Buddhism](/buddhism/history.html), [Theravada](/buddhism/theravada.html), [Mahayana](/buddhism/mahayana.html).
+See also: [History of Buddhism](/buddhism/history.html), [Theravada](/buddhism/theravada/theravada.html), [Mahayana](/buddhism/mahayana/mahayana.html).
 
 ## Notes
 

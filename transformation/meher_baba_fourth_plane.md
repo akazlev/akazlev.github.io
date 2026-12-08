@@ -2,6 +2,7 @@
 layout: page
 title: "21.9 Meher Baba - The Dangers and Traps of the Fourth Plane"
 redirect_from:
+  - /metaphysics/enlightenment/meher_baba_fourth_plane.html
   - /metaphysics/spiritual_enlightenment_p4/meher_baba_the_dangers_and_traps_of_the_fourth.html
 ---
 

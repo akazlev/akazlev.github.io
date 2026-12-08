@@ -11,11 +11,11 @@ The Vajrayana ("diamond vehicle"), also called Mantrayana, Tantrayana or Tantric
 
 The word *tantra* ("thread", "continuum") means both a class of texts, which present themselves as the teaching of the Buddha, and the practice they describe. The tantras take the Mahayana view that all things are empty and that all beings have the Buddha nature, and they add that this nature can be realised directly by transforming experience, instead of by renouncing it. The result is described as Buddhahood "in this very life", where the sutra path takes many lifetimes.
 
-The Tibetan tradition describes the Vajrayana as the "result vehicle" (*phalayana*): the practitioner takes the goal as the path, by seeing himself and the world as already enlightened. See [The Buddha nature](/buddhism/buddha_nature.html).
+The Tibetan tradition describes the Vajrayana as the "result vehicle" (*phalayana*): the practitioner takes the goal as the path, by seeing himself and the world as already enlightened. See [The Buddha nature](/buddhism/mahayana/buddha_nature.html).
 
 ## The foundations
 
-All tantric practice rests on the Mahayana foundation: renunciation, the resolve to attain Buddhahood for the sake of beings (*bodhicitta*; see [The bodhisattva](/buddhism/bodhisattva.html)), and the view of emptiness (see [Shunyata](/buddhism/shunyata.html)). The Tibetan tradition holds that without this base the tantric methods are dangerous or useless.
+All tantric practice rests on the Mahayana foundation: renunciation, the resolve to attain Buddhahood for the sake of beings (*bodhicitta*; see [The bodhisattva](/buddhism/mahayana/bodhisattva.html)), and the view of emptiness (see [Shunyata](/buddhism/mahayana/shunyata.html)). The Tibetan tradition holds that without this base the tantric methods are dangerous or useless.
 
 ## The teacher and empowerment
 

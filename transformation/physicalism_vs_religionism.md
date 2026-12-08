@@ -2,6 +2,7 @@
 layout: page
 title: "21.7 Physicalism vs Religionism"
 redirect_from:
+  - /metaphysics/enlightenment/physicalism_vs_religionism.html
   - /metaphysics/spiritual_enlightenment_p4/physicalism_vs_religionism.html
 ---
 

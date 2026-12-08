@@ -1,6 +1,8 @@
 ---
 layout: page
 title: The Yogacara School of the Mahayana Buddhist Philosophy – Trends and Subdivisions
+redirect_from:
+  - /buddhism/yogacara_torchinov.html
 ---
 
 **Evgeny A. Torchinov** (Tortchinov), St Petersburg State University, Russia
@@ -53,9 +55,9 @@ In any case the Yogacara school is one of the most profound and subtle of the In
 
 ## See also
 
-- [Yogacara (Vijnanavada) Buddhism](/buddhism/yogacara.html)
-- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html), by the same author
-- [The three bodies of the Buddha](/buddhism/trikaya.html)
+- [Yogacara (Vijnanavada) Buddhism](/buddhism/mahayana/yogacara.html)
+- [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html), by the same author
+- [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html)
 
 ## Notes
 

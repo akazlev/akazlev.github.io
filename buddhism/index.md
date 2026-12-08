@@ -13,22 +13,22 @@ Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of the
 
 **The Buddha and the early tradition**
 
-- [The Buddha and his teaching](/buddhism/buddha.html) – new
+- [The Buddha and his teaching](/buddhism/original/buddha.html) – new
 - [History of Buddhism](/buddhism/history.html) – new
-- [Theravada Buddhism](/buddhism/theravada.html) – new
-- [Nirvana](/buddhism/nirvana.html) – new
+- [Theravada Buddhism](/buddhism/theravada/theravada.html) – new
+- [Nirvana](/buddhism/original/nirvana.html) – new
 
 **The Mahayana**
 
-- [Mahayana Buddhism](/buddhism/mahayana.html) – new
-- [Madhyamika Buddhism](/buddhism/madhyamika.html) – new
-  - [Shunyata](/buddhism/shunyata.html) – restored
-- [Yogacara (Vijnanavada) Buddhism](/buddhism/yogacara.html) – restored, expanded
-  - [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html) – Evgeny Torchinov
-- [The bodhisattva](/buddhism/bodhisattva.html) – new
-- [The Buddha nature](/buddhism/buddha_nature.html) – restored
-- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html) – Evgeny Torchinov
-- [The three bodies of the Buddha: Dharmakaya, Sambhogakaya, Nirmanakaya](/buddhism/trikaya.html) – new
+- [Mahayana Buddhism](/buddhism/mahayana/mahayana.html) – new
+- [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html) – new
+  - [Shunyata](/buddhism/mahayana/shunyata.html) – restored
+- [Yogacara (Vijnanavada) Buddhism](/buddhism/mahayana/yogacara.html) – restored, expanded
+  - [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html) – Evgeny Torchinov
+- [The bodhisattva](/buddhism/mahayana/bodhisattva.html) – new
+- [The Buddha nature](/buddhism/mahayana/buddha_nature.html) – restored
+- [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html) – Evgeny Torchinov
+- [The three bodies of the Buddha: Dharmakaya, Sambhogakaya, Nirmanakaya](/buddhism/mahayana/trikaya.html) – new
 
 **The Vajrayana**
 

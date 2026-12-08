@@ -1,9 +1,11 @@
 ---
 layout: page
 title: Yogacara (Vijnanavada) Buddhism
+redirect_from:
+  - /buddhism/yogacara.html
 ---
 
-Yogacara ("the practice of yoga"), also called **Vijnanavada** ("the doctrine of consciousness"), **Vijnaptimatra** or **Cittamatra** ("mind only"), is the second great philosophical school of the Mahayana, after the [Madhyamika](/buddhism/madhyamika.html).
+Yogacara ("the practice of yoga"), also called **Vijnanavada** ("the doctrine of consciousness"), **Vijnaptimatra** or **Cittamatra** ("mind only"), is the second great philosophical school of the Mahayana, after the [Madhyamika](/buddhism/mahayana/madhyamika.html).
 
 ## Origin and development
 
@@ -11,7 +13,7 @@ The Vijnanavada began to take shape about 150 CE with the *Samdhinirmocana Sutra
 
 The *Samdhinirmocana* and *Lankavatara* were especially influential in the formulation of the doctrines of the Yogacara school. By tradition it was founded by two brothers, Asanga and Vasubandhu, natives of north-western India, in the fourth or fifth century. Vasubandhu, because of his great learning, was given the singular honour of being called "the second Buddha". Another source of Yogacara teaching was Asanga's little-known teacher Maitreyanatha, who has been called the true founder of the school.[^sharma]
 
-Asanga and Vasubandhu were encyclopaedic systematisers. They developed ideas already established in older writings such as the Abhidharma, the Prajnaparamita and the *Lankavatara*, and gave definitive form to earlier Mahayana concepts: the ten stages (*bhumis*) of the bodhisattva's development, the three "bodies" of the Buddha ([*trikaya*](/buddhism/trikaya.html)), the three states or levels of self-being (*svabhava*), and the theory that reality is consciousness only.[^conze2]
+Asanga and Vasubandhu were encyclopaedic systematisers. They developed ideas already established in older writings such as the Abhidharma, the Prajnaparamita and the *Lankavatara*, and gave definitive form to earlier Mahayana concepts: the ten stages (*bhumis*) of the bodhisattva's development, the three "bodies" of the Buddha ([*trikaya*](/buddhism/mahayana/trikaya.html)), the three states or levels of self-being (*svabhava*), and the theory that reality is consciousness only.[^conze2]
 
 This last is the most important aspect of Vijnanavada. The school differs from the Prajnaparamita and the anti-metaphysical Madhyamika approach in that it gives a positive, qualitative description of Absolute Reality, which it describes as being of the nature of pure Consciousness (*vijnana*), "consciousness-only" (*vijnanamatrata*, *vijnaptimatrata*) or "Mind-only" (*cittamatra*).
 
@@ -27,9 +29,9 @@ The school also teaches the three natures (*trisvabhava*): the imagined (*parika
 
 Dignaga, Dharmakirti, Shantarakshita, Kamalashila and Ratnakirti belong to the later Yogacara. Dignaga and Dharmakirti were logicians and epistemologists whose work shaped the Tibetan tradition of debate and reasoning. Shantarakshita and Kamalashila took Yogacara ideas into Tibet in the eighth century, within a synthesis with Madhyamika. Some of the Mahasiddhas, the tantric "great adepts", are traditionally said to have studied at the great monastic universities such as Nalanda, where Yogacara was taught.[^mahasiddhas]
 
-- [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html), by Evgeny Torchinov, distinguishes the three subschools.
-- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html), by Evgeny Torchinov, considers the Tathagatagarbha synthesis.
-- [The three bodies of the Buddha](/buddhism/trikaya.html).
+- [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html), by Evgeny Torchinov, distinguishes the three subschools.
+- [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html), by Evgeny Torchinov, considers the Tathagatagarbha synthesis.
+- [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 
 ## Chinese Vijnanavada
 

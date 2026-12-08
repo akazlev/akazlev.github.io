@@ -13,7 +13,7 @@ Buddhism reached China in the first century CE or earlier, brought by merchants 
 
 The Chinese tradition took over Buddhism and reshaped it. Its main developments were these.
 
-- **The Buddha nature.** The Chinese schools took the Tathagatagarbha teaching (see [The Buddha nature](/buddhism/buddha_nature.html)) as the centre of their thought, and read it as a positive reality in all beings, and even in inanimate things. On the point of translation, see the section on Chinese Vijnanavada in [Yogacara Buddhism](/buddhism/yogacara.html).
+- **The Buddha nature.** The Chinese schools took the Tathagatagarbha teaching (see [The Buddha nature](/buddhism/mahayana/buddha_nature.html)) as the centre of their thought, and read it as a positive reality in all beings, and even in inanimate things. On the point of translation, see the section on Chinese Vijnanavada in [Yogacara Buddhism](/buddhism/mahayana/yogacara.html).
 - **Comprehensive classifications.** Each major school ordered the sutras by a scheme of "classification of teachings" (*panjiao*), with its own text at the summit.
 - **Monastic and lay institutions.** Buddhism was bound up with the state, with the Chinese emphasis on family and ritual, and with Confucian and Daoist ideas.
 
@@ -21,8 +21,8 @@ The Chinese tradition took over Buddhism and reshaped it. Its main developments 
 
 By the Sui and Tang dynasties (581–907) the main schools had formed.
 
-- **Sanlun** ("Three Treatises"), the Chinese Madhyamika, systematised by Jizang (549–623). See [Madhyamika Buddhism](/buddhism/madhyamika.html).
-- **Faxiang** (Weishi), the Chinese Yogacara, founded by Xuanzang (602–664) and Kuiji (632–682), following Xuanzang's journey to India (629–645). See [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html). It declined after the Tang, though its ideas continued.
+- **Sanlun** ("Three Treatises"), the Chinese Madhyamika, systematised by Jizang (549–623). See [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html).
+- **Faxiang** (Weishi), the Chinese Yogacara, founded by Xuanzang (602–664) and Kuiji (632–682), following Xuanzang's journey to India (629–645). See [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html). It declined after the Tang, though its ideas continued.
 - **Tiantai** and **Huayan**. See [Tiantai and Huayan](/buddhism/far_eastern/tiantai_huayan.html).
 - **Chan**. See [Chan and Zen](/buddhism/far_eastern/chan_zen.html).
 - **Pure Land**. See [Pure Land Buddhism](/buddhism/far_eastern/pure_land.html).

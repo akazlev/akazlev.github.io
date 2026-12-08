@@ -1,13 +1,15 @@
 ---
 layout: page
 title: The Three Bodies of the Buddha
+redirect_from:
+  - /buddhism/trikaya.html
 ---
 
 The *trikaya* ("three bodies") is the Mahayana doctrine that the Buddha has three aspects or modes of being. It is a theological idea with a metaphysical side: it makes the Buddha a manifestation of the Absolute at three levels. The Yogacara masters gave it its definitive form, and it passed to the Chinese and Tibetan traditions.[^yogacara]
 
 ## Dharmakaya
 
-*Dharmakaya* means the "body of the Dharma" or "truth body". In the early schools it meant the Buddha's teaching, or the sum of qualities in which he lives on after death. In the Mahayana it becomes the Buddha's own ultimate nature, which is the same as the nature of all things: emptiness, or in the Yogacara and Tathagatagarbha traditions the pure Absolute Mind. It has no form, and it is the source of the other two bodies. See [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html), where Torchinov describes it as positive and non-empty, with the four qualities of eternity, bliss, self and purity.
+*Dharmakaya* means the "body of the Dharma" or "truth body". In the early schools it meant the Buddha's teaching, or the sum of qualities in which he lives on after death. In the Mahayana it becomes the Buddha's own ultimate nature, which is the same as the nature of all things: emptiness, or in the Yogacara and Tathagatagarbha traditions the pure Absolute Mind. It has no form, and it is the source of the other two bodies. See [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html), where Torchinov describes it as positive and non-empty, with the four qualities of eternity, bliss, self and purity.
 
 ## Sambhogakaya
 
@@ -27,6 +29,6 @@ The scheme has been compared with emanationist cosmologies such as that of [Neop
 
 ## Notes
 
-[^yogacara]: See [Yogacara Buddhism](/buddhism/yogacara.html), and the chapter on the trikaya in Asanga's *Mahayanasamgraha*, mentioned in [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html).
+[^yogacara]: See [Yogacara Buddhism](/buddhism/mahayana/yogacara.html), and the chapter on the trikaya in Asanga's *Mahayanasamgraha*, mentioned in [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html).
 
 *New page. The Kheper.net Buddhism index listed three separate pages, on the Dharmakaya, the Sambhogakaya and the Nirmanakaya, none of which is in the recovered material. They are replaced here by a single page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*

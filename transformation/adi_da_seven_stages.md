@@ -2,6 +2,7 @@
 layout: page
 title: "21.3 Adi Da’s “seven stages of life\""
 redirect_from:
+  - /metaphysics/enlightenment/adi_da_seven_stages.html
   - /metaphysics/spiritual_enlightenment_p4/adi_das_seven_stages_of_life.html
 ---
 
