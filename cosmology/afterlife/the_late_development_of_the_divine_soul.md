@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.7 The late development of the Divine Soul"
+title: "The late development of the Divine Soul"
 redirect_from:
   - /metaphysics/afterlife/the_late_development_of_the_divine_soul.html
 ---

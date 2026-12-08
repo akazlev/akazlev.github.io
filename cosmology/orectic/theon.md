@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes"
+title: "Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes"
 redirect_from:
   - /metaphysics/cosmology/orectic/theon.html
 ---
@@ -278,7 +278,7 @@ Claude adds
 >
 > The two-zone discovery survives precisely *because* it predicts a *divergence* the cultural-template hypothesis wouldn't — different sensoria seeing different territory — which is exactly why it's your strongest empirical card. Convergence is weak evidence, structured *divergence-plus-explanation* is strong.
 
-## 21.3 The concept of the numinous 
+## The concept of the numinous 
 
 The German philosopher and theologian **Rudolf Otto** in *The Idea of the Holy* (1923) argues that there is one common factor in all religious experience, independent of the cultural background, which he calls the *numinous*. I remember when I first encountered this word reading Jung, who referred to archetypes as having a "numinous" quality (Jung is renowned for his use of obscure words). According to Otto this has two aspects:
 
@@ -318,7 +318,7 @@ Although these deities are usually related to a single creation, due to the limi
 
 /c[<u>o</u>](http://bardo.md)smology/physical/kamaloka.md
 
-## 21.4 Kamaloka
+## Kamaloka
 
 Kamaloka is a Sanskrit-derived term meaning "place of desire". It is used in two different meanings in Buddhism (as *Kama-dhatu*, one of the three realms of rebirth) and Theosophy (as the initial purgatory-like after-life plane of existence, including not just conventional sentient beings but many hierarchies of gods). Both meanings are relevant here. Following synopsis from Google Gemini search summary:
 
@@ -362,7 +362,7 @@ The Illusion of Creation mentioned here is remarkably similar to the story of th
 
 /c[<u>o</u>](http://bardo.md)smology/orectic/duality.md
 
-## 21.4 Emanation, Gnosticism, and the nature of good and evil
+## Emanation, Gnosticism, and the nature of good and evil
 
 Back in the 90s, when I was studying various comparative esoteric systems, trying to fit it together in one big picture, in my autistic, pattern sorting manner, I noticed there are basically two different types of emanationist cosmology and Metaphysics - the continuous (standard emanation) and the dualistic.
 
@@ -407,7 +407,7 @@ Table. 19-2. The three-layered Gnostic cosmology
 
 Despite being a three tiered cosmos, Gnostic cosmology is strongly dualistic, as it features the transcendent world of spiritual Aeons, the Pleroma, and a lower or inferior reality, which is the cosmos, the physical universe ruled by negative powers or archons. In contrast to the strong ethical and world affirming slant of Zoroastrianism, it is not good thoughts, words, and deeds, but transcendent insight and gnosis, that confers salvation. In keeping with the ascetic approach of Indian yoga and Christian mysticism this means rejecting the material universe. As mentioned this conflates the two types of dualism, so matter is evil (Gnosticism, Manichaeism), or at the very least ontologically inferior (Platonism, Advaita), and spirit is good.
 
-## 21.4 The pre-modern, mythic afterlife 
+## The pre-modern, mythic afterlife 
 
 This was one of the earliest afterlife systems with individual judgment, influencing later Abrahamic traditions.
 
@@ -434,7 +434,7 @@ Zoroastrian ideas were taken up by the ancient Hebrews during the Babylonian Exi
 
 **See also:**
 
-- [21. The Orectic density](/cosmology/orectic/orectic.html)
+- [The Orectic density](/cosmology/orectic/orectic.html)
 - [The Orectic Reality](/cosmology/orectic/orectic_reality.html)
 - [The Primary Orectic](/cosmology/primary_orectic.html)
 

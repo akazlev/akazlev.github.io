@@ -1,6 +1,8 @@
 ---
 layout: page
-title: "21.8 Mirra’s description of the vital world"
+title: "Mirra’s description of the vital world"
+redirect_from:
+  - /metaphysics/vital_world.html
 ---
 
 <!-- suggested final location: /aurobindo/vital_world.md -->
@@ -31,13 +33,13 @@ Reading the work of The Mother when I was in my late 20s and early 30s, I was am
 >
 > The ultimate goal in this yoga is not to destroy the vital, but to purify and convert it. Once the vital nature is transformed, its intense energy, spontaneity, and enthusiasm become a powerful instrument for the Divine work.
 
-## 21.9 The necessity of barriers 
+## The necessity of barriers 
 
 Mirra's description makes me think that schizophrenia and paranoia are actually valid insights on the dynamics of the (klippotic and quasi-klippotic) astral and lower thumotic physical that come about because the healthy barriers between the ego and these prakritic universes dissolve.
 
 Dissolving barriers was the tragic fate that befell my former university lecturer and former Ayn Rand objectivist and scientologist Moshe Kroy. Moshe was a brilliant (integrating Descartes, Existentialism, and Shankara (Advaita Vedanta)) yet half crazy figure, the original tinfoil conspiracy theorist long before 4Chan, QAnon, or Groypers. He taught a technique called “The Burning” where he taught people to dissolve karmic blockages through visualising then being burnt up, releasing the psychic energy through primal screaming (imagining screaming in pain because you’re being burnt), The technique worked but had no safety rails. Moshe dissolved his healthy ego boundaries and was entity possessed (as there was nothing to keep out the astral sea) and eventually killed himself.
 
-## 21.10 Religion and the adverse entropic forces
+## Religion and the adverse entropic forces
 
 One of the most interesting things about this zone is Mirra's reference to the relation between “vital beings” and religion. If I recall, in the *Agenda* she said that in every Church she entered (I assume in Paris) there was a vital being (an entropic entity). The implication being that these beings parasite the emotions of worshippers. If a worshipper is praying sincerely that are at the Pathic register. An entropic being is a low Prakriti2. Therefore human devotion would be a high source of energy they could feed on. In Gurdjieff Ouspenky terms, if default thinking is H48, devotion would be H24, and entropic entities H96 (“eaten by the Moon”).
 
@@ -57,7 +59,7 @@ At higher degrees, planes, and prakritic universes reality seems to become forml
 
 /western_esotericism/bohme/(pages).md
 
-## 21.12 Jakob Böhme 
+## Jakob Böhme 
 
 The following is edited from a Session with GPT-5.6 Sol (15 July 2026). Böhme is interesting because, as with Radhasoami in the Dharmic religions, he represents an outlier in western mysticism, and indeed in mysticism in general. I interpret this by hypothesising that Böhme presents a Thumotic density perspective, whereas most mysticism is from a Pathic, Noetic, or highly inward (ℬ_kāraṇa) perspective. This sheds further light on the nature of this important intermediate region.
 

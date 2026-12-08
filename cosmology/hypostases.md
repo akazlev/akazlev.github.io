@@ -1,9 +1,11 @@
 ---
 layout: page
-title: "8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds"
+title: "Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds"
+redirect_from:
+  - /metaphysics/hypostases.html
 ---
 
-## 8.1 Consciousness and cosmology 
+## Consciousness and cosmology 
 
 Kashmir Shaivism, which is a practical yogic system first and foremost, is concerned with the relationship between individual and universal consciousness. It emphasises Realisation of the Absolute first, but also describes the nature of creation, as the Self-manifestation of the Absolute or Shiva consciousness, through Shiva’s own power of creation or Shakti.
 
@@ -23,7 +25,7 @@ In terms of the four dimensions of reality model, this gives:
 
 - Self-negation, involution (matter, prakriti)
 
-## 8.2 Kabbalah - ten sefirot and four worlds
+## Kabbalah - ten sefirot and four worlds
 
 Kabbalah is similar to Neoplatonism - it explains the universe’s origin through divine emanation. It describes reality as a progressive unfolding of the Infinite God, known as En Sof, this being the Unmanifest Absolute, into the finite world. Although it's also similar to Kashmir Shaivism, it feels closer to Neoplatonism, since Kashmir Shaivism is more about the transcendent Self, a concept that doesn't really appear in Kabbalah, which is more monotheistic rather than monistic, God as the Other that feels external. Nevertheless it would be easy to create a comparative table between the three:
 
@@ -57,7 +59,7 @@ In Lurianic Kabbalah a fifth universe - Adam Kadmon, is added on top of Atzilut.
 
 Whereas exoteric or normative religion identifies the supernatural Presence or cosmic creative power with the Absolute, flattening the entire series of hypostases into a natural supernatural duality, esotericism explains reality in terms of a series of hypostases, in which God the creator, the demiurge, the worldbuilder, the numinous supernatural presence appears quite low on the scale or hierarchy. This is because most of Reality is totally transcendent. This is like Freud’s iceberg model of the mind but flipped upside down, in that it is only the very lowest aspect of consciousness that is apparent. In Neoplatonism and Renaissance Hermeticism this is referred to as the World soul, the pantheistic divine presence within matter, gives rise to / emanates phusis. In Kabbalah the seven lower sefirot, including shekinah the indwelling female Divine personality or presence within the physical cosmos, and Ze’er Anpin as the male polarity. In Gnosticism this appears as a negative polarity as the Demiurge and archons.
 
-## 8.3 Notation for the hypostases 
+## Notation for the hypostases 
 
 *Note on my development of the conce*pt. I originally thought the notation for the hypostases is derived from **Proodos** (πρόοδος). The contemporary meaning is progress, advancement, or moving forward - from pro- (forward) and hodos (road or way) - would constitute a nice synonym of Evolution. As with similar concepts in Kashmir Shaivism, proodos refers to a divine procession or "going forth". It describes the metaphysical process by which the ultimate reality (the "One") generates or overflows to manifest the rest of the universe, before eventually returning to its source (*epistrophe*). Originally I chose uppercase Pi (Π) for the Emanation axis, the proceeding of Being from the One (the Absolute). Claude however suggested ℋ (calligraphic H). Therefore in updating and posting these pages I updated the notation.
 

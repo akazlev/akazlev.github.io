@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "15.4. The Reflexive Universe"
+title: "The Reflexive Universe"
 redirect_from:
+  - /metaphysics/gross_physical/reflexive_universe.html
   - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/the_reflexive_universe.html
 ---
 

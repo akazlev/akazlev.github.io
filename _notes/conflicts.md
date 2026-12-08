@@ -15,7 +15,7 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 1. **Orectic, three sets.** `/cosmology/orectic/` (new Big Picture: `index`, `orectic`, `theon`), `/cosmology/orectic/orectic_reality.md` (old Kheper "The Orectic Reality") and `/cosmology/primary_orectic.md`.
 2. **Subtle physical.** `/cosmology/subtle_physical.md` (old: Hylzoetic, Zoetic, Zoeidolic) and `/cosmology/subtle_physical_big_picture.md` (new, chapter 17).
 3. **Astral.** `/cosmology/astral.md` and `/cosmology/mapping_the_astral.md` (old) vs `/cosmology/astral/` (old folder) vs `/cosmology/eidolic/` (new Big Picture "Eidolic (Astral)").
-4. **Reflexive universe / Arthur Young.** `/metaphysics/gross_physical/reflexive_universe.md` (15.4) vs `/theory_of_everything/arthur_young.md`, `three_worlds.md`, `universal_science.md`. Possibly move 15.4 into `theory_of_everything/` and leave a short pointer.
+4. **Reflexive universe / Arthur Young.** `/cosmology/gross_physical/reflexive_universe.md` (15.4) vs `/theory_of_everything/arthur_young.md`, `three_worlds.md`, `universal_science.md`. Possibly move 15.4 into `theory_of_everything/` and leave a short pointer.
 5. **Co-action compass (Haskell).** `/metaphysics/polarity/co-action.md` (13.2) vs `/theory_of_everything/unified_science/coaction.md` and `coaction.svg`.
 6. **Intermediate zone.** `/transformation/intermediate_zone.md` (21.8) vs `/aurobindo/intermediate_zone.md`.
 7. **Vital world.** `/metaphysics/vital_world.md` (21.8 Mirra's description) vs `/aurobindo/mirra_cosmology.md`.
@@ -36,7 +36,7 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 
 ## B. Pages that may be in the wrong place
 
-- `/metaphysics/gross_physical/` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
+- `/cosmology/gross_physical/` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
 - `/cosmology/afterlife/` may belong in `/cosmology/` or `/microcosm/`.
 - `/occultism/index.md` still carries a note about a missing Tree of Life diagram.
 - `/metaphysics/` still has about 25 chapter pages flat at the top level.

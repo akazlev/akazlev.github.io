@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "3.3 Four directions of manifestation - Involution, Emanation, Prakriti, and Evolution"
+title: "Four directions of manifestation - Involution, Emanation, Prakriti, and Evolution"
 redirect_from:
   - /metaphysics/directions_of_manifestation.html
 ---
@@ -61,7 +61,7 @@ This allows a reconciliation of esoteric emanationism, subtle-body cosmology, an
 
 probably /metaphysics/
 
-## 3.4 Neoplatonism and Kashmir Shaivism 
+## Neoplatonism and Kashmir Shaivism 
 
 Metaphysical systems like Neoplatonism and Kashmir Shaivism have both similarities and differences regarding stages of emanation, creation, and/or involution of consciousness through a number of specific stages.
 

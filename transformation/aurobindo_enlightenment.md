@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.2 Sri Aurobindo's enlightenment experiences"
+title: "Sri Aurobindo's enlightenment experiences"
 redirect_from:
   - /metaphysics/enlightenment/aurobindo_enlightenment.html
   - /metaphysics/spiritual_enlightenment_p4/sri_aurobindo_s_enlightenment.html

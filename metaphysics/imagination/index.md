@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "9. Maya and cosmic imagination"
+title: "Maya and cosmic imagination"
 ---
 
-## 9.1 The origin of form 
+## The origin of form 
 
 How does the One Absolute become the Many? In acosmist philosophies such as Parmenides and Advaita Vedanta, multiplicity is only appearance, whereas in Neoplatonism, Kashmir Shaivism, Sufism, and Kabbalah, it is a real transformation or emanation of the One.
 

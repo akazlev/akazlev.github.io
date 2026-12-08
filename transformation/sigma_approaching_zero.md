@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.6 Spiritual evolution as σ approaching 0"
+title: "Spiritual evolution as σ approaching 0"
 redirect_from:
   - /metaphysics/enlightenment/sigma_approaching_zero.html
   - /metaphysics/spiritual_enlightenment_p4/spiritual_evolution_as_approaching_0.html

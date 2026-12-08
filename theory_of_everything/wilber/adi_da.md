@@ -24,7 +24,7 @@ And so it goes.
 
 **See also:**
 
-- [21.3 Adi Da’s “seven stages of life\"](/transformation/adi_da_seven_stages.html)
+- [Adi Da’s “seven stages of life\"](/transformation/adi_da_seven_stages.html)
 
 ## Notes
 

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "9.3 Maya and Mahamaya"
+title: "Maya and Mahamaya"
 ---
 
 It seems to me logical to identify Maya and cosmic Imagination. In both cases a transcendent Absolute generates a power of creating form and multiplicity, this cosmic creative power has an individual as well as a universal quality, and that this formative power is intermediate between the divine and the lower creation. Here is what GPT-5.6 had to say on this in response to my prompt (edited)
@@ -121,7 +121,7 @@ GPT-5.6 synthesis:
 >
 > **The Infinite gives itself finite form through a power that measures without necessarily falsifying, differentiates without necessarily severing, and images without exhausting its source.**
 
-## 9.4 Mental Maya
+## Mental Maya
 
 The term Mental Maya is from Sri Aurobindo, who contrasts it with Overmind Maya. We might say Mental Maya, Bound imagination, and delusion (Buddhist Klesha) are all fairly synonymous. I interpret this as the whirl of delusion and negative imagination, not just anxieties, daydreams, fantasies, hopes and regrets, but also the whole process by which this bound imagination works. In Buddhism this is called samsara.
 

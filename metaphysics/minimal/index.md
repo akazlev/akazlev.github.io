@@ -5,4 +5,4 @@ title: Minimal
 
 <!-- Auto-generated contents page: edit freely. -->
 
-- [2. Minimal metaphysics](/metaphysics/minimal/minimal_metaphysics.html)
+- [Minimal metaphysics](/metaphysics/minimal/minimal_metaphysics.html)

@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "21. The Orectic density"
+title: "The Orectic density"
 redirect_from:
   - /metaphysics/cosmology/orectic/orectic.html
 ---
 
-## 21.1 Choosing the right term
+## Choosing the right term
 
 There doesn't seem to be a standard or universal intuitive term for the intermediate principle. Kama, Nervous, Astral, Imaginal, Vital, Psychic (colloquial New Age), even “supernatural” (as most such experiences pertain to the Theon nervous/ Mirra vital plane), “spirit world”, etc, all partially overlapping but sometimes quite distinct.
 
@@ -80,7 +80,7 @@ Using the four stratum typology would imply a whole additional major prakritic d
 
 **See also:**
 
-- [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
+- [Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
 
 ## Notes
 

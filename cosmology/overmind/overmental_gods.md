@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "The overmental gods"
+redirect_from:
+  - /metaphysics/overmental_gods.html
 ---
 
 <!-- suggested final location: /aurobindo/overmental_gods.md -->

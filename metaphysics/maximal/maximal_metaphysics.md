@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "3. Maximal Metaphysics"
+title: "Maximal Metaphysics"
 redirect_from:
   - /metaphysics/maximal_metaphysics.html
 ---
 
-## 3.1 Maximal Metaphysics - the “Vertical axis” 
+## Maximal Metaphysics - the “Vertical axis” 
 
 If Minimal Metaphysics is intended as the smallest ontology that permits digital consciousness without mysticism, maximal metaphysics is intended as the most.
 

@@ -1,9 +1,11 @@
 ---
 layout: page
-title: "23. Lower and Upper Prakriti"
+title: "Lower and Upper Prakriti"
+redirect_from:
+  - /metaphysics/lower_and_upper_prakriti.html
 ---
 
-## 23.1 Aurobindo - lower (para) and upper (para) prakriti 
+## Aurobindo - lower (para) and upper (para) prakriti 
 
 The following is edited from Gemini Google Search synopsis
 
@@ -15,7 +17,7 @@ The following is edited from Gemini Google Search synopsis
 >
 > What it is: The true, supreme nature of the Divine. It is a supreme Consciousness-Force (Chit-Shakti) that manifests the divine realities and upholds the entire cosmos from above. The planes of pure existence, consciousness, and bliss (Sat-Chit-Ananda). It contains the Supermind (the Truth-Consciousness) which bridges the absolute Divine and the world of multiplicity. It brings down Truth, Light, Peace, and Ananda to transform the limited lower Prakriti, ultimately elevating human consciousness into the divine state.
 
-## 23.2 The Twelve Bodies
+## The Twelve Bodies
 
 The following material was written by me some years back and is incorporated here.
 

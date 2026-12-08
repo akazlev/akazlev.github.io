@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "9.5 Degrees of Maya or Cosmic imagination"
+title: "Degrees of Maya or Cosmic imagination"
 ---
 
 In considering Kashmir Shaivite, Aurobindo Maya, and ibn Arabi’s Khayal al-Mutlaq, it seems that might be a series like this:

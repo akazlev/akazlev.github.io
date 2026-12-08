@@ -41,7 +41,7 @@ The scheme was drawn from ecology, where the pair names are familiar, but Haskel
 
 **See also:**
 
-- [13.2 The Co-Action Compass](/metaphysics/polarity/co-action.html)
+- [The Co-Action Compass](/metaphysics/polarity/co-action.html)
 
 ## Notes
 

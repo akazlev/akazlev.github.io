@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.6 Radhasoami"
+title: "Radhasoami"
 redirect_from:
   - /metaphysics/afterlife/radhasoami.html
 ---

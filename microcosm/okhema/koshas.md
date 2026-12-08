@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "10.3 The five koshas"
+title: "The five koshas"
 redirect_from:
   - /metaphysics/okhema/koshas.html
 ---

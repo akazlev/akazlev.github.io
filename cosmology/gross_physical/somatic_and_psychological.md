@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "15.7 Terminology and somatic and psychological strata of the gross and subtle physical and the astral"
+title: "Terminology and somatic and psychological strata of the gross and subtle physical and the astral"
 redirect_from:
+  - /metaphysics/gross_physical/somatic_and_psychological.html
   - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/terminology_and_somatic_and_psychological.html
 ---
 

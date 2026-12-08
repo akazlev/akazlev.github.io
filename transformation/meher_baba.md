@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "21.5 Meher Baba"
+title: "Meher Baba"
 redirect_from:
   - /metaphysics/enlightenment/meher_baba.html
   - /metaphysics/spiritual_enlightenment_p4/meher_baba.html

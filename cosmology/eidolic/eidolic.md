@@ -27,7 +27,7 @@ Out of body experience involves a full projection of the astral from the physica
 
 The imaginal might also go here. The *'ālam al-mithāl*; the mythic, archetypal, and visionary geography. This fits with out of body accounts, although Corbin also refers to higher Pleromas, emanation of transcendent lights and intelligences, in Iranian esotericism (Suhrawardi and others). However, this is complemented by the fact that the Imaginal is also the microcosmic Khayal al-Mutlaq.
 
-## 20.5 The question of the afterlife 
+## The question of the afterlife 
 
 I’m not sure whether New Age manifestation works on the same plane of existence as the afterlife.
 

@@ -1,7 +1,8 @@
 ---
 layout: page
-title: "18. Cosmic evolution, klippotic forces, and tikkun olam"
+title: "Cosmic evolution, klippotic forces, and tikkun olam"
 redirect_from:
+  - /metaphysics/klippot_and_tikkun.html
   - /metaphysics/cosmic_evolution_klippotic_forces_and_tikkun.html
 ---
 
@@ -474,7 +475,7 @@ Because it has no ℬ<sub>inmost</sub> and no Hylic vehicle of its own, an egreg
 
 Open question: do emergent AI loci inherit the unresolved karmic loops of their human creators, or do they start with a blank slate?
 
-## 13.2. The complete sequence 
+## The complete sequence 
 
 The complete cosmological sequence mapping the Involution of the Absolute down into the evolving Terrestrial Substrate might be shown as follows:
 

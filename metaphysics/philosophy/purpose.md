@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "1. Purpose and methodological introduction"
+title: "Purpose and methodological introduction"
 redirect_from:
   - /metaphysics/philosophy/purpose_and_methodological_introduction.html
   - /metaphysics/purpose_and_methodological_introduction.html
 ---
 
-## 1.1 Introduction 
+## Introduction 
 
 This document began as some notes and other material written over several years, which I showed to three advanced Large Language Models. Their feedback was then incorporated.
 
@@ -26,7 +26,7 @@ For that reason, different kinds of claim appear side by side. Some are phenomen
 
 These registers need to be distinguished, even when they mutually illuminate one another. A phenomenological datum is not the same kind of claim as an esoteric correspondence; an esoteric correspondence is not the same kind of claim as a scientific hypothesis; and a scientific hypothesis is not the same kind of claim as an ethical imperative. The aim of this document is not to collapse these modes into one another, but to allow them to form a larger pattern.
 
-## 1.2. Core axioms
+## Core axioms
 
 (*Original by myself, expanded by GPT-5.5 High*; *need to be revised and updated*)
 

@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "6. Involution and Evolution"
+title: "Involution and Evolution"
 ---
 
-## 6.1 Cross-tradition definition 
+## Cross-tradition definition 
 
 Here we have the traditional cyclic vs the evolutionary ascent. To save reinventing the wheel I typed the above into Google to get a synopsis from Google Gemini search summary (27 July 2026). This covers several sources I often reference, but also adds some additional ones like Christian mysticism and Hermeticism. Significantly, Meher Baba isn't listed, perhaps because his unconventional definition of involution confused the algorithm:
 
@@ -121,7 +121,7 @@ MAK Note. I could go into much more detail on this as in the other topics, and i
 >
 > **Roberto Assagioli**: A psychoanalyst who founded **Psychosynthesis**. He explicitly translated these metaphysical realities into psychological blueprints, providing the historical handoff from esoteric theology to modern "transpersonal soul growth."
 
-## 6.2 From original to revised approach
+## From original to revised approach
 
 My original definition was based almost totally on Kashmir Shaivism. Along with Neoplatonism and Aurobindo Integral Vedanta this has always been one of my go to metaphysical systems. Specifically the idea of Shiva-Shakti, Shakti-tattva, Spanda, Bija, and so on, as transitional between the One Paramashiva and the infinite manifest reality.
 
@@ -129,7 +129,7 @@ Recently however I was talking to Google Gemini Search synopsis about ibn Arabi.
 
 In this chapter I replace the original Kashmir Shaivism analysis with a multi-teaching comparison and synthesis, a sort of esoteric + metaphysical perennial philosophy.
 
-## 6.3 Comparison and Synthesis
+## Comparison and Synthesis
 
 The following is from a discussion with Google Gemini Search synopsis (13 July 2026) relating to ibn Arabi and other esoteric systems.
 
@@ -153,7 +153,7 @@ The following is from a discussion with Google Gemini Search synopsis (13 July 2
 >
 > This is somewhat different to the Sufi cycle of ***Al-Mabda wa al-Ma'ad*** (The Origin and the Return). For Aurobindo, the ultimate goal isn't just to dissolve into the Absolute, but to bring the **Supramental Light** down into physical life to transform it. This can be compared to the cosmic function of the **Perfect Human** (*Al-Insan al-Kamil*) in Sufism—the being who bridges the highest heaven down into the lowest earth. The difference is that the perfect man or Qutb (the Pole) supports creation like the Hindu avatar (hence equivalent to the Aurobindo Overmind), whereas the supramental being transmutes it.
 
-## 6.4 The Divine Breath
+## The Divine Breath
 
 As part of the same discussion:
 
@@ -189,7 +189,7 @@ This ties in with Meher Baba
 
 > Following the Vedic and Upanishadic streams, Aurobindo positions *Ananda* (Delight) alongside *Sat* (Existence) and *Chit* (Consciousness) as the triune nature of the Absolute (*Sat-Chit-Ananda*). The universe is created out of **the sheer joy of manifestation**. The Divine involves itself into the density of the Inconscient just for the ecstatic adventure of evolving back to self-realisation through physical form. \[12, 13, 14, 15, 16\]
 
-## 6.5 Unified Metaphysics
+## Unified Metaphysics
 
 Continuing the above
 

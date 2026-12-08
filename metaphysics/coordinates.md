@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "4. The Coordinate System"
+title: "The Coordinate System"
 ---
 
-## 4.1 From Coordinate Triad to Coordinate Quaternity
+## From Coordinate Triad to Coordinate Quaternity
 
 In developing maximal metaphysics in early-mid 2025, I originally developed the idea of three axes, the X, Y, and Z axes, these being evolutionary (X, horizontal, as evolution takes place on the physical plane only), maximal metaphysical (Y, vertical, as in planes of consciousness, chakras, esoteric cosmology etc, including both emanation density gradations), and the inward axis (Z, representing an alternative horizontal, which could be symbolised as going inwards).
 

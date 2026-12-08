@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "1.3 Metaphysical synthesis and some spiritual teachings"
+title: "Metaphysical synthesis and some spiritual teachings"
 redirect_from:
   - /metaphysics/metaphysical_synthesis.html
 ---

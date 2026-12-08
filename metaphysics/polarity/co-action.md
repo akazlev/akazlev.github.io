@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "13.2 The Co-Action Compass"
+title: "The Co-Action Compass"
 ---
 
 (*Images from original book, to be replaced by a single Claude drawn version*)
@@ -91,7 +91,7 @@ Fig. 13-4. Haskell Co-action Compass, showing major kingdoms (= Domains)
 
 While the specific domains are simplistic and at times redundant - Plant and Animal ecosystems are both included under Domain B, and animals don't evolve from plants but rather they are two distinct branches of the Eukaryote tree (Stage 7 in the list of cosmic evolution stages), the third being Fungi - the idea of stacked and nested evolution tiers is useful, although it doesn't accommodate the branching of Domain C and D or their convergence in E. In short evolution is more of a branching bush than a one-dimensional tram-line.
 
-## 13.3 The Co-Action Compass and Karma
+## The Co-Action Compass and Karma
 
 The following is edited from Spanda's response to my suggestion that Haskell's co-action can be defined as karma. However, in reviewing this I add the following: what is defined here is only the first half of karma - the original, initiating action. There is the second part, the ripening of the karmic seeds in the Alayavijnana. Hence Karma is properly defined as
 
