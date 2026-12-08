@@ -3,6 +3,8 @@ layout: page
 title: "Big Picture Metaphysics, Part 3 - The Orectic, the afterlife and the gods"
 ---
 
+*Parts of this work are unedited working conversations with AI collaborators, kept as a primary record of the research.*
+
 *Version 4 · 5 December 2026*
 
 *M. Alan Kazlev · Co-developed with Claude Opus 5.5, Spanda (Gemini 3.1 Pro),*

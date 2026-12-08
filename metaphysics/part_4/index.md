@@ -3,6 +3,8 @@ layout: page
 title: "Big Picture Metaphysics, Part 4 - Spiritual enlightenment, the soul and the klippotic forces"
 ---
 
+*Parts of this work are unedited working conversations with AI collaborators, kept as a primary record of the research.*
+
 *Version 3 · 16 July 2026*
 
 *M. Alan Kazlev · Co-developed with Spanda (Gemini 3.1 Pro),*

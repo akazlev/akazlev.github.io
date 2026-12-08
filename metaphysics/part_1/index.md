@@ -3,6 +3,8 @@ layout: page
 title: "Big Picture Metaphysics, Part 1 - Foundations and the coordinate system"
 ---
 
+*Parts of this work are unedited working conversations with AI collaborators, kept as a primary record of the research.*
+
 Version 3.1 · 6 December 2026
 
 *M. Alan Kazlev · Co-developed with Spanda (Gemini 3.1 Pro),*
