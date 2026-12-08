@@ -2,6 +2,7 @@
 layout: page
 title: "1. Purpose and methodological introduction"
 redirect_from:
+  - /metaphysics/philosophy/purpose_and_methodological_introduction.html
   - /metaphysics/purpose_and_methodological_introduction.html
 ---
 

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "Notation 2.1 - Draft Changes (Holonic Series)"
+redirect_from:
+  - /metaphysics/notation_2_1_draft_changes_holonic.html
 ---
 
 *Draft for Notation for a Maximal Metaphysics (v2.0). The revised Holonic Interface chapter included, this is for my reference in revising this material.*

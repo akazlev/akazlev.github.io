@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.1 The Three Truths"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/the_three_truths.html
 ---
 
 The following is from Beyond the Shattered Ladder: Reclaiming the Vertical Axis of Epistemology from Postmodern Flatland (17 July 2026), written in symnoēsis with Gemini, Claude Opus, and Sol under my teleology. I’ve abbreviated some of it for sake of brevity here.

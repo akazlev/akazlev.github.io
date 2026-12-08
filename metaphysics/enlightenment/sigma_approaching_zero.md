@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.6 Spiritual evolution as σ approaching 0"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/spiritual_evolution_as_approaching_0.html
 ---
 
 Esoteric and spiritual systems each describe stages of realisation, but not all are comparable or equivalent. Kashmir Shaivism for example is the result of a number of different authors, each adding their own interpretations. The Mandukya Upanishad (Advaita) represents a simple yogic series. Sufism is primarily devotional. Sri Aurobindo’s experiences do constitute a valid series, but this was tied up with his own experiences. Meher Baba and Adi Da seem similar, the difference being Meher Baba’s experiences and transformation clearly went much further. Also, Adi Da’s hierarchy of stages lacks the complexity of the other more cosmologically inclined systems. Meher Baba (*God Speaks*) for example was not only a fully enlightened being but also a system builder who incorporated his own experiences in his cosmological system, just as Aurobindo did with his.

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.4 Sufism - the Seven Stages of the Nafs"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/sufism_the_seven_stages_of_the_nafs.html
 ---
 
 The following is provided by Google Gemini search summary. I haven't provided a more detailed analysis here. This is only intended for the purpose of generic comparison.

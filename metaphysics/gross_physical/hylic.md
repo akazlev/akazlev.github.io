@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.1 Gross physical (Hylic)"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/gross_physical_hylic.html
 ---
 
 Gross physical = physical subplane of physical plane of physical prakritic ontocosm. This is 𝒫_Hylic.

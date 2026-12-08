@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "19.3 A negative deity (or anti deity) - the Lord of Falsehood"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/a_negative_deity_or_anti_deity_the_lord_of.html
 ---
 
 A harsh totalitarian deity (strictly speaking an adverse power), equivalent to the Old Testament God that provides the inspiration for the rightwing evangelicals, the God of Islamic extremism (such as Wahhabism, Salafism, and Muslim Brotherhood) with its terrorist activities against Sufi shrines and moderate Muslims as well as against the West, of cold totalitarianism with a heart like a stone, lacking all love, of lying and sense of entitlement, and of the stern mindset of the painting American Gothic.

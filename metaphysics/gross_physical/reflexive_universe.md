@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.4. The Reflexive Universe"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/the_reflexive_universe.html
 ---
 
 The inventor Arthur M. Young, who developed his own cosmology involving degrees of freedom. His **Reflexive Universe** proposes a model of the universe as a seven-stage process, with each stage characterized by a different degree of freedom and asymmetry.

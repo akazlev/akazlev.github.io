@@ -10,4 +10,4 @@ Main folders: aurobindo, authors, buddhism (vajrayana, far_eastern), cosmology, 
 - `/cosmology/subtle_physical.md` (old) and `/cosmology/subtle_physical_big_picture.md` (new, chapter 17) cover the same ground.
 - The Aurobindo vital-world page overlaps `mirra_cosmology.md` and `intermediate_zone.md`.
 - The Egyptian afterlife (Big Picture) is at `/metaphysics/afterlife/`; `/egypt/afterlife.md` is a different text.
-- The long-named chapter folders in `/metaphysics/` (`the_gross_physical_hylic_reality_and_cosmic/`, `spiritual_enlightenment_p4/`) still need shorter names and a home.
+- The chapter folders `/metaphysics/gross_physical/` and `/metaphysics/enlightenment/` have been shortened; the remaining `/metaphysics/` chapter pages still need grouping.
