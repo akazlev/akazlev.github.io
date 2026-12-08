@@ -7,7 +7,7 @@ Yakov Leib HaKohen (also given as Yakov Lieb HaKohain) ran *Donmeh West*, an int
 
 ## Work on this site
 
-Two short essays of his were quoted on the Kheper.net pages: one on Lurianic Kabbalah and one on the traditional age restriction on studying Kabbalah. This site does not reproduce them, and draws instead on academic sources for the same subjects. See [Lurianic Kabbalah](/kabbalah/lurianic_kabbalah.html), [exoteric and esoteric in Judaism](/kabbalah/exoteric_esoteric.html) and [Sabbatean and Frankist Kabbalah](/kabbalah/sabbatean.html).
+Two short essays of his were quoted on the Kheper.net pages: one on Lurianic Kabbalah and one on the traditional age restriction on studying Kabbalah. This site does not reproduce them, and draws instead on academic sources for the same subjects. See [Lurianic Kabbalah](/jewish_mysticism/kabbalah/lurianic_kabbalah.html), [exoteric and esoteric in Judaism](/jewish_mysticism/kabbalah/exoteric_esoteric.html) and [Sabbatean and Frankist Kabbalah](/jewish_mysticism/kabbalah/sabbatean.html).
 
 ## Notes
 

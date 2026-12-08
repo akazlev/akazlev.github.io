@@ -17,7 +17,7 @@ The Buddha exclaims in the *Avatamsaka Sutra*:
 
 The Tiantai school (*Tiantai zong*, Wade-Giles *T'ien-t'ai tsung*) of Chinese Buddhism teaches that even "non-continuums" (inanimate things) are also of the Buddha nature.
 
-The task of the bodhisattva who says "My great vow is to save all beings" (that is, to assist them in awakening this inner and hidden Buddha nature, which is the Clear Light) is just the same as the task of the Kabbalist in raising up the holy sparks. See [the Baal Shem Tov](/kabbalah/baal_shem_tov.html) and [tikkun](/kabbalah/tikkun.html).
+The task of the bodhisattva who says "My great vow is to save all beings" (that is, to assist them in awakening this inner and hidden Buddha nature, which is the Clear Light) is just the same as the task of the Kabbalist in raising up the holy sparks. See [the Baal Shem Tov](/jewish_mysticism/kabbalah/baal_shem_tov.html) and [tikkun](/jewish_mysticism/kabbalah/tikkun.html).
 
 ## See also
 

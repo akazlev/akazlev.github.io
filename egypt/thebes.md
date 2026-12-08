@@ -16,7 +16,7 @@ The Theban theology, like the Memphite theology, is based on a primordial triad.
 
 Amun ("the hidden one") was one of the Eight of Hermopolis (see [Hermopolis](/egypt/hermopolis.html)). He rose from a local god of Thebes to the supreme god of the New Kingdom empire when Theban kings drove out the Hyksos and reunited Egypt. He was joined with the sun-god as Amun-Re, "king of the gods", and his temple at Karnak became the greatest in Egypt.[^amun] The name Amun appears in the royal names of many New Kingdom pharaohs, including Amenhotep III, and the attack on his cult by Akhenaten, his son, is therefore all the sharper (see [Akhenaten](/egypt/akhenaten.html)).
 
-Later Theban hymns stress that Amun is hidden, and place him above the other gods. Jan Assmann has studied them in *The Search for God in Ancient Egypt*. Their language invites comparison with the transcendent One of Neoplatonism (see the [hypostases](/neoplatonism/hypostases.html)), though the Egyptian texts are not philosophical arguments.
+Later Theban hymns stress that Amun is hidden, and place him above the other gods. Jan Assmann has studied them in *The Search for God in Ancient Egypt*. Their language invites comparison with the transcendent One of Neoplatonism (see the [hypostases](/western_esotericism/neoplatonism/hypostases.html)), though the Egyptian texts are not philosophical arguments.
 
 ## Mut and Khonsu
 

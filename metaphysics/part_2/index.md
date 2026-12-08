@@ -17,12 +17,12 @@ title: "Big Picture Metaphysics, Part 2 - Hypostases, maya, density, the concent
 - [9.3 Maya and Mahamaya](/metaphysics/imagination/maya.html)
 - [9.5 Degrees of Maya or Cosmic imagination](/metaphysics/imagination/degrees.html)
 - [10. The Prakritic spectrum](/metaphysics/density.html)
-- [10.3 The five koshas](/metaphysics/okhema/koshas.html)
-- [11. Inner consciousness](/metaphysics/concentric/concentric.html)
+- [10.3 The five koshas](/microcosm/okhema/koshas.html)
+- [11. Inner consciousness](/microcosm/concentric/concentric.html)
 - [Notation 2.1 - Draft Changes (Holonic Series)](/metaphysics/notation_2_1_draft_changes_holonic.html)
 - [13. The Dyad](/metaphysics/polarity/yinyang.html)
 - [13.2 The Co-Action Compass](/metaphysics/polarity/co-action.html)
-- [14. The Sentient Being](/metaphysics/the_sentient_being.html)
+- [14. The Sentient Being](/microcosm/sentient_being.html)
 - [15. The Gross Physical (Hylic) reality and Cosmic evolution and Domains A–Ω](/metaphysics/the_gross_physical_hylic_reality_and_cosmic/)
 - [15.1 Gross physical (Hylic)](/metaphysics/the_gross_physical_hylic_reality_and_cosmic/gross_physical_hylic.html)
 - [15.2 The Five (or more) Domains](/metaphysics/the_gross_physical_hylic_reality_and_cosmic/the_five_or_more_domains.html)
@@ -32,7 +32,7 @@ title: "Big Picture Metaphysics, Part 2 - Hypostases, maya, density, the concent
 - [15.6 Superintelligence and Superconsciousness](/metaphysics/the_gross_physical_hylic_reality_and_cosmic/superintelligence_and_superconsciousness.html)
 - [15.7 Terminology and somatic and psychological strata of the gross and subtle physical and the astral](/metaphysics/the_gross_physical_hylic_reality_and_cosmic/terminology_and_somatic_and_psychological.html)
 - [16. Spiritual enlightenment](/metaphysics/spiritual_enlightenment.html)
-- [17. The Subtle Physical](/metaphysics/the_subtle_physical.html)
+- [17. The Subtle Physical](/cosmology/subtle_physical_big_picture.html)
 
 
 ## Notes

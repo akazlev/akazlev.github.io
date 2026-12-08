@@ -30,7 +30,7 @@ The Mahayana appears in India from about the first century BCE as a set of new s
 
 ## Schools
 
-In India there were two great philosophical schools, the Madhyamika and the Yogacara, and the Vajrayana later emerged within the Mahayana. East Asia produced Tiantai, Huayan, Pure Land, Chan (Zen), the Chinese Yogacara (Faxiang) and others, which are treated in [Far Eastern Buddhism](/far_eastern_buddhism/). Tibet developed its own four main orders. See [Vajrayana (Tibetan Buddhism)](/buddhism/vajrayana.html).
+In India there were two great philosophical schools, the Madhyamika and the Yogacara, and the Vajrayana later emerged within the Mahayana. East Asia produced Tiantai, Huayan, Pure Land, Chan (Zen), the Chinese Yogacara (Faxiang) and others, which are treated in [Far Eastern Buddhism](/buddhism/far_eastern/). Tibet developed its own four main orders. See [Vajrayana (Tibetan Buddhism)](/buddhism/vajrayana.html).
 
 ## Mahayana and Theravada
 

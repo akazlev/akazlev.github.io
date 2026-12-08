@@ -5,7 +5,7 @@ title: Kheper
 
 # The restored Kheper net website
 
-![Kheper](winged_scarab.jpg)
+![Kheper](//winged_scarab.jpg)
 
 This will eventually include much of the material from the original Kheper net, along with new content.
 
@@ -13,14 +13,14 @@ Because this is such a large project, it will likely be a while before all the p
 
 ### Current contents
 
-- [Introduction to Esotericism](esotericism/introduction.md) - short general intro essay 
-- [Neoplatonism](/neoplatonism/) – Plotinus to Proclus, and the later tradition
-- [Kashmir Shaivism](/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
+- [Introduction to Esotericism](//esotericism/introduction.md) - short general intro essay 
+- [Neoplatonism](/western_esotericism/neoplatonism/) – Plotinus to Proclus, and the later tradition
+- [Kashmir Shaivism](/india/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
 - [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
-- [Kabbalah](/kabbalah/) – the Zohar, Luria, and the Christian and Hermetic traditions
+- [Kabbalah](/jewish_mysticism/kabbalah/) – the Zohar, Luria, and the Christian and Hermetic traditions
 - [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature, and essays by Evgeny Torchinov and Arvan Harvat
-- [Tibetan Buddhism](/tibetan_buddhism/) – history, Vajrayana, the four orders, Dzogchen and Mahamudra, the bardo
-- [Far Eastern Buddhism](/far_eastern_buddhism/) – China, Korea and Japan: Tiantai, Huayan, Chan and Zen, Pure Land
+- [Tibetan Buddhism](/buddhism/vajrayana/) – history, Vajrayana, the four orders, Dzogchen and Mahamudra, the bardo
+- [Far Eastern Buddhism](/buddhism/far_eastern/) – China, Korea and Japan: Tiantai, Huayan, Chan and Zen, Pure Land
 - [Maximal Metaphysics](/metaphysics/) – the Big Picture in four parts, with the Notation for a Maximal Metaphysics (new, draft)
 - [Authors](/authors/) – contributors to Kheper.net
 

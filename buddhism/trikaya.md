@@ -23,7 +23,7 @@ Some texts add a fourth, the *svabhavikakaya* ("essence body"), which is either 
 
 ## The three bodies and the world
 
-The scheme has been compared with emanationist cosmologies such as that of [Neoplatonism](/neoplatonism/) and Kashmir Shaivism. Arvan Harvat's essay [Dreaming another dimension](/buddhism/dreaming.html) takes the Nirmanakaya as the realm in which the world, dreams and the Bardo occur. In the Buddhist texts, however, the trikaya is a doctrine about the Buddha, and the extension to a cosmology is an interpretation.
+The scheme has been compared with emanationist cosmologies such as that of [Neoplatonism](/western_esotericism/neoplatonism/) and Kashmir Shaivism. Arvan Harvat's essay [Dreaming another dimension](/buddhism/dreaming.html) takes the Nirmanakaya as the realm in which the world, dreams and the Bardo occur. In the Buddhist texts, however, the trikaya is a doctrine about the Buddha, and the extension to a cosmology is an interpretation.
 
 ## Notes
 

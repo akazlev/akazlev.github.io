@@ -99,8 +99,8 @@ In addition, according to dualistic religions and esoteric systems, there are al
 
 ## Related pages on this site
 
-- [Neoplatonic hypostases](/neoplatonism/hypostases.html)
-- [Kabbalah](/kabbalah/)
+- [Neoplatonic hypostases](/western_esotericism/neoplatonism/hypostases.html)
+- [Kabbalah](/jewish_mysticism/kabbalah/)
 
 ## Notes
 

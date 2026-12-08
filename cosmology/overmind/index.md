@@ -1,0 +1,11 @@
+---
+layout: page
+title: "Overmind (Big Picture Metaphysics)"
+redirect_from:
+  - /metaphysics/cosmology/overmind/
+  - /metaphysics/cosmology/overmind/index.html
+---
+
+Pages in this section:
+
+- [22.2 A typology of henadic deities](/cosmology/overmind/typology.html)

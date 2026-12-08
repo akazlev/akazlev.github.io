@@ -7,7 +7,7 @@ Dovid Shlomo ben Aryeh (listed on the Kheper.net pages as Mazohir, Dovid ben Are
 
 ## Work on this site
 
-- [Astrologia Theosophica, Part I](/kabbalah/astrologia_theosophica.html). © Dovid Shlomo ben Aryeh, 1997; first posted on Kheper.net on 21 September 2000, reproduced with permission.
+- [Astrologia Theosophica, Part I](/jewish_mysticism/kabbalah/astrologia_theosophica.html). © Dovid Shlomo ben Aryeh, 1997; first posted on Kheper.net on 21 September 2000, reproduced with permission.
 
 The remaining parts of the series were not in the recovered material. Further biographical information is not available.
 

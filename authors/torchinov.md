@@ -27,10 +27,10 @@ All are in Russian, except where noted.
 
 Torchinov also took an interest in Jewish mysticism. In the late 1990s he took part in the Donmeh West mailing list, where he posted essays on Sabbatean Kabbalah. Two of his essays appear on this site, with his copyright credit:
 
-- [Numerology and Classification in Sefer Yetzirah and in the Chinese Tradition](/kabbalah/numerology_chinese.html) (1998)
-- [Isaac Luria's "Zimzum"](/kabbalah/tzimtzum_torchinov.html), a post to Donmeh West of 31 January 1999
+- [Numerology and Classification in Sefer Yetzirah and in the Chinese Tradition](/jewish_mysticism/kabbalah/numerology_chinese.html) (1998)
+- [Isaac Luria's "Zimzum"](/jewish_mysticism/kabbalah/tzimtzum_torchinov.html), a post to Donmeh West of 31 January 1999
 
-The page on [tikkun](/kabbalah/tikkun.html) also quotes a short passage of his on the Lurianic process of redemption.
+The page on [tikkun](/jewish_mysticism/kabbalah/tikkun.html) also quotes a short passage of his on the Lurianic process of redemption.
 
 ## Interest in Buddhism
 

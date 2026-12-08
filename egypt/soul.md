@@ -43,7 +43,7 @@ Just consider the following (the brackets describe the ideogram used):
 
 ## Comparison
 
-Compare the Neoplatonic hierarchy of soul levels (see [Plotinus](/neoplatonism/plotinus.html)): the Noetic Soul, the Rational Soul and the Animal Soul. The Egyptian division does not map neatly onto it, but both traditions regard the person as a stratified being that is partly independent of the body.
+Compare the Neoplatonic hierarchy of soul levels (see [Plotinus](/western_esotericism/neoplatonism/plotinus.html)): the Noetic Soul, the Rational Soul and the Animal Soul. The Egyptian division does not map neatly onto it, but both traditions regard the person as a stratified being that is partly independent of the body.
 
 ## Further reading
 

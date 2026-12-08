@@ -437,8 +437,8 @@ This gives four variables:
 
 ## Related pages on this site
 
-- [Proclus](/neoplatonism/proclus.html)
-- [Hypostases](/neoplatonism/hypostases.html)
+- [Proclus](/western_esotericism/neoplatonism/proclus.html)
+- [Hypostases](/western_esotericism/neoplatonism/hypostases.html)
 
 ## Notes
 

@@ -76,7 +76,7 @@ Tikkun Olam and the perfection of creation
 - [19.4 A Pathic deity - Maitreya / Christ / Kwan Yin](/metaphysics/spiritual_enlightenment_p4/a_pathic_deity_maitreya_christ_kwan_yin.html)
 - [19.3 A negative deity (or anti deity) - the Lord of Falsehood](/metaphysics/spiritual_enlightenment_p4/a_negative_deity_or_anti_deity_the_lord_of.html)
 - [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/cosmic_evolution_klippotic_forces_and_tikkun.html)
-- [The Perfect Man](/metaphysics/the_perfect_man.html)
+- [The Perfect Man](/islamic_esotericism/perfect_man.html)
 - [Glossary and notation guide](/metaphysics/glossary_and_notation_guide.html)
 
 

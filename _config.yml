@@ -6,3 +6,6 @@ header_pages:
   - essays.md
   - books.md
   - kheper.md
+
+plugins:
+  - jekyll-redirect-from
