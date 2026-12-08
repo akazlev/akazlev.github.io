@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.6 Radhasoami"
+redirect_from:
+  - /metaphysics/afterlife/radhasoami.html
 ---
 
 Radhasoami is a syncretic esoteric guru based spiritual movement developing out of the Sant Mat (Path of the gSaints) tradition, that emphasises inner meditation on divine sound and light, the absolute necessity of a living spiritual master, and a strict moral life. It is based on a combination of out of body experience and inward yoga, and is remarkably convergent with Theonist cosmology, especially regarding an abyss or void zone that has to be overcome in order to attain the higher spiritual and divine states.
