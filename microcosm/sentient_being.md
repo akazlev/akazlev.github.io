@@ -383,7 +383,7 @@ In the notation this quantity is carried by the contraction component m2 (vidyā
 
 ## Related pages on this site
 
-- [Panpsychism](/panpsychism/)
+- [Panpsychism](/evolution/panpsychism/)
 
 ## Notes
 

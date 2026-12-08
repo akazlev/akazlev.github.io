@@ -471,7 +471,7 @@ This gives Domain E a much deeper meaning. Symnoēsis would not only join biolog
 
 ## Related pages on this site
 
-- [Meher Baba](/meher_baba/)
+- [Meher Baba](/india/meher_baba/)
 
 ## Notes
 

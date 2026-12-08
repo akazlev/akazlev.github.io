@@ -309,8 +309,8 @@ There is a rich association of experiences associated with each Radhasoami heave
 
 ## Related pages on this site
 
-- [Radhasoami](/radhasoami/)
-- [Sant Mat](/sant_mat/)
+- [Radhasoami](/india/radhasoami/)
+- [Sant Mat](/india/sant_mat/)
 
 ## Notes
 

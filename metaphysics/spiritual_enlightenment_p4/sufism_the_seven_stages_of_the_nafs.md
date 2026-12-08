@@ -27,7 +27,7 @@ The most interesting stage here is the Blaming Self. To me this represents the f
 
 ## Related pages on this site
 
-- [Sufism](/sufism/)
+- [Sufism](/islamic_esotericism/sufism/)
 
 ## Notes
 

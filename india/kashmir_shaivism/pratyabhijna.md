@@ -34,6 +34,6 @@ Following the grammarians, the school treats existence (*sattā*) as action (*kr
 
 ## Sources
 
-The standard edition of the root text is [Torella's](/kashmir_shaivism/bibliography.html). The best free overview is David Peter Lawrence's article in the *Internet Encyclopedia of Philosophy*.
+The standard edition of the root text is [Torella's](/india/kashmir_shaivism/bibliography.html). The best free overview is David Peter Lawrence's article in the *Internet Encyclopedia of Philosophy*.
 
 *Written by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Uploaded [date].*

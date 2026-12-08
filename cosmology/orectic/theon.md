@@ -426,7 +426,7 @@ Zoroastrian ideas were taken up by the ancient Hebrews during the Babylonian Exi
 
 ## Related pages on this site
 
-- [Théon](/theon/)
+- [Théon](/occultism/cosmic_philosophy/)
 - [The Théon basis](/cosmology/theon_basis.html)
 - [Mapping the astral](/cosmology/mapping_the_astral.html)
 

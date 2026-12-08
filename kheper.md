@@ -13,15 +13,43 @@ Because this is such a large project, it will likely be a while before all the p
 
 ### Current contents
 
-- [Introduction to Esotericism](/esotericism/introduction.html) - short general intro essay 
-- [Neoplatonism](/western_esotericism/neoplatonism/) – Plotinus to Proclus, and the later tradition
-- [Kashmir Shaivism](/india/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
+**Big picture**
+
+- [Maximal Metaphysics](/metaphysics/) – the Big Picture in four parts, with the Notation for a Maximal Metaphysics (new, draft)
+- [Cosmology](/cosmology/) – density grades, planes and subplanes, the Orectic, the astral
+- [The microcosm](/microcosm/) – the self: chakras, subtle bodies, the okhema, the sentient being
+- [Theory of Everything](/theory_of_everything/) – Arthur Young, Gooch, the integral movement, unified science
+- [World Views](/worldviews/) – monism, dualism, emanation and the alternatives
+- [Evolution](/evolution/) – cosmic, biological and cultural evolution, emergence, panpsychism, Teilhard, Gaia
+- [Philosophy](/philosophy/) · [Psychology](/psychology/) · [Science and mind](/science_and_mind/)
+
+**Esotericism and occultism**
+
+- [Introduction to Esotericism](/esotericism/introduction.html) - short general intro essay
+- [Western esotericism](/western_esotericism/) – Neoplatonism, Gnosticism, Hermeticism, theosophy, Gurdjieff and more
+- [Occultism](/occultism/) – Thelema, chaos magic, Théon and the cosmic philosophy
+- [Sri Aurobindo and the Mother](/aurobindo/)
+- [Jewish mysticism](/jewish_mysticism/) – the Zohar, Luria, and the Christian and Hermetic Kabbalah
+- [Islamic esotericism](/islamic_esotericism/) – Sufism, Suhrawardi, Corbin, Ismailism
+- [The Perennial Philosophy](/perennial_philosophy/) – and the Traditionalist school
 - [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
-- [Kabbalah](/jewish_mysticism/kabbalah/) – the Zohar, Luria, and the Christian and Hermetic traditions
-- [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature, and essays by Evgeny Torchinov and Arvan Harvat
+
+**Asia**
+
+- [India](/india/) – Kashmir Shaivism, Advaita, Samkhya, Tantra, the chakras, the gurus, Radhasoami, Meher Baba
+- [Buddhism](/buddhism/) – the Buddha and his teaching, Theravada, Madhyamika, Yogacara, the Buddha nature
 - [Tibetan Buddhism](/buddhism/vajrayana/) – history, Vajrayana, the four orders, Dzogchen and Mahamudra, the bardo
 - [Far Eastern Buddhism](/buddhism/far_eastern/) – China, Korea and Japan: Tiantai, Huayan, Chan and Zen, Pure Land
-- [Maximal Metaphysics](/metaphysics/) – the Big Picture in four parts, with the Notation for a Maximal Metaphysics (new, draft)
+- [The Far East](/far_east/) – Taoism, the I Ching, Chinese philosophy
+
+**The future**
+
+- [Futures](/futures/) – transhumanism, posthumanism, the singularity, Russian cosmism, AI risk
+- [Symnoetics](/symnoetics/) – human–AI collaborative thought and AI sentience
+
+**People**
+
+- [Steven Guth](/guth/)
 - [Authors](/authors/) – contributors to Kheper.net
 
 More to be added...

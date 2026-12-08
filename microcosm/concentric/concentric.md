@@ -424,7 +424,7 @@ Here the orientation is away from the individual locus and towards 𝒲_univ.
 
 ## Related pages on this site
 
-- [Subtle body](/subtle_body/)
+- [Subtle body](/microcosm/subtle_body/)
 
 ## Notes
 

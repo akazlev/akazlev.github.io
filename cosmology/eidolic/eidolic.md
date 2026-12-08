@@ -69,7 +69,7 @@ There seems to be two different versions, Bardo only, which is cycling between K
 
 ## Related pages on this site
 
-- [The astral plane](/astral/)
+- [The astral plane](/cosmology/astral/)
 - [Astral](/cosmology/astral.html)
 
 ## Notes

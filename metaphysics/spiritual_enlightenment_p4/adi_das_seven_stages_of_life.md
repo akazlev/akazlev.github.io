@@ -55,7 +55,7 @@ This highlights an important distinction between the two types of spiritual real
 
 ## Related pages on this site
 
-- [Wilber and Adi Da](/wilber/adi_da.html)
+- [Wilber and Adi Da](/theory_of_everything/wilber/adi_da.html)
 
 ## Notes
 
