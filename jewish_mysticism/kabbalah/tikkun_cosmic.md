@@ -23,7 +23,7 @@ See [Adam Kadmon and the light of redemption](/jewish_mysticism/kabbalah/krakovs
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
 

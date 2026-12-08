@@ -12,7 +12,7 @@ Pages in this section:
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The overmental gods](/metaphysics/overmental_gods.html)
 - [Sri Aurobindo's Cosmology – The Seven Planes](/aurobindo/cosmology.html)

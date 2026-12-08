@@ -530,7 +530,7 @@ This unifies Kashmir Shaivism, Neoplatonism, Aurobindonian Supramental descent, 
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The Breaking of the Vessels and the Klippot](/jewish_mysticism/kabbalah/klippot.html)
 - [Tikkun – the Repair of the World](/jewish_mysticism/kabbalah/tikkun.html)

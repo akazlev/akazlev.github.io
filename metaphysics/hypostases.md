@@ -104,7 +104,7 @@ In addition, according to dualistic religions and esoteric systems, there are al
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Emanation and Triads](/western_esotericism/neoplatonism/triads.html)
 - [Proclus Diadochus](/western_esotericism/neoplatonism/proclus.html)

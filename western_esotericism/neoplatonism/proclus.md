@@ -59,7 +59,7 @@ Proclus had an enormous afterlife. A Latin work called the *Book of Causes* (*Li
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds](/metaphysics/hypostases.html)
 - [22. Gods, densities, and emanation](/metaphysics/henads.html)

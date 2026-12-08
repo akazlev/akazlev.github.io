@@ -412,7 +412,7 @@ This would be a sort of pure higher mind within the physical substrate. Perhaps 
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The subtle physical - Hylzoetic, Zoetic, Zoeidolic](/cosmology/subtle_physical.html)
 

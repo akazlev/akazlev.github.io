@@ -102,7 +102,7 @@ Table 6. The Gross and Subtle Physical, Astral, and Devachanic, according to Lea
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The astral - Morpheidolic and Eidolic](/cosmology/astral.html)
 - [Eidolic (Big Picture Metaphysics)](/cosmology/eidolic/)

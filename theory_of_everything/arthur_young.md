@@ -52,7 +52,7 @@ He also argued from cosmology that the universe could be modelled as a torus wit
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
 

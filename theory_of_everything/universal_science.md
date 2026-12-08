@@ -49,7 +49,7 @@ See also [Anthroposophy](/western_esotericism/anthroposophy/).
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [15.4. The Reflexive Universe](/metaphysics/gross_physical/reflexive_universe.html)
 

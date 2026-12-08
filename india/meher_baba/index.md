@@ -32,7 +32,7 @@ This section treats him as a figure in the history of Indian and Sufi religion. 
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.5 Meher Baba](/metaphysics/enlightenment/meher_baba.html)
 - [21.9 Meher Baba - The Dangers and Traps of the Fourth Plane](/metaphysics/enlightenment/meher_baba_fourth_plane.html)

@@ -33,7 +33,7 @@ For the triad in Proclus' own words, see Proclus, *The Elements of Theology*, pr
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds](/metaphysics/hypostases.html)
 - [22. Gods, densities, and emanation](/metaphysics/henads.html)

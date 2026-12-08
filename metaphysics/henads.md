@@ -442,7 +442,7 @@ This gives four variables:
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Emanation and Triads](/western_esotericism/neoplatonism/triads.html)
 

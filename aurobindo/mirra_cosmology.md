@@ -30,7 +30,7 @@ Elsewhere, regarding this, she refers to twelve planes of existence, each of whi
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.8 Mirra’s description of the vital world](/metaphysics/vital_world.html)
 

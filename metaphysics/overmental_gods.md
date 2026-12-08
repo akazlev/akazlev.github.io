@@ -17,7 +17,7 @@ Lovecraft’s mythology in contrast derives its power from the terrifying othern
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Overmind (Big Picture Metaphysics)](/cosmology/overmind/)
 

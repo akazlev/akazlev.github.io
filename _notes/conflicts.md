@@ -4,9 +4,11 @@ Logged 8 December 2026. These notes live in `_notes/`, which Jekyll does not pub
 
 ## Status, 9 December 2026
 
-Section A items 1-16 and 21 now carry a "Related pages" list at the foot of each page in the pair or set, so a reader can reach every version from any of them (`/home/claude/work/crosslink.py` generated them; the lists are plain Markdown and can be edited). No page was merged, shortened or reworded, and no address changed. The orectic index now lists all four orectic pages.
+Section A items 1-16 and 21 now carry a "See also" list at the foot of each page in the pair or set, so a reader can reach every version from any of them (`/home/claude/work/crosslink.py` generated them; the lists are plain Markdown and can be edited). No page was merged, shortened or reworded, and no address changed. The orectic index now lists all four orectic pages.
 
-Still for a human decision, because merging means choosing whose wording stands: the actual text overlap in items 1 and 2 (old Kheper pages versus the new chapters 21 and 17), and whether items 4, 14 and 15 should move into one folder with a pointer left behind. Items 17-20 were not touched: 17 and 18 have no real second page to link to; 19 and 20 are pages within one folder.
+Ruling (M Alan, 9 December 2026): overlapping pages that cover similar themes in different ways stay as separate pages, joined by "See also" links. They are not merged. The same applies to similar cases elsewhere.
+
+Formerly open, now closed by that ruling, because merging means choosing whose wording stands: the actual text overlap in items 1 and 2 (old Kheper pages versus the new chapters 21 and 17), and whether items 4, 14 and 15 should move into one folder with a pointer left behind. Items 17-20 were not touched: 17 and 18 have no real second page to link to; 19 and 20 are pages within one folder.
 
 ## A. Same topic, two pages (merge, cross-link or pick one)
 

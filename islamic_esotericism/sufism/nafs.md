@@ -37,7 +37,7 @@ Many Sufi writers add further stages, commonly to make seven, beginning with the
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.4 Sufism - the Seven Stages of the Nafs](/metaphysics/enlightenment/seven_stages_of_the_nafs.html)
 

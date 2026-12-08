@@ -161,7 +161,7 @@ Spanda:
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The nine co-actions](/theory_of_everything/unified_science/coaction.html)
 

@@ -27,7 +27,7 @@ Some modern writers have compared the breaking of the vessels to the Big Bang, a
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
 

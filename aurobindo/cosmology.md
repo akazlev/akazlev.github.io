@@ -40,7 +40,7 @@ The terminology in all this is a little confusing, for Aurobindo and Mirra use t
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The overmental gods](/metaphysics/overmental_gods.html)
 - [Overmind (Big Picture Metaphysics)](/cosmology/overmind/)

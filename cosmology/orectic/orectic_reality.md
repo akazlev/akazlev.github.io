@@ -121,7 +121,7 @@ According to Theon it’s either the lowest degree or the lower three (depending
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21. The Orectic density](/cosmology/orectic/orectic.html)
 - [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)

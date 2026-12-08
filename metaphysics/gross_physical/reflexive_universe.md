@@ -84,7 +84,7 @@ Perhaps Domain A applies to IV Matter only, the previous three stages being earl
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Arthur M. Young and the Reflexive Universe](/theory_of_everything/arthur_young.html)
 - [The three worlds](/theory_of_everything/three_worlds.html)

@@ -29,7 +29,7 @@ The Intermediate Zone overlaps with even the most profound experiences of non-du
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The Intermediate Zone](/aurobindo/intermediate_zone.html)
 

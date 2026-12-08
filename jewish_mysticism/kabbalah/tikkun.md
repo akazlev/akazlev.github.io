@@ -38,7 +38,7 @@ Several writers have compared the Lurianic idea of a cosmos that must be repaire
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
 

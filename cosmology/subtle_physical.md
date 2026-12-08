@@ -57,7 +57,7 @@ Somatic pertains to the gross physical body, but really refers to a combination 
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [17. The Subtle Physical](/cosmology/subtle_physical_big_picture.html)
 

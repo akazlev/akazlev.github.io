@@ -32,7 +32,7 @@ The bardo of dreams is the practice of **dream yoga**, one of the Six Yogas of N
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [20.6 Buddhism - Mechanics of Karma - Transition Between Realms](/metaphysics/afterlife/bardo.html)
 

@@ -78,7 +78,7 @@ Using the four stratum typology would imply a whole additional major prakritic d
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
 

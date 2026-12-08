@@ -143,7 +143,7 @@ Mythic geography - lokas and patalas, non-physical worlds, are either Morpheidol
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Mapping the astral](/cosmology/mapping_the_astral.html)
 - [Eidolic (Big Picture Metaphysics)](/cosmology/eidolic/)

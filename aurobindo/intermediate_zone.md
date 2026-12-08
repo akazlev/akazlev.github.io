@@ -68,7 +68,7 @@ Elsewhere Sri Aurobindo describes the zone as a confused condition or passage in
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.8 Between Avidya and enlightenment - the intermediate zone](/metaphysics/enlightenment/intermediate_zone.html)
 

@@ -31,7 +31,7 @@ More of Meher Baba’s teachings are featured throughout this document.
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [Meher Baba](/india/meher_baba/)
 

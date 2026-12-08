@@ -432,7 +432,7 @@ Zoroastrian ideas were taken up by the ancient Hebrews during the Babylonian Exi
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21. The Orectic density](/cosmology/orectic/orectic.html)
 - [The Orectic Reality](/cosmology/orectic/orectic_reality.html)

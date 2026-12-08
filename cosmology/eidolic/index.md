@@ -12,7 +12,7 @@ Pages in this section:
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [The astral - Morpheidolic and Eidolic](/cosmology/astral.html)
 - [Mapping the astral](/cosmology/mapping_the_astral.html)

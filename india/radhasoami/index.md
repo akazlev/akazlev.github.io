@@ -30,7 +30,7 @@ The restored pages on this site (the Sant Mat philosophy and the history of the 
 
 ---
 
-**Related pages:**
+**See also:**
 
 - [21.6 Radhasoami](/metaphysics/afterlife/radhasoami.html)
 - [20.6 The experience of death in Radhasoami](/metaphysics/afterlife/the_experience_of_death_in_radhasoami.html)
