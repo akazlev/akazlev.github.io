@@ -68,6 +68,11 @@ Once complete, integral, Realisation is attained, there is the option to continu
 
 *Links to other Kheper pages, and external links, have not yet been restored. Diagrams from the original are not in the capture.*
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+- [Sri Aurobindo's enlightenment experiences](/transformation/aurobindo_enlightenment.html)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 25 November 2009. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

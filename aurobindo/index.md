@@ -43,6 +43,10 @@ This section has two parts. The first is the commentary that M Alan Kazlev wrote
 
 [^wiki]: Wikipedia, "Sri Aurobindo" and "Integral yoga", for the summary of the aim and of the view of evolution.
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *New section. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev.*

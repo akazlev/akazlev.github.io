@@ -56,6 +56,10 @@ I should point out that I no longer use the word "Enlightenment", although it ap
 [^bodhi]: Bodhidharma to Hui-k'o, as given in "Bodhidharma and Hui-K'o: Fact, Fiction, Legend". The attribution is traditional; the historical Bodhidharma is a semi-legendary figure.
 [^wp]: Wikipedia, "Guru". Paraphrased.
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *Reproduced from Kheper.net, where the page was first uploaded on 15 September 1999. Material there was licensed under a Creative Commons Attribution Non-Commercial licence (versions 1.0 and 2.0), which did not cover images or quoted material by others. Typographical errors have been corrected, and the quotation from the Mother has been paraphrased. The outside view is new work prepared by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

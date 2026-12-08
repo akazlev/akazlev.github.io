@@ -55,6 +55,10 @@ The Kheper.net Sufism page also carried an "Introduction to the Sufi Path" credi
 
 [^bistami]: The Kheper.net page quoted this saying in the translation of James Fadiman and Robert Frager, *Essential Sufism* (Edison, NJ: Castle Books, 1997), p. 111. It is paraphrased here because the translation is in copyright.
 
+**See also:**
+
+- [The seven stages of the nafs](/transformation/seven_stages_of_the_nafs.html)
+
 ## Notes
 
 *New page, which replaces the introductory text of the Kheper.net Sufism page (first uploaded 26 June 1998). The Wilson introduction is in copyright and has not been reproduced. The Shaw overview was left out because it repeats claims that no historian of Sufism supports: that Sufism is a continuation of ancient Egyptian religion, that Dhu'l-Nun al-Misri founded a Sufi school of "Builders" which inspired Freemasonry, that Abraham built the Kaaba, and that the Biblical Rechabites and Nazirites were "keepers of secrets" from whom Sufism descends. Prepared by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

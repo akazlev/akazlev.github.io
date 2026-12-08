@@ -25,6 +25,10 @@ As for the actual details here, these can barely be imagined, although fascinati
 
 *Links to other Kheper pages, and external links, have not yet been restored. Diagrams from the original are not in the capture.*
 
+**See also:**
+
+- [Spiritual transformation in all traditions](/transformation/)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 25 November 2009. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*
