@@ -31,7 +31,7 @@ In short, the Universe of Asiyah, as described by Hayyim Vital, is clearly equiv
 
 See [Practical Kabbalah](/jewish_mysticism/kabbalah/practical_kabbalah.html), [Asiyah](/jewish_mysticism/kabbalah/asiyah.html), [Yetzirah](/jewish_mysticism/kabbalah/yetzirah.html) and [Pardes](/jewish_mysticism/kabbalah/pardes.html).
 
-[^src]: Hayyim Vital, *Shaarei Kedushah* (Gates of Holiness) 3:6, as translated and quoted in Aryeh Kaplan, *Meditation and Kabbalah* (York Beach, Maine: Samuel Weiser, 1982), pp. 39–40 as cited on Kheper.net (which gave the title as *Kabbalah and Meditation*). The passage is paraphrased from Kaplan's translation and I have not checked the page numbers.
+[^src]: Hayyim Vital, *Shaarei Kedushah* (Gates of Holiness) 3:6, as translated and quoted in Aryeh Kaplan, *Meditation and Kabbalah* (York Beach, Maine: Samuel Weiser, 1982), as cited on Kheper.net (which gave the title as *Kabbalah and Meditation*). The passage is paraphrased from Kaplan's translation. The reference to *Shaarei Kedushah* 3:6 is confirmed (Chabad.org's excerpt of Kaplan credits the same passage to it). The Kheper.net page numbers (pp. 39–40) do not fit, because Kaplan's contents list puts his "Gates of Holiness" section at p. 190, and I could not locate the passage's actual page.
 
 ## Notes
 

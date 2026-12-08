@@ -105,7 +105,7 @@ In Neo-Theosophy and popular occultism this region is called the "Astral Plane",
 >
 > The following table presents a fine-scale comparison of the Orectic or Greater Astral Reality. It is suggested that popular concepts like "the Astral Plane" (and earlier analyses like Blavatsky's "kama-rupa") only pertain to the Kosmic Physical octave of the Kosmic Orectic, a subzone closest to the Material Physical (actually, most of the so-called Astral Plane of popular occultism and new age thought is actually Subtle Physical). The higher regions represent worlds of light and darkness, and eventually higher heavens, as described in mythologies and religions.
 
-| Plane or Octave | Theon | RadhaSoami | Blavatsky (Theosophy) | Ann Ree Colton (Colton & Murro 1984 Galaxy Gate II: The Angel Kingdom p.91) |
+| Plane or Octave | Theon | RadhaSoami | Blavatsky (Theosophy) | Ann Ree Colton (Colton & Murro 1984 Galaxy Gate II: The Angel Kingdom p.91)[^colcite] |
 |---|---|---|---|---|
 | Higher Worlds of Light | Mental degree of the Nervous State | Bhanwar Gupha | -- | Realm of Light |
 | Middle Worlds of Light | Psychic degree of the Nervous State |  | -- | Second Heaven |
@@ -117,6 +117,7 @@ Originally I used the shorthand Psychic°, etc.
 
 According to Theon it’s either the lowest degree or the lower three (depending on the version of his teaching) that is a region of hostile or anti-divine spiritual forces. Similar ideas are found in Radhasoami and the Niscience of Ann Ree Colton.[^nis] These support Theon's diagram rather than three subplanes captured by negative forces. Above that there are the realms of light.
 
+[^colcite]: Editorial note: the Colton reference is as on the original page. I could not locate a record of this book or confirm the title, the 1984 date or the page number, so treat them as unchecked. Compare the [Ann Ree Colton and Niscience](/western_esotericism/theosophy/colton.html) page.
 [^nis]: Editorial note: the original reads "Nescience". Ann Ree Colton's teaching is called Niscience, and the page's own link points to it under that name; the spelling has been corrected.
 
 ## Notes

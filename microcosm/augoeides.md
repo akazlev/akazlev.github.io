@@ -36,7 +36,7 @@ Aleister Crowley took up the term in 1906, while in China, as the name of the ce
 
 [^wiki]: The original page adapted this introduction from an early version of the Wikipedia article on Augoeides. It has been put into new wording here.
 
-[^crow]: This paragraph also derives from the Wikipedia article as it stood when the page was written, and has been reworded. The current Wikipedia article gives no year for Crowley's adoption of the term, so the date of 1906 and the China setting rest on the original page and have not been checked against Crowley's own writings.
+[^crow]: This paragraph also derives from the Wikipedia article as it stood when the page was written, and has been reworded. The current Wikipedia article gives no year for Crowley's adoption of the term. Crowley's diary entry for 25 February 1906, written at Yunnan-Fu in China, records an invocation of Augoeides during his Abra-Melin work, which supports the date and the setting; whether this was his first use of the term has not been checked.
 
 [^ref]: Cited as on the original page. The Greer edition date and both page numbers have not been checked.
 

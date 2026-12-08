@@ -9,7 +9,7 @@ redirect_from:
 
 This section was originally part of Kazlev's Theosophy material.
 
-In Blavatsky's account of the seven principles of man [see e.g. *The Key to Theosophy*, pp.90-93] we have again a synthesis of Advaita Vedantic, Samkhyan, Platonic, Egyptian, and 19th century occult concepts into a seven-fold classification. This is presented as follows:
+In Blavatsky's account of the seven principles of man [see e.g. *The Key to Theosophy*, 1889 first edition, pp. 90–93] we have again a synthesis of Advaita Vedantic, Samkhyan, Platonic, Egyptian, and 19th century occult concepts into a seven-fold classification. This is presented as follows:
 
 | Group | Principle | Name | Description |
 |---|---|---|---|
