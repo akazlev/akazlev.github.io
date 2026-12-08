@@ -7,7 +7,7 @@ title: Buddhism
 
 Buddhism is the tradition that goes back to Siddhartha Gautama, the Buddha ("the awakened one"), who taught in the Ganges plain of northern India around the fifth century BCE. It teaches that suffering arises from craving and ignorance, and that it can be ended by a path of ethical conduct, meditation and insight. In the two and a half thousand years since, it has divided into three broad streams: the Theravada of Sri Lanka and Southeast Asia, the Mahayana of China, Korea, Japan and Vietnam, and the Vajrayana of Tibet and the Himalayas.
 
-Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of their own: [Tibetan Buddhism](/buddhism/vajrayana/) and [Far Eastern Buddhism](/buddhism/far_eastern/). This section covers the common ground, the Indian schools and the doctrines that run through all of them.
+Tibetan Buddhism and the Buddhism of China, Korea and Japan have sections of their own: [Tibetan Buddhism](/buddhism/vajrayana/) and [Far Eastern Buddhism](/buddhism/far_eastern/). This section covers the common ground, the Indian schools and the doctrines that run through all of them. Its sub-sections are [Original Buddhism](/buddhism/original/), [Theravada](/buddhism/theravada/) and [Mahayana](/buddhism/mahayana/).
 
 ## Contents
 
