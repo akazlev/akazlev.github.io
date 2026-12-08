@@ -5,7 +5,7 @@ title: Kheper
 
 # The restored Kheper net website
 
-![Kheper](//winged_scarab.jpg)
+![Kheper](/winged_scarab.jpg)
 
 This will eventually include much of the material from the original Kheper net, along with new content.
 
@@ -13,7 +13,7 @@ Because this is such a large project, it will likely be a while before all the p
 
 ### Current contents
 
-- [Introduction to Esotericism](//esotericism/introduction.md) - short general intro essay 
+- [Introduction to Esotericism](/esotericism/introduction.html) - short general intro essay 
 - [Neoplatonism](/western_esotericism/neoplatonism/) – Plotinus to Proclus, and the later tradition
 - [Kashmir Shaivism](/india/kashmir_shaivism/) – the Pratyabhijna, Spanda and Abhinavagupta
 - [Ancient Egypt](/egypt/) – creation theologies, the soul and the afterlife
