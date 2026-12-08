@@ -22,6 +22,10 @@ The Kabbalah pages also draw on posts by two scholars who took part in the Donme
 
 The text of this site is by M Alan Kazlev and is licensed under CC BY 4.0. The work of the authors listed here is not covered by that licence: each remains under its author's copyright, and is reproduced from the original Kheper.net pages with the author's name attached. Contributions on this site are credited at the top of the page.
 
+## More authors
+
+- [Tom Hickey](/authors/hickey.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev. Added 1 December 2026.*
