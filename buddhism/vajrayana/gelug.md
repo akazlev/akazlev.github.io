@@ -17,7 +17,7 @@ Tsongkhapa was an exceptional scholar who studied with teachers of all the order
 
 ## The teaching
 
-- **Prasangika Madhyamika** is the highest philosophical view. See [Madhyamika Buddhism](/buddhism/madhyamika.html).
+- **Prasangika Madhyamika** is the highest philosophical view. See [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html).
 - **Monastic discipline** (*vinaya*) is taken seriously, and celibacy is the norm for the order.
 - **Debate** is the main method of study, in a long course for the *geshe* degree.
 - **Tantra** is taught after a long preparation. The main deities are Guhyasamaja, Chakrasamvara and Yamantaka.

@@ -2,6 +2,7 @@
 layout: page
 title: "19.3 A negative deity (or anti deity) - the Lord of Falsehood"
 redirect_from:
+  - /metaphysics/enlightenment/negative_deity.html
   - /metaphysics/spiritual_enlightenment_p4/a_negative_deity_or_anti_deity_the_lord_of.html
 ---
 

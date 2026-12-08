@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Mahayana Buddhism
+redirect_from:
+  - /buddhism/mahayana.html
 ---
 
 The Mahayana ("Great Vehicle") is the broad movement within Buddhism that arose in India in the early centuries CE and became the dominant form in China, Korea, Japan, Vietnam and Tibet. It is a family of traditions and not one school.
@@ -11,13 +13,13 @@ The Mahayana appears in India from about the first century BCE as a set of new s
 
 ## Main ideas
 
-- **The bodhisattva ideal.** The aim is complete Buddhahood for the sake of all beings, and not only personal liberation as an arhat. See [The bodhisattva](/buddhism/bodhisattva.html).
-- **Emptiness** (*shunyata*). All phenomena lack intrinsic nature. This is the teaching of the Prajnaparamita ("Perfection of Wisdom") sutras, which include the Heart Sutra and the Diamond Sutra, and of Nagarjuna's school. See [Shunyata](/buddhism/shunyata.html) and [Madhyamika Buddhism](/buddhism/madhyamika.html).
-- **Mind and consciousness.** The Yogacara analyses experience as consciousness only. See [Yogacara Buddhism](/buddhism/yogacara.html).
-- **The Buddha nature.** All beings have the potential for Buddhahood. See [The Buddha nature](/buddhism/buddha_nature.html).
-- **The nature of the Buddha.** The Buddha is more than the historical figure, and is understood as the Absolute and as a cosmic being. See [The three bodies of the Buddha](/buddhism/trikaya.html).
+- **The bodhisattva ideal.** The aim is complete Buddhahood for the sake of all beings, and not only personal liberation as an arhat. See [The bodhisattva](/buddhism/mahayana/bodhisattva.html).
+- **Emptiness** (*shunyata*). All phenomena lack intrinsic nature. This is the teaching of the Prajnaparamita ("Perfection of Wisdom") sutras, which include the Heart Sutra and the Diamond Sutra, and of Nagarjuna's school. See [Shunyata](/buddhism/mahayana/shunyata.html) and [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html).
+- **Mind and consciousness.** The Yogacara analyses experience as consciousness only. See [Yogacara Buddhism](/buddhism/mahayana/yogacara.html).
+- **The Buddha nature.** All beings have the potential for Buddhahood. See [The Buddha nature](/buddhism/mahayana/buddha_nature.html).
+- **The nature of the Buddha.** The Buddha is more than the historical figure, and is understood as the Absolute and as a cosmic being. See [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 - **Compassion and skilful means.** Compassion (*karuna*) is joined to wisdom (*prajna*), and teachers adapt the teaching to the hearer (*upaya*).
-- **Samsara and nirvana.** In the Madhyamika view the two are not different in essence. See [Nirvana](/buddhism/nirvana.html).
+- **Samsara and nirvana.** In the Madhyamika view the two are not different in essence. See [Nirvana](/buddhism/original/nirvana.html).
 
 ## Important texts
 
@@ -34,7 +36,7 @@ In India there were two great philosophical schools, the Madhyamika and the Yoga
 
 ## Mahayana and Theravada
 
-The two differ chiefly in the goal and in their canons. See [Theravada Buddhism](/buddhism/theravada.html). Many Mahayana traditions also keep the early Buddhist monastic discipline.
+The two differ chiefly in the goal and in their canons. See [Theravada Buddhism](/buddhism/theravada/theravada.html). Many Mahayana traditions also keep the early Buddhist monastic discipline.
 
 ## Notes
 

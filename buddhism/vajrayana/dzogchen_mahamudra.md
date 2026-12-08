@@ -13,7 +13,7 @@ Dzogchen and Mahamudra are two Tibetan traditions of "direct" or "non-gradual" m
 
 - **The view.** The mind in its natural state (*rigpa*, "awareness") is primordially pure, luminous and spontaneously present, and it needs no purification, only recognition. The ground (*gzhi*) is the primordial state of all beings. Ordinary experience arises when this is not recognised.
 - **The practice.** The main stages are "breaking through" (*trekchö*), the cutting through of the apparent solidity of experience to rest in the natural state, and "direct crossing" (*thögal*), a practice with visions of light. The tradition says that the teaching is passed on by a "direct introduction" from the teacher.
-- **Terms.** In Torchinov's essay on the [doctrine of self](/buddhism/doctrine_of_self.html), the *sems nyid* of Dzogchen is taken as parallel to the *fo xin* (Buddha mind) of Chan; this is the Buddha nature in a Tibetan form.
+- **Terms.** In Torchinov's essay on the [doctrine of self](/buddhism/original/doctrine_of_self.html), the *sems nyid* of Dzogchen is taken as parallel to the *fo xin* (Buddha mind) of Chan; this is the Buddha nature in a Tibetan form.
 
 ## Mahamudra
 

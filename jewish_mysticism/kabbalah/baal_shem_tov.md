@@ -15,7 +15,7 @@ A *baal shem* ("master of the Name") was a healer and wonder-worker who used the
 
 ## Teaching
 
-He taught that God is present in everything and is served in every action, in prayer and eating and daily work as much as in study, and that joy, and not mourning, is the right temper of devotion. His circle valued clinging to God (*devekut*) and prayer with inward intention over rabbinic learning alone. He accepted the redemptive cosmology of Lurianic Kabbalah and taught the "raising of the sparks": the holy sparks that fell in the breaking of the vessels are found in all things, and a person raises them by using each thing and each experience in the service of God. See [the klippot](/jewish_mysticism/kabbalah/klippot.html) and [tikkun](/jewish_mysticism/kabbalah/tikkun.html). The Buddhist counterpart is described on the page on [the Buddha nature](/buddhism/buddha_nature.html).
+He taught that God is present in everything and is served in every action, in prayer and eating and daily work as much as in study, and that joy, and not mourning, is the right temper of devotion. His circle valued clinging to God (*devekut*) and prayer with inward intention over rabbinic learning alone. He accepted the redemptive cosmology of Lurianic Kabbalah and taught the "raising of the sparks": the holy sparks that fell in the breaking of the vessels are found in all things, and a person raises them by using each thing and each experience in the service of God. See [the klippot](/jewish_mysticism/kabbalah/klippot.html) and [tikkun](/jewish_mysticism/kabbalah/tikkun.html). The Buddhist counterpart is described on the page on [the Buddha nature](/buddhism/mahayana/buddha_nature.html).
 
 ## The Besht and Sabbatianism
 

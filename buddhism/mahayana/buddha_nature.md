@@ -1,6 +1,8 @@
 ---
 layout: page
 title: The Buddha Nature
+redirect_from:
+  - /buddhism/buddha_nature.html
 ---
 
 **Evgeny A. Torchinov** (Tortchinov)
@@ -21,12 +23,12 @@ The task of the bodhisattva who says "My great vow is to save all beings" (that 
 
 ## See also
 
-- [The bodhisattva](/buddhism/bodhisattva.html)
-- [Mahayana Buddhism](/buddhism/mahayana.html)
-- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html)
+- [The bodhisattva](/buddhism/mahayana/bodhisattva.html)
+- [Mahayana Buddhism](/buddhism/mahayana/mahayana.html)
+- [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html)
 
 ## Notes
 
-[^early]: The original text reads "Theravadins/Hinayanists". "Hinayana" ("lesser vehicle") is a term used by Mahayana writers of the schools they criticised, and is now avoided. See [Theravada Buddhism](/buddhism/theravada.html).
+[^early]: The original text reads "Theravadins/Hinayanists". "Hinayana" ("lesser vehicle") is a term used by Mahayana writers of the schools they criticised, and is now avoided. See [Theravada Buddhism](/buddhism/theravada/theravada.html).
 
 *Restored from Kheper.net, first uploaded 4 November 1998. The Kheper.net page names Evgeny Torchinov as author and links to his home page. Markdown and formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev. Added 1 December 2026.*

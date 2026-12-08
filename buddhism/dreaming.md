@@ -37,8 +37,8 @@ So, in short, Bardo, or "dreamworld", the Nirmanakaya dimension in illusory real
 
 ## See also
 
-- [The three bodies of the Buddha](/buddhism/trikaya.html)
-- [Madhyamika Buddhism](/buddhism/madhyamika.html)
+- [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html)
+- [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html)
 - [Vajrayana (Tibetan Buddhism)](/buddhism/vajrayana.html)
 
 ## Notes
@@ -49,6 +49,6 @@ So, in short, Bardo, or "dreamworld", the Nirmanakaya dimension in illusory real
 
 [^govinda]: Lama Anagarika Govinda, *Foundations of Tibetan Mysticism* (London: Rider, 1960). The buddhanet.net address given in the original is no longer reliable.
 
-[^bodies]: The identifications with Vedanta and Sufism are the author's. In the standard Mahayana account the Svabhavikakaya is the "essence body", and it is either identified with the Dharmakaya or counted as a fourth body that is the unity of the other three. See [the three bodies of the Buddha](/buddhism/trikaya.html).
+[^bodies]: The identifications with Vedanta and Sufism are the author's. In the standard Mahayana account the Svabhavikakaya is the "essence body", and it is either identified with the Dharmakaya or counted as a fourth body that is the unity of the other three. See [the three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 
 *Restored from Kheper.net, uploaded 14 December 1999. Markdown and formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev. Added 1 December 2026.*

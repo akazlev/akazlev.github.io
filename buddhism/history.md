@@ -3,11 +3,11 @@ layout: page
 title: History of Buddhism
 ---
 
-The dates below are those usually given in the standard histories. For the Buddha's own dates, which are disputed, see [The Buddha and his teaching](/buddhism/buddha.html).
+The dates below are those usually given in the standard histories. For the Buddha's own dates, which are disputed, see [The Buddha and his teaching](/buddhism/original/buddha.html).
 
 ## The early community
 
-After the Buddha's death his followers are said to have held a council at Rajagriha to recite his teaching. A second council, at Vaishali about a century later, is associated with a dispute over monastic rules. In the following centuries the community divided into many schools. The tradition counts eighteen. The main early division was between the Sthaviras ("elders") and the Mahasamghikas ("the great assembly"). Of the early schools only the Theravada survives, and it descends from the Sthavira line. See [Theravada Buddhism](/buddhism/theravada.html).
+After the Buddha's death his followers are said to have held a council at Rajagriha to recite his teaching. A second council, at Vaishali about a century later, is associated with a dispute over monastic rules. In the following centuries the community divided into many schools. The tradition counts eighteen. The main early division was between the Sthaviras ("elders") and the Mahasamghikas ("the great assembly"). Of the early schools only the Theravada survives, and it descends from the Sthavira line. See [Theravada Buddhism](/buddhism/theravada/theravada.html).
 
 ## Ashoka and the spread of Buddhism
 
@@ -15,7 +15,7 @@ Buddhism was a relatively minor tradition in north India until the emperor Ashok
 
 ## The rise of the Mahayana
 
-The Mahayana, or "Great Vehicle", emerges from about the first century BCE and the first centuries CE. Its early texts are the Prajnaparamita sutras. Its first great philosopher was Nagarjuna, who founded the [Madhyamika](/buddhism/madhyamika.html) school in the second or third century. In the fourth and fifth centuries Asanga and Vasubandhu founded the [Yogacara](/buddhism/yogacara.html). The great monastic universities of Nalanda and Vikramashila became centres of study. See [Mahayana Buddhism](/buddhism/mahayana.html).
+The Mahayana, or "Great Vehicle", emerges from about the first century BCE and the first centuries CE. Its early texts are the Prajnaparamita sutras. Its first great philosopher was Nagarjuna, who founded the [Madhyamika](/buddhism/mahayana/madhyamika.html) school in the second or third century. In the fourth and fifth centuries Asanga and Vasubandhu founded the [Yogacara](/buddhism/mahayana/yogacara.html). The great monastic universities of Nalanda and Vikramashila became centres of study. See [Mahayana Buddhism](/buddhism/mahayana/mahayana.html).
 
 From about the sixth century the Tantric currents (the [Vajrayana](/buddhism/vajrayana.html)) developed within the Mahayana, with the Mahasiddhas and their lineages.
 
@@ -34,7 +34,7 @@ Buddhism declined in India over several centuries. Patronage shifted to Hindu tr
 
 European knowledge of Buddhism grew through the nineteenth century with translations of the Pali and Sanskrit texts. The Theosophists were prominent among the early Western converts: Helena Blavatsky and Henry Steel Olcott formally took the Buddhist refuges in Sri Lanka in 1880. The World's Parliament of Religions at Chicago in 1893 brought Asian Buddhist teachers to a Western audience. After 1950 the Tibetan diaspora, and the spread of Zen and of Theravada meditation teaching, made Buddhism a significant presence in Europe, the Americas and Australia.
 
-For the Buddhist ideas that Theosophy took over, see the section on the West in [Yogacara Buddhism](/buddhism/yogacara.html).
+For the Buddhist ideas that Theosophy took over, see the section on the West in [Yogacara Buddhism](/buddhism/mahayana/yogacara.html).
 
 ## Notes
 

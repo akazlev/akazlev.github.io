@@ -7,7 +7,7 @@ redirect_from:
 
 ## Introduction and the Nara period
 
-Buddhism reached Japan from the Korean kingdom of Baekje in the sixth century. The traditional dates are 552, and 538 in other sources. It was adopted by the Yamato court, and **Prince Shotoku** (574–622) is remembered as its patron. In the Nara period (710–794) six scholastic schools were established from China, among them Kegon (Huayan) and Hosso (Faxiang, Yogacara), which were centred on the great temple of Todaiji. See [Tiantai and Huayan](/buddhism/far_eastern/tiantai_huayan.html) and [Yogacara Buddhism](/buddhism/yogacara.html).
+Buddhism reached Japan from the Korean kingdom of Baekje in the sixth century. The traditional dates are 552, and 538 in other sources. It was adopted by the Yamato court, and **Prince Shotoku** (574–622) is remembered as its patron. In the Nara period (710–794) six scholastic schools were established from China, among them Kegon (Huayan) and Hosso (Faxiang, Yogacara), which were centred on the great temple of Todaiji. See [Tiantai and Huayan](/buddhism/far_eastern/tiantai_huayan.html) and [Yogacara Buddhism](/buddhism/mahayana/yogacara.html).
 
 ## Heian
 

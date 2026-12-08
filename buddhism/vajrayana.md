@@ -27,8 +27,8 @@ Buddhism came to Tibet from the seventh century, and the first monastery, Samye,
 
 ## Related pages
 
-- [Madhyamika Buddhism](/buddhism/madhyamika.html) and [Yogacara Buddhism](/buddhism/yogacara.html), the philosophical schools that Tibetan Buddhism draws on.
-- [The three bodies of the Buddha](/buddhism/trikaya.html).
+- [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html) and [Yogacara Buddhism](/buddhism/mahayana/yogacara.html), the philosophical schools that Tibetan Buddhism draws on.
+- [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 - [Dreaming another dimension](/buddhism/dreaming.html), on the Bardo.
 
 ## Notes

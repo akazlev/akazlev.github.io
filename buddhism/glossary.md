@@ -5,33 +5,33 @@ title: Buddhism – Glossary
 
 Terms are given in Sanskrit, with the Pali form where it differs.
 
-**alaya-vijnana.** The "store consciousness" of the Yogacara, the substratum in which the seeds (*bija*) of past actions are held and from which experience arises. See [Yogacara](/buddhism/yogacara.html).
+**alaya-vijnana.** The "store consciousness" of the Yogacara, the substratum in which the seeds (*bija*) of past actions are held and from which experience arises. See [Yogacara](/buddhism/mahayana/yogacara.html).
 
-**anatman** (Pali *anatta*). Not-self: the teaching that no persisting self is found in any of the five aggregates. See [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html).
+**anatman** (Pali *anatta*). Not-self: the teaching that no persisting self is found in any of the five aggregates. See [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html).
 
-**arhat** (Pali *arahant*). A "worthy one" who has attained nirvana through his own effort. See [Theravada](/buddhism/theravada.html).
+**arhat** (Pali *arahant*). A "worthy one" who has attained nirvana through his own effort. See [Theravada](/buddhism/theravada/theravada.html).
 
-**bhumi.** One of the ten stages of the bodhisattva path. See [The bodhisattva](/buddhism/bodhisattva.html).
+**bhumi.** One of the ten stages of the bodhisattva path. See [The bodhisattva](/buddhism/mahayana/bodhisattva.html).
 
 **bodhicitta.** The "mind of awakening", the resolve to attain Buddhahood for the sake of all beings.
 
-**bodhisattva.** A being on the path to Buddhahood. See [The bodhisattva](/buddhism/bodhisattva.html).
+**bodhisattva.** A being on the path to Buddhahood. See [The bodhisattva](/buddhism/mahayana/bodhisattva.html).
 
-**Buddha nature.** The potential for Buddhahood in all beings. See [The Buddha nature](/buddhism/buddha_nature.html).
+**Buddha nature.** The potential for Buddhahood in all beings. See [The Buddha nature](/buddhism/mahayana/buddha_nature.html).
 
 **dharma** (Pali *dhamma*). The teaching of the Buddha; also, in Abhidharma, an elementary event of experience.
 
-**dharmakaya.** The "truth body" of the Buddha. See [The three bodies of the Buddha](/buddhism/trikaya.html).
+**dharmakaya.** The "truth body" of the Buddha. See [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 
 **dukkha.** Suffering, unsatisfactoriness.
 
 **karma** (Pali *kamma*). Intentional action and its results.
 
-**madhyamaka** (Madhyamika). The "middle way" school of Nagarjuna. See [Madhyamika](/buddhism/madhyamika.html).
+**madhyamaka** (Madhyamika). The "middle way" school of Nagarjuna. See [Madhyamika](/buddhism/mahayana/madhyamika.html).
 
 **nirmanakaya.** The "emanation body" of the Buddha.
 
-**nirvana** (Pali *nibbana*). The end of craving and suffering. See [Nirvana](/buddhism/nirvana.html).
+**nirvana** (Pali *nibbana*). The end of craving and suffering. See [Nirvana](/buddhism/original/nirvana.html).
 
 **paramita.** A "perfection" of the bodhisattva: generosity, ethical conduct, patience, effort, meditation, wisdom.
 
@@ -45,7 +45,7 @@ Terms are given in Sanskrit, with the Pali form where it differs.
 
 **sangha.** The Buddhist community.
 
-**shunyata.** Emptiness. See [Shunyata](/buddhism/shunyata.html).
+**shunyata.** Emptiness. See [Shunyata](/buddhism/mahayana/shunyata.html).
 
 **skandha** (Pali *khandha*). One of the five aggregates: form, feeling, perception, volitional formations and consciousness.
 

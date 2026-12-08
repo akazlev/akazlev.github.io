@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Shunyata
+redirect_from:
+  - /buddhism/shunyata.html
 ---
 
 *Shunyata* (Tibetan *stong pa nyid*, Chinese *kong*), usually translated "emptiness", "voidness", "nothingness" or even "relativity", is a key technical and philosophical term of the Mahayana Buddhist tradition.
@@ -21,9 +23,9 @@ Shunyata is ultimately a phenomenological term for the experience of the Absolut
 
 ## See also
 
-- [Madhyamika Buddhism](/buddhism/madhyamika.html)
-- [Mahayana Buddhism](/buddhism/mahayana.html)
-- [Nirvana](/buddhism/nirvana.html)
+- [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html)
+- [Mahayana Buddhism](/buddhism/mahayana/mahayana.html)
+- [Nirvana](/buddhism/original/nirvana.html)
 
 ## References
 
@@ -31,7 +33,7 @@ Shunyata is ultimately a phenomenological term for the experience of the Absolut
 
 [^murti]: T. R. V. Murti, *The Central Philosophy of Buddhism*, p. 349 (London: Allen & Unwin, 1955; reprinted as an Unwin Paperback, 1980).
 
-[^reading]: The second sense is Murti's own interpretation of Nagarjuna, which treats shunyata as the Absolute. Many later scholars read Nagarjuna as denying that anything has a final, self-existent nature, shunyata included, and so reject the view of emptiness as an Absolute. See [Madhyamika Buddhism](/buddhism/madhyamika.html).
+[^reading]: The second sense is Murti's own interpretation of Nagarjuna, which treats shunyata as the Absolute. Many later scholars read Nagarjuna as denying that anything has a final, self-existent nature, shunyata included, and so reject the view of emptiness as an Absolute. See [Madhyamika Buddhism](/buddhism/mahayana/madhyamika.html).
 
 ## Notes
 

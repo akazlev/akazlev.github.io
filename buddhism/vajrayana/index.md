@@ -39,7 +39,7 @@ Tibetan Buddhism is the Buddhism of Tibet and the Himalayan regions, of Mongolia
 - [Glossary](/buddhism/vajrayana/glossary.html)
 - [Bibliography](/buddhism/vajrayana/bibliography.html)
 
-For the Indian background, see [Buddhism](/buddhism/), especially [Madhyamika](/buddhism/madhyamika.html), [Yogacara](/buddhism/yogacara.html) and [the Buddha nature](/buddhism/buddha_nature.html). For the Buddhism of China, Korea and Japan, see [Far Eastern Buddhism](/buddhism/far_eastern/).
+For the Indian background, see [Buddhism](/buddhism/), especially [Madhyamika](/buddhism/mahayana/madhyamika.html), [Yogacara](/buddhism/mahayana/yogacara.html) and [the Buddha nature](/buddhism/mahayana/buddha_nature.html). For the Buddhism of China, Korea and Japan, see [Far Eastern Buddhism](/buddhism/far_eastern/).
 
 ## Notes
 

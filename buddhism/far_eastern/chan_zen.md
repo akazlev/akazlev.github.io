@@ -11,7 +11,7 @@ Chan (Korean Seon, Japanese Zen, Vietnamese Thien) is the school of "meditation"
 
 Tradition makes the Indian monk **Bodhidharma** (fifth to sixth century) the first patriarch in China, and gives a line of six patriarchs ending with **Huineng** (638–713). Historians treat Bodhidharma as a semi-legendary figure, and the lineage, as it is told, was constructed in the eighth and ninth centuries. The later "sudden" teaching of Huineng's school was contrasted with the "gradual" teaching of the northern school. The *Platform Sutra*, attributed to Huineng, is the classic text.
 
-The doctrine is based on the Tathagatagarbha idea of the Buddha mind present in every being, with the *Lankavatara Sutra* and the *Awakening of Faith in the Mahayana* as sources. Torchinov notes that the Buddha nature (*fo xin*) of Chan is the equivalent of the *sems nyid* of Dzogchen. See [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html) and [Dzogchen and Mahamudra](/buddhism/vajrayana/dzogchen_mahamudra.html).
+The doctrine is based on the Tathagatagarbha idea of the Buddha mind present in every being, with the *Lankavatara Sutra* and the *Awakening of Faith in the Mahayana* as sources. Torchinov notes that the Buddha nature (*fo xin*) of Chan is the equivalent of the *sems nyid* of Dzogchen. See [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html) and [Dzogchen and Mahamudra](/buddhism/vajrayana/dzogchen_mahamudra.html).
 
 ## The Tang and Song
 

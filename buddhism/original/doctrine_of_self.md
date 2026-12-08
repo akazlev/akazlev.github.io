@@ -1,6 +1,8 @@
 ---
 layout: page
 title: The Buddhist Doctrine of "Self"
+redirect_from:
+  - /buddhism/doctrine_of_self.html
 ---
 
 **Evgeny A. Torchinov** (Tortchinov), St Petersburg State University, Russia
@@ -35,10 +37,10 @@ The historical fate of Tathagatagarbhist absolutism was different in India and i
 
 ## See also
 
-- [The Buddha nature](/buddhism/buddha_nature.html)
-- [Yogacara (Vijnanavada) Buddhism](/buddhism/yogacara.html)
-- [The Yogacara school: trends and subdivisions](/buddhism/yogacara_torchinov.html), by the same author
-- [Theravada Buddhism](/buddhism/theravada.html)
+- [The Buddha nature](/buddhism/mahayana/buddha_nature.html)
+- [Yogacara (Vijnanavada) Buddhism](/buddhism/mahayana/yogacara.html)
+- [The Yogacara school: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html), by the same author
+- [Theravada Buddhism](/buddhism/theravada/theravada.html)
 
 ## Notes
 

@@ -2,6 +2,7 @@
 layout: page
 title: "19.4 A Pathic deity - Maitreya / Christ / Kwan Yin"
 redirect_from:
+  - /metaphysics/enlightenment/pathic_deity.html
   - /metaphysics/spiritual_enlightenment_p4/a_pathic_deity_maitreya_christ_kwan_yin.html
 ---
 

@@ -16,7 +16,7 @@ Esoteric Buddhism was brought to the Tang court in the eighth century by three I
 The monk **Kukai** (774–835) studied the teaching in Chang'an with Huiguo, returned in 806 and founded Shingon at Mount Koya. His thought has several parts.
 
 - **The two mandalas.** The Womb Mandala, which is based on the *Mahavairocana Sutra*, and the Diamond Mandala, based on the *Vajrasekhara*, represent the world of principle and the world of wisdom, and these two are not different.
-- **The cosmic Buddha.** The Buddha Mahavairocana (Japanese Dainichi) is the Dharmakaya, which is the universe in the form of the Buddha's body, speech and mind. See [The three bodies of the Buddha](/buddhism/trikaya.html).
+- **The cosmic Buddha.** The Buddha Mahavairocana (Japanese Dainichi) is the Dharmakaya, which is the universe in the form of the Buddha's body, speech and mind. See [The three bodies of the Buddha](/buddhism/mahayana/trikaya.html).
 - **Enlightenment in this very body** (*sokushin jobutsu*). Through the practice of the "three secrets" (mudra for the body, mantra for speech, and meditation for the mind), the practitioner realises the identity with the Buddha in this life.
 
 **Tendai** also took up the esoteric teaching in the generation of Saicho's pupils, and for most of the Heian period Tendai and Shingon were the dominant schools. See [Buddhism in Japan](/buddhism/far_eastern/japan.html).

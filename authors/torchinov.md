@@ -36,9 +36,9 @@ The page on [tikkun](/jewish_mysticism/kabbalah/tikkun.html) also quotes a short
 
 His own field was Buddhism, and Kheper.net carried three of his pieces, with his copyright credit:
 
-- [The Buddhist doctrine of "self"](/buddhism/doctrine_of_self.html), from Theravada to Tathagatagarbha
-- [The Yogacara school of the Mahayana Buddhist philosophy: trends and subdivisions](/buddhism/yogacara_torchinov.html), a paper read at the Second International Academic Conference on Xuanzang Studies (Tongchuan, China, March 1999)
-- [The Buddha nature](/buddhism/buddha_nature.html)
+- [The Buddhist doctrine of "self"](/buddhism/original/doctrine_of_self.html), from Theravada to Tathagatagarbha
+- [The Yogacara school of the Mahayana Buddhist philosophy: trends and subdivisions](/buddhism/mahayana/yogacara_torchinov.html), a paper read at the Second International Academic Conference on Xuanzang Studies (Tongchuan, China, March 1999)
+- [The Buddha nature](/buddhism/mahayana/buddha_nature.html)
 
 ## Legacy
 
