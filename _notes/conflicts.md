@@ -38,7 +38,6 @@ Formerly open, now closed by that ruling, because merging means choosing whose w
 
 - `/cosmology/gross_physical/` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
 - `/cosmology/afterlife/` may belong in `/cosmology/` or `/microcosm/`.
-- `/occultism/index.md` still carries a note about a missing Tree of Life diagram.
 - `/metaphysics/` still has about 25 chapter pages flat at the top level.
 
 ## C. Housekeeping
