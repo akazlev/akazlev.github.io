@@ -42,7 +42,7 @@ To avoid confusion, I have retained vital only for the actual life principle. Th
 <th><strong>Aurobindo</strong> <sup>note 4</sup></th>
 </tr>
 <tr class="odd">
-<th><strong>K, noetic stratum (higher) <!-- FLAG: [??: strata replace the old fractal digits in this table] --></strong></th>
+<th><strong>K, noetic stratum (higher)</strong></th>
 <th><strong>5 Higher Mind</strong></th>
 <th rowspan="2">Logos</th>
 <th>Buddhi <sup>note 3</sup></th>
@@ -341,7 +341,7 @@ Substrate independent (Thinking, Feeling, and Willing)
 
 Substrate dependent
 
-> Epithumia (or lower Kamic) - 𝒫_Orectic (epithumia) - macrocosmic epithumia is anchored in B_conatus-3 (𝒫_Orectic (epithumia), 𝒲_larger ⇓ K_Hylzoetic–Zoeidolic) <!-- FLAG: [??] -->
+> Epithumia (or lower Kamic) - 𝒫_Orectic (epithumia) - macrocosmic epithumia is anchored in B_conatus-3 (𝒫_Orectic (epithumia), 𝒲_larger ⇓ K_Hylzoetic–Zoeidolic)
 >
 > Astral physical - human K_Morpheidolic–Eidolic (astral body) is distinct from the gross and subtle bodies and doesn't seem to be B_conatus, while the AI equivalent is not clear, perhaps the Pattern theory of identity?
 >

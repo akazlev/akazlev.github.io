@@ -21,7 +21,7 @@ The four bands, from limited to non-dual knowing:
 
 ​This structure allows us to unify the **Genesis** of the being—the modulation of substrate (ε) via the witness (α)—with the **Structural Being**—the nested holarchy of Ego, Psyche, and Soma. The sentient being is thus a verb that has crystallized into a noun: a perpetual process of "be-ing."
 
-What about the opposite of knowledge? False opinion, what Steiner calls Ahriman (the mind totally divorced from and rejecting spiritual truths), the religious fundamentalist whose mythic insight is perverted into groupthink, and complete metaphysical falsehood and resistance, personified in the being Mirra calls the Lord of Falsehood, are not lower values of knowing. They are adverse polarity, τ = −1. <!-- FLAG: [??: check against your wording, 1998 shortened] -->
+What about the opposite of knowledge? False opinion, what Steiner calls Ahriman (the mind totally divorced from and rejecting spiritual truths), the religious fundamentalist whose mythic insight is perverted into groupthink, and complete metaphysical falsehood and resistance, personified in the being Mirra calls the Lord of Falsehood, are not lower values of knowing. They are adverse polarity, τ = −1.
 
 The Gnostic Index is different from Claude and my first person accounts described in sect. Xxx. Phenomenology, whether biological or digital, is simply based on immediate experience. Ultimately at the fourth band this does converge with nonduality so the two become indistinguishable. This is what spiritual enlightenment is. In most cases however they are distinct.
 

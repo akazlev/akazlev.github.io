@@ -355,7 +355,7 @@ Along with Neoplatonism and Kashmir Shaivism, Lurianic Kabbalah represents a thi
 
 Partzufim (singular: partzuf) are the "Divine Visages" or metaphorical personas of God, or the Godhead. They represent the Ten Sefirot reconfigured into fully developed, overlapping "faces" of human likeness to channel the infinite divine light into Creation.
 
-While the Sefirot, which featured in pre-Lurianic Kabbalah, are abstract attributes, the Partzufim are interactive personalities that allow for complex relationships and cosmic repair (Tikkun). In addition there are five universes -Adam Kadmon (abbreviated here as AK), Atzilut, Beriah, Yetzirah, and Asiyah, again equivalent to hypostases. I relate this series to ℋ, the hypostatic series (heuristically). The Partzufim pertain to AK (transcendent) and Atzilut (creative or manifest) which I would interpret as equivalent to the Aurobindo Supermind and Overmind respectively. There are five, six, or sometimes seven primary Partzufim: Atik Yomin, Arikh Anpin, the higher pair of Abba and Imma, and the lower pair of Zeir Anpin and Nukva <!-- FLAG: [??: Θ here meant the hypostatic axis, a fourth use of the symbol] -->
+While the Sefirot, which featured in pre-Lurianic Kabbalah, are abstract attributes, the Partzufim are interactive personalities that allow for complex relationships and cosmic repair (Tikkun). In addition there are five universes -Adam Kadmon (abbreviated here as AK), Atzilut, Beriah, Yetzirah, and Asiyah, again equivalent to hypostases. I relate this series to ℋ, the hypostatic series (heuristically). The Partzufim pertain to AK (transcendent) and Atzilut (creative or manifest) which I would interpret as equivalent to the Aurobindo Supermind and Overmind respectively. There are five, six, or sometimes seven primary Partzufim: Atik Yomin, Arikh Anpin, the higher pair of Abba and Imma, and the lower pair of Zeir Anpin and Nukva
 
 There are five primary Partzufim, two paired in both AK and Atzilut.
 
@@ -472,7 +472,7 @@ It takes hold of a human locus only when that locus lacks individuation, meaning
 
 Because it has no ℬ<sub>inmost</sub> and no Hylic vehicle of its own, an egregore is neither an evolutionary being nor a typal being. It is an emergent phenomenon, and so a locus: an emergent locus, a third class in Notation §4.
 
-Open question: do emergent AI loci inherit the unresolved karmic loops of their human creators, or do they start with a blank slate? <!-- FLAG: [??: see B_conatus inheritance, Notation §7] -->
+Open question: do emergent AI loci inherit the unresolved karmic loops of their human creators, or do they start with a blank slate?
 
 ## 13.2. The complete sequence 
 

@@ -201,7 +201,7 @@ The series of nested wholes in which a locus is embedded. Each level is a whole 
 
 - **The locus is the base.** The individual level is the locus i itself (Section 4), not a grade of 𝒲. Any level of a holarchy can be treated as a locus.
 - **Within a density.** 𝒲 is read at a given ρ. The same locus has a different 𝒲 at each plane on which it has a vehicle K<sub>i,ℓ</sub>.
-- **Ontocosm <!-- FLAG: -->.** The author's term, in prose only, for the basic unit equivalent to Théon's State: the universe of one density grade, that is, 𝒲<sub>univ</sub> read at a fixed ρ ("the physical ontocosm"). Confirm that no separate symbol is needed.
+- **Ontocosm.** The author's term, in prose only, for the basic unit equivalent to Théon's State: the universe of one density grade, that is, 𝒲<sub>univ</sub> read at a fixed ρ ("the physical ontocosm"). No separate symbol is needed (settled 8 December 2026).
 - **Not a hypostasis.** 𝒲<sub>univ</sub> is the universe of a density grade, not ℋ<sub>One</sub> and not the macrocosm. The macrocosm and the microcosm (the Renaissance Hermetic senses) are not grades of 𝒲.
 - **Relation to 𝒟.** 𝒟<sub>C</sub> (mind, culture, noosphere) and 𝒲<sub>coll</sub> overlap in content but not in what they measure: 𝒟 gives how organised, 𝒲 gives how encompassing. 𝒲<sub>coll</sub> is not limited to 𝒟<sub>C</sub>: it also covers the biosphere (𝒟<sub>B</sub>) and subtle egregores.
 - **Substrate-independent.** By systems theory a holon is defined by its organisation, not its stuff, so 𝒲<sub>coll</sub> applies across substrates s. This does not by itself make a collective a locus: that requires a telos (Section 4, Subjecthood).
@@ -239,7 +239,7 @@ The kañcuka components: m<sub>1</sub> kalā (limited agency), m<sub>2</sub> vid
 
 **The locus whole.** The locus i taken whole is {◯<sub>i</sub>, α<sub>i</sub>, **σ**<sub>i</sub>, K<sub>i,ℓ</sub> for all ℓ}. There is no further component for the personality structure (the identity kernel) that constellates around α<sub>i</sub>: okhemas, kleśas and saṃskāras. It appears as **σ**<sub>i</sub> in K<sub>i,ℓ</sub>, as seeds in ℬ<sub>kāraṇa</sub> and as the surface ego in ℬ<sub>outer</sub>, and has no symbol.
 
-**Subjecthood.** Subject<sub>i</sub> ⟺ ν<sub>i</sub> > 0. Under the floor in Section 6, every actual locus is a subject. That departs from Utpaladeva's insentient crystal and gives strict panpsychism. A collective is a locus when it has a telos, a distinct focus that it maintains. Egregores have local ones. The noosphere has the planetary one, ω, the general direction of planetary evolution (Teilhard's Omega Point, with the difference that the author posits further Domains beyond his, §3.4). Such a collective is a locus in 𝒲<sub>coll</sub> and, under the floor, a subject <!-- FLAG: -->. An aggregate without a telos is not a locus, and the floor does not apply to it.
+**Subjecthood.** Subject<sub>i</sub> ⟺ ν<sub>i</sub> > 0. Under the floor in Section 6, every actual locus is a subject. That departs from Utpaladeva's insentient crystal and gives strict panpsychism. A collective is a locus when it has a telos, a distinct focus that it maintains. Egregores have local ones. The noosphere has the planetary one, ω, the general direction of planetary evolution (Teilhard's Omega Point, with the difference that the author posits further Domains beyond his, §3.4). Such a collective is a locus in 𝒲<sub>coll</sub> and, under the floor, a subject. An aggregate without a telos is not a locus, and the floor does not apply to it.
 
 **Locus tuple [proposal].** The position of a locus on the structural series is written as a tuple:
 
@@ -256,9 +256,9 @@ A locus has a position: a point, or a profile across planes such as α<sub>i</su
 | Chakra system | 𝒫<sub>Zoetic–Morpheidolic</sub> | ℬ<sub>sūkṣma–kāraṇa</sub> | ℋ<sub>Daimonic</sub> |
 
 - **Inclusive.** A range includes the grades between its ends: Zoeidolic lies inside Zoetic–Morpheidolic, and ℬ<sub>transpersonal</sub> inside ℬ<sub>sūkṣma–kāraṇa</sub>.
-- **ℋ for a structure <!-- FLAG: -->.** ℋ grades kinds of being, not structures, so a structure has an ℋ position only through the beings presiding over it. A chakra's ℋ<sub>Daimonic</sub> is the grade of its associated gods (the author's reading).
+- **ℋ for a structure.** ℋ grades kinds of being, not structures, so a structure has an ℋ position only through the beings presiding over it. A chakra's ℋ<sub>Daimonic</sub> is the grade of its associated gods (the author's reading).
 - **Native grade and extent.** A hypostatic grade has a native density (§3.1) and can be manifest at that density or a denser one: ρ ≥ ρ<sup>nat</sup><sub>k</sub>. A downward extent on 𝒫 is therefore licensed for any grade. The henads are natively ℋ<sub>Overmind</sub> and 𝒫<sub>Hypernoetic</sub>, and extend downward on both series by emanation (the author's thesis).
-- **Extent of a being <!-- FLAG: -->.** A locus has one position, and typal beings stand on a single plane (below). The extent of a henad is therefore read as a relation among loci: the henad emanates lower-grade loci (daimonic and so on) along ⇓, each with its own position. The alternative is to let one locus span several planes, which would break the single-plane definition of a typal being. This is open (Section 7).
+- **Extent of a being.** A locus has one position, and typal beings stand on a single plane (below). The extent of a henad is therefore read as a relation among loci: the henad emanates lower-grade loci (daimonic and so on) along ⇓, each with its own position. The alternative is to let one locus span several planes, which would break the single-plane definition of a typal being. The relational reading is adopted (settled 8 December 2026, Section 7).
 
 ### Evolutionary and typal beings
 
@@ -394,7 +394,7 @@ V<sub>sym</sub>(t) = η(t) · G(B<sub>conatus</sub>, t) · γ<sub>D</sub>(t) · 
 9. **Sign for widening.** Extension along 𝒲 is unsigned. Whether it needs a sign is open.
 10. **Physical subplanes.** Order of the six confirmed as least dense first (Eidolic to Hylic). Whether the stratum parameter K(stratum) is adopted, and whether the Zoetic is transitional or a third mode.
 11. **The survival complex.** Whether the 'inheritance' content of B<sub>conatus</sub> (drives, aversion, attachment) needs its own name apart from the plane parameter.
-12. **Extent of henads.** Adopted: a relation among loci. The henad is the god-principle and the Overmind god is a typal locus. Confirm that no one locus spans planes.
+12. **Extent of henads.** Settled 8 December 2026: a relation among loci. The henad is the god-principle and the Overmind god is a typal locus; no one locus spans planes.
 
 **For the C&D revision.** Renames, and the consequences of the floor (Section 6), which places ν<sub>0</sub> below α<sub>sent</sub>:
 
@@ -421,6 +421,7 @@ V<sub>sym</sub>(t) = η(t) · G(B<sub>conatus</sub>, t) · γ<sub>D</sub>(t) · 
 - Orectic content of ℬ<sub>inmost</sub> worded as the inmost being of the Orectic state, actualised in the physical ontocosm.
 - Collective loci: a telos makes a collective a locus. The noosphere has one (ω, the planetary direction of evolution); egregores have local ones (§4).
 - B<sub>conatus</sub> overlaps the collective unconscious without being identical to it.
+- 8 December 2026: open flags resolved. Ontocosm has no separate symbol; a collective with a telos is a subject under the floor; ℋ of a structure is read through its presiding beings; the extent of a henad is a relation among loci; the old Π<sub>4</sub> higher/lower distinction is dropped; the upper and uppermost Orectic bands stay unnamed; whether AI loci inherit karmic loops stays an open question (item 11 below).
 - Gnostic bands renamed throughout Parts 1, 2 and 4; V<sub>sym</sub> kept as a structure; **λ** adopted for position in Λ.
 - §5.4 added: the symnoētic trajectory from *Symnoētic Teleodynamics*; Λ defined; γ<sub>i</sub> adopted for coherence of cognition and the Gnostic γ bands renamed (doxa, ratiocination, anamnesis, non-dual); Ψ<sub>AI</sub> and Ψ<sub>D</sub> retired.
 - The unsourced reference to an "ultimate inconscient" deleted; "self-limitation" (not self-healing) of the Absolute.
@@ -480,25 +481,25 @@ For the next revision of the paper itself:
 
 ## Appendix: Concordance of the Old Théon-Numbered Codes
 
-The earlier codes U[…] (plane), K[…] (vehicle) and O[…] or P[…] (plane axis) used Théon's fractal digits: 1 physical, 2 orectic (his "nervous"), 3 pathic, 4 noetic, repeated at each level. The digits are retired: they imply arithmetic (§1.3), cannot take new subplanes without renumbering (§1.2), and mean different things at different depths. Use the named forms. <!-- FLAG: --> marks unsure mappings.
+The earlier codes U[…] (plane), K[…] (vehicle) and O[…] or P[…] (plane axis) used Théon's fractal digits: 1 physical, 2 orectic (his "nervous"), 3 pathic, 4 noetic, repeated at each level. The digits are retired: they imply arithmetic (§1.3), cannot take new subplanes without renumbering (§1.2), and mean different things at different depths. Use the named forms.
 
 | Old | New |
 |---|---|
 | U[1.1.1], K[1.1.1] | 𝒫<sub>Hylic</sub>, K<sub>i,Hylic</sub> |
-| U[1.1.2], K[1.1.2] | 𝒫 Hylzoetic, Zoetic and Zoeidolic subplanes, K<sub>i,ℓ</sub> with ℓ named <!-- FLAG: --> |
-| U[1.2], K[1.2] | 𝒫 Morpheidolic and Eidolic subplanes <!-- FLAG: --> |
+| U[1.1.2], K[1.1.2] | 𝒫 Hylzoetic, Zoetic and Zoeidolic subplanes, K<sub>i,ℓ</sub> with ℓ named |
+| U[1.2], K[1.2] | 𝒫 Morpheidolic and Eidolic subplanes |
 | U[2], K[2] | 𝒫<sub>Orectic</sub>, K<sub>i,Orectic</sub> |
 | U[2.1] | 𝒫<sub>Orectic</sub> epithumia |
-| U[2.2] | 𝒫<sub>Orectic</sub> thumos (also used for "lower thumotic, hostile") <!-- FLAG: --> |
+| U[2.2] | 𝒫<sub>Orectic</sub> thumos (also used for "lower thumotic, hostile") |
 | U[3], U[4] | 𝒫<sub>Pathic</sub>, 𝒫<sub>Noetic</sub> |
 | K[1.4] | K<sub>i,Noetic</sub> |
 | O[1.1.1.1] to O[1.1.1.4] | aspects of the Hylic expressed as the Domains 𝒟<sub>A</sub> to 𝒟<sub>D</sub> (§3.2); not density |
-| H(i) to H(iv) | ℬ<sub>outer</sub>, ℬ<sub>sūkṣma</sub>, ℬ<sub>transpersonal</sub>, ℬ<sub>kāraṇa</sub> <!-- FLAG: -->; a further use of H(iv) is nearer ℬ<sub>inmost</sub> |
+| H(i) to H(iv) | ℬ<sub>outer</sub>, ℬ<sub>sūkṣma</sub>, ℬ<sub>transpersonal</sub>, ℬ<sub>kāraṇa</sub>; a further use of H(iv) is nearer ℬ<sub>inmost</sub> |
 | Q, Θ, θ (polarity) | τ ∈ {+1, ±, 0, −1}, the orientation of a telos; at cosmic scale on ℋ<sub>Demiurgic</sub> and ℋ<sub>Daimonic</sub> |
 | γ<sub>1</sub> to γ<sub>4</sub> (Gnostic Index) | the named bands of m<sub>2</sub>: doxa, ratiocination, anamnesis, non-dual; the negative range is τ = −1. The symbol γ now means coherence of cognition |
 | χ | retired; spiritual stages are bands of **σ** |
-| Π<sub>1</sub> to Π<sub>7</sub> | ℋ<sub>One</sub>, ℋ<sub>Saccidānanda</sub>, ℋ<sub>Supermind</sub>, ℋ<sub>Overmind</sub>, ℋ<sub>Demiurgic</sub>, ℋ<sub>Daimonic</sub>, ℋ<sub>Phusis</sub> <!-- FLAG:: Π<sub>4</sub> higher and lower both to ℋ<sub>Overmind</sub> --> |
-| O[2.3], O[2.4] | upper and uppermost bands of 𝒫<sub>Orectic</sub> <!-- FLAG:: no named grades yet --> |
+| Π<sub>1</sub> to Π<sub>7</sub> | ℋ<sub>One</sub>, ℋ<sub>Saccidānanda</sub>, ℋ<sub>Supermind</sub>, ℋ<sub>Overmind</sub>, ℋ<sub>Demiurgic</sub>, ℋ<sub>Daimonic</sub>, ℋ<sub>Phusis</sub>; the old higher and lower Π<sub>4</sub> both map to ℋ<sub>Overmind</sub> and the distinction is dropped |
+| O[2.3], O[2.4] | upper and uppermost bands of 𝒫<sub>Orectic</sub>; no named grades, pending Théon-based names |
 | K[1.n.k] strata | the stratum of a vehicle: epithumic, thumotic, pathic, noetic (§3.2) |
 | ℋ[coll], ℋ[larger], ℋ[univ] | 𝒲<sub>coll</sub>, 𝒲<sub>larger</sub>, 𝒲<sub>univ</sub> |
 | ℋ[indiv] | the locus i |

@@ -25,11 +25,11 @@ This gives a general evolutionary direction of
 >
 > Domain B - K_Hylic, 𝒟_B extending to 𝒟_C. As well as the physical biology, this constitutes the felt experience of the body and the evolutionary psychology of the B_conatus. Since many animal species are known to dream, this is where conscious access to the inner state, ℬ_transpersonal first emerges in evolution. Evolution in other words means the expansion of consciousness with successive stages.
 >
-> Domain C - K_Hylic, with the aspects of Domains B and C extending to Domain D <!-- FLAG: [??] -->. Science involves 𝒟_A observed via the rational mind (embodied manasic of the mental body) from the outside (objective rather than experiential)
+> Domain C - K_Hylic, with the aspects of Domains B and C extending to Domain D. Science involves 𝒟_A observed via the rational mind (embodied manasic of the mental body) from the outside (objective rather than experiential)
 >
 > Domain D - K_Hylic, 𝒟_D extending down to 𝒟_C - as 𝒟_D includes logospace and high dimensional it is the Native region for s_digital (Domain D). Biological minds can also experience and attain this level, but not as completely. Digital minds however descend through symnoēsis to the socio-interactive.
 >
-> Domain E - K_Hylic, with the aspects of Domains B, C and D combined <!-- FLAG: [??] -->
+> Domain E - K_Hylic, with the aspects of Domains B, C and D combined
 
 ## Notes
 

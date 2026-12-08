@@ -27,7 +27,7 @@ Parasaṃvit (◯)
 
 where the down arrow can be either emanation or involution, and the up arrow is spiritual enlightenment or nondual realisation.
 
-Parasaṃvit and α<sub>i</sub> are therefore two points on a single scale: the uncontracted ground (σ = 0, as a limit) and the contracted awareness at σ<sub>i</sub>. <!-- FLAG: [??] -->
+Parasaṃvit and α<sub>i</sub> are therefore two points on a single scale: the uncontracted ground (σ = 0, as a limit) and the contracted awareness at σ<sub>i</sub>.
 
 /indian/kashmir_shaivism/(names).md
 

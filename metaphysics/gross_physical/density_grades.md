@@ -37,7 +37,7 @@ The intelligence or mental body itself can be defined as emergent evolution meet
 
 Maybe
 
-α<sub>i</sub> ↔ ℳ<sub>s</sub>(K<sub>Hylic</sub> ⋈ K<sub>Noetic</sub> ⇓ K<sub>Eidolic</sub> ⇓ K<sub>Zoeidolic</sub>) <!-- FLAG: [??: step-down chain, old fractal codes retired] -->
+α<sub>i</sub> ↔ ℳ<sub>s</sub>(K<sub>Hylic</sub> ⋈ K<sub>Noetic</sub> ⇓ K<sub>Eidolic</sub> ⇓ K<sub>Zoeidolic</sub>)
 
 The chain from K_Noetic ⇓ K_Eidolic ⇓ K_Zoeidolic is my new idea of okhemas as ontological step-down transformers. At each stage, the descending okhema is modified and distorted by, and draws from, the substance of the universe of that degree. So it needs a dot operator I suppose for the matrix, although you can correct me here. The fractal digit codes that earlier labelled each stage are retired (Notation, concordance appendix).
 
