@@ -29,6 +29,12 @@ The following is by Google Gemini search summary (25 July 2026).
 
 More of Meher Baba’s teachings are featured throughout this document.
 
+---
+
+**See also:**
+
+- [Meher Baba](/india/meher_baba/)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

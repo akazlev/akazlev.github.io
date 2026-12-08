@@ -27,6 +27,12 @@ Also, these ranges are provisional only, as is much of this document.
 
 The Intermediate Zone overlaps with even the most profound experiences of non-duality. It presents an inextricable confusion of the nondual spiritual enlightenment state (m<sub>2</sub> → 0) with its opposite (adverse falsehood, τ = −1).
 
+---
+
+**See also:**
+
+- [The Intermediate Zone](/aurobindo/intermediate_zone.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

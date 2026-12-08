@@ -31,6 +31,13 @@ R. T. Wallis, *Neoplatonism*, pp. 66, 97, 99, 132–133.
 
 For the triad in Proclus' own words, see Proclus, *The Elements of Theology*, propositions 33–38, trans. E. R. Dodds (Oxford: Clarendon Press, 1963). More terms are in the [glossary](/western_esotericism/neoplatonism/glossary.html).
 
+---
+
+**See also:**
+
+- [8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds](/metaphysics/hypostases.html)
+- [22. Gods, densities, and emanation](/metaphysics/henads.html)
+
 ## Notes
 
 [^et35]: Proclus, *Elements of Theology*, prop. 35: "Every thing caused abides in, proceeds from, and returns to, its cause" (Thomas Taylor's translation; the numbering is the same in Dodds' edition).

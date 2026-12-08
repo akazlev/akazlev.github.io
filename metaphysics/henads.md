@@ -440,6 +440,12 @@ This gives four variables:
 - [Proclus](/western_esotericism/neoplatonism/proclus.html)
 - [Hypostases](/western_esotericism/neoplatonism/hypostases.html)
 
+---
+
+**See also:**
+
+- [Emanation and Triads](/western_esotericism/neoplatonism/triads.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

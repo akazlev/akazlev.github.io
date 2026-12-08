@@ -66,6 +66,12 @@ Elsewhere Sri Aurobindo describes the zone as a confused condition or passage in
 [^conf]: Sri Aurobindo, letter in the Ashram's online *Letters of Sri Aurobindo*, vol. 3, part 3 (fragment 12914). Paraphrased.
 [^border]: Sri Aurobindo, in the same series (fragment 12913). Paraphrased.
 
+---
+
+**See also:**
+
+- [21.8 Between Avidya and enlightenment - the intermediate zone](/metaphysics/enlightenment/intermediate_zone.html)
+
 ## Notes
 
 *Introduction and historical development by M Alan Kazlev, reproduced from Kheper.net, where the page was first uploaded on 3 May 1999; the historical section was copied from what he had written on the Wikipedia page on the subject. Typographical errors have been corrected. The letter is paraphrased, not quoted. Formatting and paraphrase by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

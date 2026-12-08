@@ -15,6 +15,12 @@ Lovecraft’s mythology in contrast derives its power from the terrifying othern
 
 - [Sri Aurobindo's cosmology](/aurobindo/cosmology.html)
 
+---
+
+**See also:**
+
+- [Overmind (Big Picture Metaphysics)](/cosmology/overmind/)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

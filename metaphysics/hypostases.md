@@ -102,6 +102,13 @@ In addition, according to dualistic religions and esoteric systems, there are al
 - [Neoplatonic hypostases](/western_esotericism/neoplatonism/hypostases.html)
 - [Kabbalah](/jewish_mysticism/kabbalah/)
 
+---
+
+**See also:**
+
+- [Emanation and Triads](/western_esotericism/neoplatonism/triads.html)
+- [Proclus Diadochus](/western_esotericism/neoplatonism/proclus.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

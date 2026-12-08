@@ -55,6 +55,12 @@ Dreams, phenomena of experience (qualia), colours, forms, derive from here. New 
 
 Somatic pertains to the gross physical body, but really refers to a combination of this and the following three.
 
+---
+
+**See also:**
+
+- [17. The Subtle Physical](/cosmology/subtle_physical_big_picture.html)
+
 ## Notes
 
 *Working draft dated 3 December 2026. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

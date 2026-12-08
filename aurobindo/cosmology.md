@@ -38,6 +38,13 @@ The terminology in all this is a little confusing, for Aurobindo and Mirra use t
 [^tait]: The date is approximate. Scholarly estimates for the Taittiriya Upanishad vary, and the original "700 B.C.E." should be read as a rough figure. The five sheaths (*koshas*) are named in the second chapter, the *Brahmananda Valli*.
 [^theon]: This is Kazlev's claim and it is not checked here. It is true that Mirra used "psychic" and "vital" in the Aurobindonian senses, and that she was a student of Théon, but the source of the usage has not been established from the sources consulted. See [Max Théon](/aurobindo/theon.html).
 
+---
+
+**See also:**
+
+- [The overmental gods](/metaphysics/overmental_gods.html)
+- [Overmind (Big Picture Metaphysics)](/cosmology/overmind/)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 21 June 1998. Typographical errors have been corrected (for example "Vaishvanite" is now "Vaishnava"); the planes table has been reconstructed from the recovered text, and the footnotes are new. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

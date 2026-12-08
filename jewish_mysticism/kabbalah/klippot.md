@@ -25,6 +25,12 @@ The sparks are raised through the human acts of tikkun: prayer, the observance o
 
 Some modern writers have compared the breaking of the vessels to the Big Bang, and the tikkun to a physical system's return to equilibrium. These equivalences are not supported. The Lurianic myth is a theological account of a crisis within God, and it makes no physical claims. A parallel of pattern is possible (a primal unity, a violent fragmentation, a long process of recombination), but the mapping fails on detail.
 
+---
+
+**See also:**
+
+- [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
+
 ## Notes
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; reviewed by M Alan Kazlev. Added 1 December 2026.*

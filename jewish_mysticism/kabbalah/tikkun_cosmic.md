@@ -21,6 +21,12 @@ See [Adam Kadmon and the light of redemption](/jewish_mysticism/kabbalah/krakovs
 [^gap]: The sentence is incomplete in the recovered text, which has a stray quotation mark here.
 [^krak]: Krakovsky, *Kabbalah: The Light of Redemption* (1970), p. 98 as cited on Kheper.net. The sentence is damaged in the recovered text and has been completed from the passage on the next page.
 
+---
+
+**See also:**
+
+- [18. Cosmic evolution, klippotic forces, and tikkun olam](/metaphysics/klippot_and_tikkun.html)
+
 ## Notes
 
 *Reproduced from Kheper.net, where it was first uploaded on 12 November 1998. Typographical errors have been corrected; long quotations from in-copyright books have been paraphrased. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

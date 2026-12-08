@@ -149,6 +149,14 @@ And (Astral Realm): The first major spiritual-material sphere, home to lower god
 
 Pind (Physical Realm): The material universe, governed by physical laws, karma, and the cycle of reincarnation. Although the chakras are included here they actually pertain to the Zoetic and Transition stages
 
+---
+
+**See also:**
+
+- [21. The Orectic density](/cosmology/orectic/orectic.html)
+- [21.2 Théon's mapping of the Astral physical and the “Nervous “ (here, Orectic) planes](/cosmology/orectic/theon.html)
+- [The Orectic Reality](/cosmology/orectic/orectic_reality.html)
+
 ## Notes
 
 *Working draft dated 3 December 2026. Typographical errors have been corrected. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

@@ -57,6 +57,13 @@ Proclus had an enormous afterlife. A Latin work called the *Book of Causes* (*Li
 - E. R. Dodds, *Proclus: The Elements of Theology*, 2nd ed. (Oxford: Clarendon Press, 1963). The text, a translation, and the standard commentary.
 - Harold Tarrant, Dirk Baltzly and others, *Proclus: Commentary on Plato's Timaeus*, 6 vols (Cambridge University Press, 2007–2017). A translation with introductions.
 
+---
+
+**See also:**
+
+- [8. Neoplatonism and Kabbalah - Emanation and Hypostases/Worlds](/metaphysics/hypostases.html)
+- [22. Gods, densities, and emanation](/metaphysics/henads.html)
+
 ## Notes
 
 [^steel]: Carlos Steel, "Proclus", *Stanford Encyclopedia of Philosophy* (first published 2011, substantive revision 2026), <https://plato.stanford.edu/entries/proclus/>. It gives 412–485. Some older sources give 410.

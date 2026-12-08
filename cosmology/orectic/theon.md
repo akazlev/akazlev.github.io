@@ -430,6 +430,14 @@ Zoroastrian ideas were taken up by the ancient Hebrews during the Babylonian Exi
 - [The Théon basis](/cosmology/theon_basis.html)
 - [Mapping the astral](/cosmology/mapping_the_astral.html)
 
+---
+
+**See also:**
+
+- [21. The Orectic density](/cosmology/orectic/orectic.html)
+- [The Orectic Reality](/cosmology/orectic/orectic_reality.html)
+- [The Primary Orectic](/cosmology/primary_orectic.html)
+
 ## Notes
 
 *By M Alan Kazlev, with AI collaborators credited on the part index page. Notation harmonised and formatted by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*
