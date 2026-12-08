@@ -14,6 +14,7 @@ In the simplistic worldview of secular-religious western consciousness, Occultis
 - [Spiritualism](/western_esotericism/spiritualism/)
 - [Theosophy](/western_esotericism/theosophy/)
 - [Tantra](/india/tantra/) and [Kabbalah](/jewish_mysticism/kabbalah/)
+- [Theon and Cosmic Philosophy](/occultism/cosmic_philosophy/)
 
 The original listed child nodes for Alchemy, Astrology, Augoeides and Hermeticism, which are not yet restored, and also a list of occult teachers (with a Robert Anton Wilson Illuminati diagram), an occultism links page and an occultism books page, none of which were in the capture. Its "see also" list gave Astral reality, Cosmology, Esotericism, Planes of Existence and Subtle Body; see [Cosmology](/cosmology/) and [the astral pages](/cosmology/astral/).
 
