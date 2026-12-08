@@ -51,7 +51,7 @@ It is relatively easy to discipline one's thinking, as we are, indeed, "thinking
 
 ## The Secondary Orectic
 
-The Secondary Orectic within the Primary Physical (or cosmic reality). This is the Astral Reality, which includes the Astral plane and out of body state, for which I use the term Eidolic.
+This is the Astral Reality, which includes the Astral plane and out of body state, for which I use the term Eidolic.
 
 Subjectively and individually these constitute the totality of emotions and passions and desires. Objectively and cosmically, these are the *Eidolic worlds*, a vast region which includes beings of great power, and which can be contacted through occult and yogic practices. There is also a Formative - aka Morpheidolic - intermediate between the Eidolic and the physical.
 

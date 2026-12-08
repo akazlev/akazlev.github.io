@@ -72,8 +72,6 @@ Kabbalah says that only the lowest grade of soul (nefesh) is innately developed,
 
 ## The Zoeidolic bodies
 
-*[Unfinished in the draft: "Introduce the term Zoeidolic to refer to the life aura and…"]*
-
 The various subtle bodies - Hylzoetic, Zoetic, Zoeidolic, and Morpheidolic - constitute the energy blueprints both for those subtle bodies below them, and for the gross physical body and physical consciousness. Although the subtle bodies are invisible to our normal sense-perception, certain individuals have - whether through innate ability or training - developed a higher or extended sense perception, and have, on this basis, described these subtle bodies, and various associated phenomena. These individuals are known as Clairvoyants. There is no doubt that clairvoyants do perceive something, even if the majority are very limited in their abilities.[^clair] They only see a little bit, and then they claim on this basis to know everything. There are however rare clairvoyants who do have exceptional abilities. Such higher clairvoyance seems to be always associated with both a great spiritual development and a very strong Healing ability.
 
 Most forms of Clairvoyance - seeing auras, colours, chakras, and so on - pertain to the various resonances of the Subtle Physical. Here we have what in Theosophical and especially in popular New Age occult terminology are called the Etheric, Emotional, and Mental bodies, also called "koshas", "subtle bodies" or "vehicles of consciousness". Each has its own emanated field of influence, its own atmosphere or aura. All writers on this subject are in agreement that the aura of the Etheric body is the smallest in extent, whilst the Mental aura is the largest of these three. The higher spiritual auras are larger again. However, these clairvoyants all differ as to the precise size or extent of each aura beyond the physical body (usually it ranges from a centimetre or so to a metre or more, depending on the subtle body).
@@ -90,7 +88,7 @@ Traditionally there are three grades of etheric subtle body:
 
 - The Mental Body (Zoeidolic)
 
-This classification of the person into Physical, Emotional, and Mental or Intellectual faculties is familiar to anyone who has encountered the Gurdjieff/Ouspensky theory of "Centers", Rudolf Steiner's faculties of thinking, feeling, and willing, Da Free John's first three "Stages of Life", and Sri Aurobindo's psychological divisions, to give just a few examples. It seems to go back to Adyar Theosophy, as Blavatsky *[unfinished in the draft: "taighty a different system"]*
+This classification of the person into Physical, Emotional, and Mental or Intellectual faculties is familiar to anyone who has encountered the Gurdjieff/Ouspensky theory of "Centers", Rudolf Steiner's faculties of thinking, feeling, and willing, Da Free John's first three "Stages of Life", and Sri Aurobindo's psychological divisions, to give just a few examples. It seems to go back to Adyar Theosophy.
 
 This Adyar version confuses the vertical spectrum with the density spectrum. I have shown this by the bracketed associations.
 
