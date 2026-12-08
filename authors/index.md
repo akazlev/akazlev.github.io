@@ -20,7 +20,7 @@ The Kabbalah pages also draw on posts by two scholars who took part in the Donme
 
 ## Copyright
 
-The text of this site is by M Alan Kazlev and is licensed under CC BY-NC 4.0. The work of the authors listed here is not covered by that licence: each remains under its author's copyright, and is reproduced from the original Kheper.net pages with the author's name attached. Contributions on this site are credited at the top of the page.
+The text of this site is by M Alan Kazlev and is licensed under CC BY 4.0. The work of the authors listed here is not covered by that licence: each remains under its author's copyright, and is reproduced from the original Kheper.net pages with the author's name attached. Contributions on this site are credited at the top of the page.
 
 ## Notes
 
