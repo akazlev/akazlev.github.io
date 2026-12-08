@@ -3,7 +3,7 @@ layout: page
 title: Entropy, information and the death of nature
 ---
 
-*An unfinished draft. Some sentences break off.*
+*An unfinished draft.*
 
 Energy / information flow is only one factor. Entropy is another. The greater the energy flow the great the entropy. This is shown by the speed the high information noosphere (anthropocene) degrades the biosphere. (extinction etc)
 
@@ -20,9 +20,7 @@ A table matching these might be as follows. This gives simplistic categories
 
 *The table is rebuilt from a garbled copy in the draft, so the placement of some cells is a best reading.*
 
-Planetary evolution has so far moved from the Low information High entropy equilibrium thermodynamics of the prebiotic Hadean Earth, equivalent to lifeless planets elsewhere in the Solar System and universe, through the biospheric ascent to greater and greater complexity, negentropy, and information. *[The sentence is unfinished in the draft.]*
-
-An attempt to represent entropy and negentropy in simplistic form is given by Haskell’s co-action compass
+An attempt to represent entropy and negentropy in simplistic form is given by Haskell’s co-action compass.
 
 While reality never follows such a stylised sequence of stages, the cybernetic relation between the yang and yin, or control and work, components, does make sense in politics, ecology, and the relation between the human high information density (noosphere) and natural medium information density (biosphere) worlds.
 
