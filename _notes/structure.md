@@ -10,4 +10,8 @@ Main folders: aurobindo, authors, buddhism (vajrayana, far_eastern), cosmology, 
 - `/cosmology/subtle_physical.md` (old) and `/cosmology/subtle_physical_big_picture.md` (new, chapter 17) cover the same ground.
 - The Aurobindo vital-world page overlaps `mirra_cosmology.md` and `intermediate_zone.md`.
 - The Egyptian afterlife (Big Picture) is at `/metaphysics/afterlife/`; `/egypt/afterlife.md` is a different text.
-- The chapter folders `/metaphysics/gross_physical/` and `/enlightenment/` have been shortened; the remaining `/metaphysics/` chapter pages still need grouping.
+- The chapter folders `/metaphysics/gross_physical/` and `/transformation/` have been shortened; the remaining `/metaphysics/` chapter pages still need grouping.
+
+## Transformation (decided 9 December 2026)
+
+`/transformation/` holds spiritual progress and self-transformation across all traditions, from ordinary consciousness to divinisation. It was first moved out of `/metaphysics/enlightenment/`. Pages in the traditions folders (Aurobindo, Buddhism, Sufism, Meher Baba, Adi Da and so on) link into it, and it links to evolution.
