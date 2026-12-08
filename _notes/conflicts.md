@@ -28,7 +28,7 @@ Logged 8 December 2026. These notes live in `_notes/`, which Jekyll does not pub
 
 ## B. Pages that may be in the wrong place
 
-- `/metaphysics/the_gross_physical` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
+- `/metaphysics/gross_physical/` chapters on density and cosmic evolution may belong in `/cosmology/` or `/evolution/`.
 - `/metaphysics/enlightenment/` is mostly microcosm material (spiritual realisation); consider `/microcosm/`.
 - `/metaphysics/afterlife/` may belong in `/cosmology/` or `/microcosm/`.
 - `/occultism/index.md` still carries a note about a missing Tree of Life diagram.
