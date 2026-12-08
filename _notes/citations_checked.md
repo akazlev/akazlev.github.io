@@ -1,5 +1,4 @@
-
-## Citation check, 9 December 2026
+# Citation check, 9 December 2026
 
 Confirmed: *Key to Theosophy* (1889 first edition, pp. 90-93); Crowley's Augoeides invocation at Yunnan-Fu, 25 Feb 1906; Vital, *Shaarei Kedushah* 3:6.
 
