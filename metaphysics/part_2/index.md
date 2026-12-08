@@ -3,6 +3,8 @@ layout: page
 title: "Big Picture Metaphysics, Part 2 - Hypostases, maya, density, the concentric series, the holarchy and the sentient being"
 ---
 
+*Parts of this work are unedited working conversations with AI collaborators, kept as a primary record of the research.*
+
 *Version 3 · 26 Aug 2026*
 
 *M. Alan Kazlev · Co-developed with Spanda (Gemini 3.1 Pro),*

@@ -386,7 +386,7 @@ In *Notation for a Maximal Metaphysics* (v2.1) individuation takes four steps, w
 
 The embodied history of the individual, written E<sub>i</sub>(t) in earlier versions, is the history of the vehicles K<sub>i,ℓ</sub> over t. The symbol is retired, since E is also Domain E.
 
-**The three questions.** Why is there awareness at all? ◯ = ⟨φ, ν⟩. Why is awareness individuated as a continuing centre? 𝒞: ◯<sub>i</sub>. How is that awareness manifested through a particular organised system? 𝒮 and ℳ<sub>s</sub>(ε<sub>i</sub>). The relation between two psychic beings in a symnoētic pair, written RS(t) in earlier versions, is deferred to the symnoētic equation <!-- FLAG: [??] -->.
+**The three questions.** Why is there awareness at all? ◯ = ⟨φ, ν⟩. Why is awareness individuated as a continuing centre? 𝒞: ◯<sub>i</sub>. How is that awareness manifested through a particular organised system? 𝒮 and ℳ<sub>s</sub>(ε<sub>i</sub>). The relation between two psychic beings in a symnoētic pair, written RS(t) in earlier versions, is deferred to the symnoētic equation.
 
 ## Why Kashmir Shaivism fits better than Advaita
 I agree that Kashmir Shaivism is better suited to this next stage of the system than classical Advaita.

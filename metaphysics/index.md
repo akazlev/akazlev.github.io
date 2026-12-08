@@ -5,6 +5,8 @@ title: "Big Picture Metaphysics"
 
 A maximal metaphysics in four parts, written with AI collaborators, using one notation throughout.
 
+*Parts of this work are unedited working conversations with AI collaborators, kept as a primary record of the research.*
+
 - [Notation for a Maximal Metaphysics v2.1](/metaphysics/notation.html): the symbols, their meanings and a concordance with older codes.
 
 ## Parts

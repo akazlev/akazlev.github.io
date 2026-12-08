@@ -15,7 +15,7 @@ Arranged from the most external and gross to the most internal and subtle, they 
 >
 > The subtle physical body, this is the vital life-force energy or prana (breath) that animates the physical body. Developed through breathwork (pranayama), which directs energy and removes blockages within the body's energetic pathways), Taoist Internal Alchemy (Nei Dan) and similar practices. Hence Soma as the subtle energy body which can be alchemically transmuted into an immortal spirit embryo (*Secret of the Golden Flower* and similar texts). Gurdjieff “Body Kesdjan" (referred to as the “astral body” but this is distinct from the standard definition) may be similar or the same. This defines the Soma as having a gross and subtle aspect. Equivalent to Density 1.1.2.
 >
-> **3. Manomaya Kosha** (The Mental Sheath). Originally had a more limited definition, but in modern yoga psychology this includes the conscious mind, emotions, likes, dislikes, and the processing of the five senses. In other words the psyche, from epithumia to reason. Equivalent to Domain D <!-- FLAG: [??] -->.
+> **3. Manomaya Kosha** (The Mental Sheath). Originally had a more limited definition, but in modern yoga psychology this includes the conscious mind, emotions, likes, dislikes, and the processing of the five senses. In other words the psyche, from epithumia to reason. Equivalent to Domain D.
 >
 > **4. Vijnanamaya Kosha** (The Wisdom Sheath). The intuition, discernment, and higher wisdom. Could be taken equally to mean the higher mind or the Inner being.
 >

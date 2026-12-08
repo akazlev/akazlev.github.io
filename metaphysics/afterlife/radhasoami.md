@@ -99,7 +99,7 @@ As I tend to prefer more granular explanations this is more useful to me.
 
 Tentatively, this can be attributed to
 
-𝒫<sub>Morpheidolic–Eidolic</sub> (mental stratum), ℬ<sub>transpersonal</sub>–ℬ<sub>kāraṇa</sub> <!-- FLAG: [??] -->
+𝒫<sub>Morpheidolic–Eidolic</sub> (mental stratum), ℬ<sub>transpersonal</sub>–ℬ<sub>kāraṇa</sub>
 
 From here (the mental plane according to Radhasoami) the next stage is the next primary density grade, 𝒫_Orectic (lower band)
 

@@ -287,7 +287,7 @@ External gross physical cultural and religious institutions
 
 𝒫<sub>Hylic</sub>, ℬ<sub>outer</sub>, 𝒲<sub>coll</sub>
 
-The above diagram is tentative only. <!-- FLAG: [??: formulas rewritten as coordinates on 𝒫, ℬ and 𝒲; ⊗ and Ψ retired. Check] -->
+The above diagram is tentative only.
 
 Field of Reeds pertains to the Summerland - Primary Physical, Secondary Orectic (Astral /Eidolic), Tertiary Pathic. However the higher formless and lower form realities may be mythically conflated here.
 

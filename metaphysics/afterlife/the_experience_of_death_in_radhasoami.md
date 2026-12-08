@@ -197,8 +197,6 @@ Physical density (includes gross , subtle, astral, pathic, and noetic physical p
 </tbody>
 </table>
 
-Table xxx <!-- FLAG: [??: Π_4 higher and lower both mapped to ℋ_Overmind; Π_5, Π_6, Π_7 to ℋ_Demiurgic, ℋ_Daimonic, ℋ_Phusis. The old Orectic sub-bands (2.1 to 2.4) are written as lower, middle, upper and uppermost bands; the notation has no named grades for them yet] -->
-
 As mentioned, what is extraordinary in this case is the convergence both with Sethian and other forms of Gnosticism, and even more so with Theonist Cosmic Philosophy. Not only do both describe out of body experience and ascent through successive planes of existence, but for each a guide is likewise required to cross the great abyss. Although there are differences in details between the two versions, the similarities are striking enough that I can say with confidence they are describing the same reality.
 
 <table>

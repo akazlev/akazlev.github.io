@@ -38,6 +38,6 @@ Logged 8 December 2026. These notes live in `_notes/`, which Jekyll does not pub
 ## C. Housekeeping
 
 - The archive upload kept the existing live version of 213 pages that were in both; the zip versions were not compared against them.
-- The 34 open flags (`<!-- FLAG: ... -->` comments in the metaphysics pages) are listed in "Open flags - Big Picture metaphysics and Notation.md".
+- The 34 open flags were resolved on 8 December 2026 (comments removed from the pages; rulings recorded in `/metaphysics/notation.md`, section 7 and change log).
 - Chat-residue cleanup in the four parts is still pending your answer.
 - `gurus/poonja.md` year and the credit-line wording are still open.

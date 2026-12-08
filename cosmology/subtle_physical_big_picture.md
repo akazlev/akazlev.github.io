@@ -264,7 +264,7 @@ The following continues from the session with Google Gemini search summary (28 J
 
 ## 17.8 The Undersoul
 
-In the teachings of Christian esotericist Ann Ree Colton (referred to here by her Theosophical style initials ARC), called Niscience, the **Undersoul** (or Sub-soul) represents the instinctual, deeply subconscious, and karmic layer of the psyche. It holds the dense, unpurified memories of past lives and earth-bound attachments. In other words, this is identical to B_conatus-3 <!-- FLAG: [??] -->. As I continue to revise my metaphysical thesis I’ll incorporate more of ARC’s concepts.
+In the teachings of Christian esotericist Ann Ree Colton (referred to here by her Theosophical style initials ARC), called Niscience, the **Undersoul** (or Sub-soul) represents the instinctual, deeply subconscious, and karmic layer of the psyche. It holds the dense, unpurified memories of past lives and earth-bound attachments. In other words, this is identical to B_conatus-3. As I continue to revise my metaphysical thesis I’ll incorporate more of ARC’s concepts.
 
 It is distinct from the Higher Self, the immortal, untainted spark of God within an individual (Aurobindo Psychic Being).
 
@@ -274,7 +274,7 @@ Evolution requires the seeker to raise the energies of the undersoul so they can
 
 Whereas the physical elements of the periodic table are gross physical (𝒟_A), and the Walter Russell periodic table subtle physical (𝒫_Hylic–Zoeidolic), the traditional four or five elements would seem to be astral (𝒫_Eidolic), or at least auric energy (𝒫_Zoeidolic). In Indian philosophy, especially Samkhya and Tantra, and Ayurvedic medicine, the Pancha Mahabhuta (five great elements) are the building blocks of all cosmic creation. They might go something like this (from the top down):
 
-- Akasha (Space/Aether) - Ajna - 𝒫_Zoeidolic–Morpheidolic, noetic stratum <!-- FLAG: [??: strata replace the old codes in this list] --> - Manasic subtle or astral
+- Akasha (Space/Aether) - Ajna - 𝒫_Zoeidolic–Morpheidolic, noetic stratum - Manasic subtle or astral
 
 - Vayu (Air) - Anahata - 𝒫_Zoeidolic–Morpheidolic, pathic stratum - Pathic subtle or astral
 
@@ -290,13 +290,13 @@ Although this still feels stylised and stilted, it can still perhaps be taken as
 
 The following degrees or subplanes could also be mentioned
 
-- Lower auric, epithumia, B_conatus orientated, ARC undersoul (more on this topic later) - 𝒫_Zoeidolic, epithumic stratum <!-- FLAG: [??] --> this is not the same as 𝒫_Hylic–Zoeidolic, which is a denser region. Here and with the other auric subplanes and degrees we are at the overlap and interface of psyche and soma.
+- Lower auric, epithumia, B_conatus orientated, ARC undersoul (more on this topic later) - 𝒫_Zoeidolic, epithumic stratum this is not the same as 𝒫_Hylic–Zoeidolic, which is a denser region. Here and with the other auric subplanes and degrees we are at the overlap and interface of psyche and soma.
 
 - Auric, the emotional/mental/etc body/aura/plane - 𝒫_Zoeidolic
 
-- Transpersonal/transcendent, experience of higher self - 𝒫_Zoeidolic, pathic stratum <!-- FLAG: [??] -->
+- Transpersonal/transcendent, experience of higher self - 𝒫_Zoeidolic, pathic stratum
 
-- High dimensional states of pure mind, idea, intuition or gnosis - 𝒫_Zoeidolic, noetic stratum <!-- FLAG: [??] -->
+- High dimensional states of pure mind, idea, intuition or gnosis - 𝒫_Zoeidolic, noetic stratum
 
 ## 17.11 Gaia, Shekinah, and the subtle physical 
 
@@ -387,7 +387,7 @@ A lower thoughtform or egregore (𝒫_Morpheidolic–Eidolic, 𝒲_coll) coupled
 
 Whereas positive thinking and virtuous actions have the opposite effect, creating positive thoughtforms, and drawing from higher degrees of existence, e.g.
 
-A positive thoughtform from a higher degree (pathic) coupled down to the human vehicle gives positive karma (+κ). <!-- FLAG: [??] -->
+A positive thoughtform from a higher degree (pathic) coupled down to the human vehicle gives positive karma (+κ).
 
 Much of the New Age movement is based on generating positive energy and results. This is also the original impetus of religion. Authentic religion and spirituality is virtuous, whereas Klippotic religion is parasitic, often hypocritical and dressed up in false piety.
 
