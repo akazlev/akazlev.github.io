@@ -18,7 +18,7 @@ It was only much later, in the development of non-Judaic Magical or Hermetic Kab
 See [Rabbi Hayyim Vital on worlds, prophecy and practical Kabbalah](/jewish_mysticism/kabbalah/vital_prophecy.html), [Kavanot and yichudim](/jewish_mysticism/kabbalah/kavanot.html) and [Hermetic Qabalah](/jewish_mysticism/kabbalah/hermetic_qabalah.html). The Kheper.net page also linked to a page on Rabbi Falk, the "Baal Shem of London", which was not recovered.
 
 [^sch]: Scholem, *Kabbalah*, pp. 182–83 as cited on Kheper.net. The passage is paraphrased, and its first sentence on theurgy is Scholem's definition. I have not checked it against the book.
-[^kap]: Aryeh Kaplan, *Meditation and Kabbalah* (York Beach, Maine: Samuel Weiser, 1982), pp. 223–24 as cited on Kheper.net. The passage is Vital's, in Kaplan's translation, and is paraphrased.
+[^kap]: Aryeh Kaplan, *Meditation and Kabbalah* (York Beach, Maine: Samuel Weiser, 1982), pp. 223–24 as cited on Kheper.net. The passage is Vital's, in Kaplan's translation, and is paraphrased. The page numbers have not been checked, and the pagination of a different printing may differ.
 [^cont]: Practical Kabbalah did not disappear from Jewish life, which kept the figure of the *ba'al shem*, the "master of the Name", who made amulets and healed by the use of Divine Names. What Kazlev means is that the Hermetic Qabalah of the nineteenth century had no influence on Jewish Kabbalah.
 
 ## Notes
