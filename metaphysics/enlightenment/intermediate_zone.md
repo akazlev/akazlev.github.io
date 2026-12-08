@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.8 Between Avidya and enlightenment - the intermediate zone"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/between_avidya_and_enlightenment_the.html
 ---
 
 The following is from a letter by Sri Aurobindo on the “Intermediate Zone”, a dangerous region of half truths between the world of ignorance and that of true spiritual awakening. I first read this some decades ago and it made a very big impression on me. This Seema's to describe the experience of many spiritual seekers who set themselves up as gurus, but don't have sufficient integrity or humility and are hence led astray.

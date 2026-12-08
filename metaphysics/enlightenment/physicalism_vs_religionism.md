@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.7 Physicalism vs Religionism"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/physicalism_vs_religionism.html
 ---
 
 A common distorting theme in accounts of spiritual development is they are often from a theistic mystical perspective. Hence they begin with materialism, progress to religion, and then advance to totally transpersonal.

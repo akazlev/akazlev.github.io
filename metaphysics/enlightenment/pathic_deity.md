@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "19.4 A Pathic deity - Maitreya / Christ / Kwan Yin"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/a_pathic_deity_maitreya_christ_kwan_yin.html
 ---
 
 Above the klippotic regions are several higher planes that it seems are only briefly mentioned in the Theon Tlemcen material. As the higher up one goes, the more difficult it is to access these realities, or for them to penetrate the dense bands of entropic lower consciousness and unconsciousness surrounding the Earth, it's not surprising these descriptions are less comprehensive. However by association with comparable degrees on more accessible strata, some association can be made.

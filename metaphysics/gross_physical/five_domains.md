@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.2 The Five (or more) Domains"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/the_five_or_more_domains.html
 ---
 
 I use the term **Domain** to refer to the five levels of cosmic-evolutionary emergence. Domains are spatial and ontological — they co-exist, with each higher Domain depending absolutely on all lower Domains for its possibility.

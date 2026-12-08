@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "21.2 Sri Aurobindo's enlightenment experiences"
+redirect_from:
+  - /metaphysics/spiritual_enlightenment_p4/sri_aurobindo_s_enlightenment.html
 ---
 
 First, Sri Aurobindo; appropriate because no other esoteric mystic teacher, realiser, or adept, has influenced me as much. The following is from Google Gemini search summary:

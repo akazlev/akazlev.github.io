@@ -1,6 +1,8 @@
 ---
 layout: page
 title: "15.7 Terminology and somatic and psychological strata of the gross and subtle physical and the astral"
+redirect_from:
+  - /metaphysics/the_gross_physical_hylic_reality_and_cosmic/terminology_and_somatic_and_psychological.html
 ---
 
 The vertical parameter, as described here, is central to maximal metaphysics. Here I plot involution/emanation/density (vertical) against evolutionary complexification (horizontal). These are not parts of a single series of descent and ascent, but rather the interplay of different forces in the self-veiling and self-unfolding of Consciousness (or infinite and finite intrinsic awareness).
