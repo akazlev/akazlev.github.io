@@ -1,0 +1,52 @@
+---
+layout: page
+title: Ibn Arabi's Logos doctrine
+redirect_from:
+  - /sufism/ibn_arabi_logos.html
+---
+
+One of the most important, perhaps the most important and central, of Ibn Arabi's ideas was that of the Logos, a term with the double meaning of "eternal wisdom" and "word".[^affifi] Originally the term was coined by the Hellenistic Jewish philosopher Philo. Fluctuating between regarding the Logos as the first manifestation of the Godhead and a merely human or universal soul, Philo referred to it as the High Priest, the Intercessor or Paraclete, the Viceregent, the Glory of God, the Shadow of God, the Archetypal Idea, the principle of revelation, the first-born Son of God, the first of the Angels, and so on. Here we have a confusion of mythological-religious, theological and cosmological themes, many of which were taken up by Christianity.
+
+Ibn Arabi shows the definite influence of Philo in his doctrine of the Logos; many of his descriptive terms are identical. But he also brings in Koranic, theological, Sufi, Neoplatonic and other ideas. He refers to the Logos (*kalimah*) as the Reality of Realities (*Haqiqatu'l Haqa'iq*; in contrast to this the Sufi Hallaj used the similar term "Reality of Reality", *Haqiqatu'l Haqiqah*, to refer to God Himself), the Reality of Muhammad, the Spirit of Muhammad, the First Intellect, the Most Mighty Spirit, the Most Exalted Pen (the Pen which God uses to inscribe the destiny of all things), the Throne (of God), the Perfect Man, the Real Adam, the Origin of the Universe, the Real who is the Instrument of Creation, the Pole (*Qutb*, on which all creation revolves), the Intermediary (between God and creation), the Sphere of Life, the Servant of the All-embracing One, and so on.
+
+Here, as with Philo, there is a confusion or hesitation between the emanationist idea of the first manifestation of the Godhead, and the dualistic monotheistic idea of the first created being who, whilst still extremely sublime, is nevertheless separated from God by an unbridgeable abyss. In other words there is a confusion between the hypostases: in some appellations "the Logos" refers to the supernal Divine, in others to a mere emanation, and not even a very high one (the Viceregent, the Servant, etc.), of that Divine. This is the real weakness of any theistic metaphysics: the absoluteness and transcendence of the personal God acts as a distorting straitjacket that most are unwilling or unable to break.
+
+As A. E. Affifi explains, Ibn Arabi's Logos has three aspects (or can be considered from three points of view):
+
+- the metaphysical aspect, as the Reality of Realities;
+- the mystical aspect, as the Reality of Muhammad;
+- the perfected human aspect, as the Perfect Man.
+
+Considering the first of these aspects, the Reality of Realities, Ibn Arabi says that this is the First Intellect, the immanent Rational Principle in the universe (a Stoic idea), the "Idea of Ideas" (or Archetype of Archetypes; the great Alexandrian Christian theologian Origen likewise referred to the Logos as *Idea Ideon*). It comprehends all archetypes and existing things absolutely, is neither a whole nor a part, and neither increases nor decreases. It contains the archetypes or realities (*haqa'iq*) of things, but is in itself homogeneous. It is the consciousness of God, the content and substance of divine knowledge. It is the first manifestation or epiphany of God: God as the self-revealing Principle of the universe; God manifesting Himself as universal consciousness.
+
+As for the second or mystical aspect, the Reality of Muhammad (*al-Haqiqatu'l Muhammadiyyah*), the Logos is not the actual physical or human Muhammad, but the Reality (*haqiqa*) behind Muhammad, the active principle of all divine and esoteric Revelation. The Logos as the Reality of Muhammad has the characteristics of being the indwelling revealer of God, the transmitter of all divine knowledge, and the cosmological cause of all creation. He is the active principle of divine knowledge.[^parrinder]
+
+This distinction between the human and the transcendent Muhammad was a popular one in Sufi and esoteric Ismaili thought, by which the Sufis were able to reconcile the historical exoteric religious vehicle of Islam with the esoteric inward experience of the Divine. The same tendency occurred in the Mahayana Buddhist doctrine of the [Trikaya](/buddhism/trikaya.html) or Three Bodies of the Buddha, according to which the historical Buddha was only the lowest member, the Nirmanakaya or "emanation body" of the Buddha principle; above the Nirmanakaya was the Sambhogakaya or divine Celestial body; and above that in turn the Dharmakaya or Truth Body, which was of the nature of Absolute Reality. In early Christianity too, especially Gnostic Christianity, this separation of the human from the Divine principle of Revelation occurred. Orthodox and fundamentalist Christian theologians called this understanding "docetism", and considered it a serious heresy. It reached its greatest development among the Christian Gnostics of the second and third centuries, with their distinction between the human Jesus and the true transcendent Christ, who only put on Jesus like a garment or a disguise. More recently, a similar idea has appeared among Christian theosophists such as Rudolf Steiner and Alice Bailey (see [Anthroposophy](/western_esotericism/anthroposophy/)).
+
+In Ibn Arabi's teaching, each prophet is called a logos but not *the* Logos, which latter term refers to the spiritual principle or Reality of Muhammad. Ibn Arabi calls everything a Logos, a "word" of God, inasmuch as it participates in the universal principle of reason and Life, but prophets and saints are distinguished because they manifest the activities and perfections of the universal Logos Muhammad to a perfect degree. The difference between the Spirit or Reality of Muhammad and the rest of the prophets and saints is like that between the whole and its parts; he unites in himself what exists in them separately.
+
+Finally, regarding the third or individual aspect, the possibility of becoming the Logos exists potentially for all Muslims. The difference between one who is asleep and one who is spiritually awakened, and the different levels attained by the latter, depend on the degree of preparedness. Each Sufi seeks to become the Logos. Here there is a certain parallel with Tibetan Buddhist Tantra, where the emphasis on the Trikaya at times shifts from the theological or "mystical" to the individual yogic (the Trikaya as the yogically transformed and perfected individual self; see [the classes of tantra](/buddhism/vajrayana/tantra_classes.html)).
+
+In the mystical hierarchy, the Qutb or Pole is the Spiritual Head of the hierarchy of Prophets and Saints, the intermediate stage between the Godhead and the phenomenal world, the eternal and the temporal. The Qutb is the "Pole" on which all creation turns. According to Sufism, the Pole is realised in the Perfect Man (*al-insan al-kamil*), the individual human expression of the Logos.
+
+As the Pole of Creation, the Qutb is comparable to the world-axis of Shamanism (which survives in Scandinavian mythology as the world-tree Yggdrasil, and in Hindu and Buddhist cosmography as Mount Meru), the Tai Ch'i or "Great Pivot" or "Great Ridgepole" of Chinese (Neo-Taoist and Neo-Confucian) cosmology, and the "Central Sun" of Blavatsky, that maintains the cosmos.[^taiji] Just as the Sun is the central pivot and source of life and energy for the solar system, so the Qutb is like a "Sun" in the centre of the planes of being. But in saying this, one must be careful not to assume, as some theosophists and neo-theosophists actually do, that there is an actual physical central sun. This is just a metaphor, like "pole" or "world mountain".
+
+The Divine Logos thus manifests as countless Avatars, Perfect Masters, Divine Presences, and so on; whether in human form as an actual physical Avatar, or in subtle non-incarnate form as a Presence that moves subtly in the spiritual Heart (*Qalb*) of each individual being. This is a process that is always continuing, for there is always the Divine Presence in the world, although in some periods it may be more accessible than others. Thus the Ismailis speak of Cycles of Epiphany and Cycles of Occultation,[^corbin] and the Kabbalists of God revealing his Face and turning his Face away,[^luzzatto] but even in the periods of concealing of the Light, there would still be avatars and masters for those who are sincere. At no time are souls stumbling in the world of darkness ever left without guidance or grace.
+
+And it could even be said that every spiritual aspirant, through his or her sincere striving for and mystical devotion and surrender to the Divine, becomes a minor Qutb, helping to maintain the worlds through total surrender and selflessness; the sacrifice of the lower self on the altar of the higher self and the Divine above.
+
+See also [Ibn Arabi's life and teachings](/islamic_esotericism/sufism/ibn_arabi.html), [Conception of archetypes](/islamic_esotericism/sufism/ibn_arabi_archetypes.html) and [Ismailism](/islamic_esotericism/ismailism.html).
+
+[^affifi]: A. E. Affifi, *The Mystical Philosophy of Muhyid Din-Ibnul Arabi* (Cambridge: Cambridge University Press, 1939), pp. 66–77, 91–2, and 11, as cited throughout the Kheper.net page. The page references have not been checked against the printed book. The Kheper.net page gave page citations after each paragraph; they are collected here.
+
+[^parrinder]: Geoffrey Parrinder, *Avatar and Incarnation* (London: Faber, 1970), p. 204, as cited on the Kheper.net page.
+
+[^taiji]: The Kheper.net page wrote "the world-tree Ymir". In Norse mythology the world-tree is Yggdrasil; Ymir is the primordial giant. The *taiji* is usually translated "Supreme Ultimate"; *ji* originally meant a ridgepole, hence "Great Ridgepole".
+
+[^corbin]: Henry Corbin, *Cyclical Time and Ismaili Gnosis* (London: Kegan Paul International, 1983), pp. 80–81, as cited on the Kheper.net page.
+
+[^luzzatto]: Moses Hayyim Luzzatto, *General Principles of the Kabbalah*, p. 47, as cited on the Kheper.net page.
+
+## Notes
+
+*Reproduced from Kheper.net, where it was first uploaded on 26 June 1998. Typographical errors have been corrected, "Mohammed" has been standardised to "Muhammad" and the page citations moved to the first footnote. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

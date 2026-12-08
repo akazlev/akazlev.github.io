@@ -69,7 +69,7 @@ There are different versions. For example in Mormonism, which has an altogether 
 
 ## Related pages on this site
 
-- [Meher Baba](/meher_baba/)
+- [Meher Baba](/india/meher_baba/)
 
 ## Notes
 

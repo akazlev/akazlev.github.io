@@ -369,8 +369,8 @@ As with the rest of this coverage, the account is given here in full for my own 
 
 ## Related pages on this site
 
-- [Radhasoami](/radhasoami/)
-- [Sant Mat](/sant_mat/)
+- [Radhasoami](/india/radhasoami/)
+- [Sant Mat](/india/sant_mat/)
 
 ## Notes
 

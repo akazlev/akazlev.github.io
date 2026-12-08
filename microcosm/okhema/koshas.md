@@ -27,7 +27,7 @@ The Vedantic koshas are similar in function to the later Tantric concept of mala
 
 ## Related pages on this site
 
-- [Subtle body](/subtle_body/)
+- [Subtle body](/microcosm/subtle_body/)
 
 ## Notes
 

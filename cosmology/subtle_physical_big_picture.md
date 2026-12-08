@@ -407,8 +407,8 @@ This would be a sort of pure higher mind within the physical substrate. Perhaps 
 
 ## Related pages on this site
 
-- [Subtle body](/subtle_body/)
-- [Chakras](/chakras/)
+- [Subtle body](/microcosm/subtle_body/)
+- [Chakras](/microcosm/chakras/)
 
 ## Notes
 

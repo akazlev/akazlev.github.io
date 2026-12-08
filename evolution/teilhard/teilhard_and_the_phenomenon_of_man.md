@@ -1,0 +1,34 @@
+---
+layout: page
+title: Teilhard de Chardin and the Phenomenon of Man
+redirect_from:
+  - /teilhard/teilhard_and_the_phenomenon_of_man.html
+---
+
+*From the chapter "Towards Omega - Teilhard and Aurobindo".*
+
+Russian Cosmism doesn’t seem to have spread outside Russia, unless one mentions the hugely influential ideas of Jesuit palaeontologist and evolutionary theologian Piere Teilhard de Chardin, who sort to reconcile evolutionary thought and Catholicism, but whose rejection of supernaturalism made him deeply unpopular in the Church. In Paris, Teilhard corresponded and met with Vernadsky and the philosopher Édouard Le Roy during the 1920s. Between them, they developed the idea of the Noosphere (a term apparently coined by Le Roy) and its evolution out of the Biosphere. Vernadsky introduced the concept of the Bisophere to his two colleagues [Wikipedia - Noosphere].
+
+Like many insightful but obscure thinkers, Le Roy’s ideas seem to have little later influence. Vernadsky’s was only known in Russia. Teilhard meanwhile was basically exiled to China by his ecclesiastical superiors. His insight (albeit not unique to him) was that the universe moves to increasing complexity and consciousness. In 1940, he completed his most important book, The Phenomenon of Man, literally, The Human Phenomenon, formulating the concept of Christian evolutionism and the idea of the noosphere [Institute of the Cosmos, n.d.]. For mainstream evolutionary science, man is just one more twig on the evolutionary tree of life, albeit an extremely successful one. Yet for Teilhard, as a Christian, his whole philosophy is intensely anthropocentric. The new English translation of the book makes the same point: Teilhard's subject is not humanity as one species among others, but the human phenomenon as it continues to develop around us [Appleton-Weber, 2003].[^ed3]
+
+Because of disapproval by the Church, the book itself was only published posthumously in 1955, along with an introduction by Julian Huxley. Epic in scope yet poetic in style, this surprisingly slim volume presents a sweeping account of the evolution of the universe and humanity, culminating in what he calls the Omega Point. Evolution begins as mostly “without”, that is, as matter, but as it proceeds it becomes increasingly characterised by “within”, that is, subjectivity or consciousness. Passing through the various stages of inanimate matter, and then of life or the biosphere, from which evolves man (hominisation) and the collective human stage of the noosphere or “mental envelope”. The development of the noosphere attains a final point of complexity and consciousness, which Teilhard interprets as a Christological figure, representing both the ultimate goal of evolution and the Christian God [Teilhard de Chardin, 1965].
+
+In contrast to institutional religion, Teilhard abandoned the literal biblical interpretation of creation in favor of a metaphorical interpretation, establishing a new way of looking at evolution as a compelling teleological force of nature (cosmogenesis). In contrast to the static theology of the 4th/5th century Augustine of Hippo, Original Sin was explained in terms of the cosmos as a cosmogenesis (coming into being) moving from chaos and evil to order and perfection, with the emergence of man in a dynamic but imperfect (unfinished) universe. Concepts such as these alarmed his superiors, and publication of his work was repeatedly forbidden during his lifetime by the Roman Holy Office.
+
+For Teilhard, God is not just a transcendent being separate from creation, as in conventional religious supernaturalism, but an immanent reality present within and sustaining the evolutionary process of the universe itself.
+
+As a mystic and pantheist, or rather panentheist (God includes but also transcendens the universe), he used the term "the divine milieu" to describe the pervasive presence and influence of God throughout all levels of created reality and human existence. It is the mystical totality in which all things participate and find their ultimate meaning and purpose in uniting with God. Human works and efforts, even secular ones like science, are not separate from the spiritual realm but participate in the divine milieu and the unfolding of God's creation [Teilhard de Chardin 1960].
+
+Teilhard’s unique synthesis of Christianity and science came to be very popular in certain circles, although perhaps too obscure for the common person.
+
+Thomas Berry, a Catholic priest and eco-theologian, drew heavily from Teilhard's concepts of the cosmogenesis and the unfolding of the universe towards greater complexity and consciousness. Berry's work on the "Universe Story" and the human's role within it was inspired by Teilhard's evolutionary vision. He and astro-physicist Brian Swimme, have been inspired by Teilhard to develop a religious perspective on cosmic evolution, retaining his evolutionary pantheism. Their theme follows the “Big History” timeline from the origin of the universe through to man, rejecting Teilhard’s more metaphysical and eschatological themes, as well as his excessive anthropocentrism, in favour of a more holistic Earth-centered approach [Swimme & Berry 1994].
+
+Connie Barlow and Michael Dowd are two other contemporary writers and speakers who have been significantly influenced by the ideas of Teilhard de Chardin. Connie Barlow is a science writer and evolutionary educator. She has written extensively on Teilhard's concept of the "Omega Point" and how it relates to the modern scientific understanding of the universe's evolution towards increasing complexity and consciousness. Her husband Michael Dowd is a former Catholic seminarian turned itinerant pro-future minister and evolutionary evangelist. He and Barlow have delivered hundreds of multimedia presentations integrating Teilhard's evolutionary philosophy with modern scientific evidence. They both see Teilhard's vision as a way to integrate science and spirituality.
+
+Teilhard’s idea of the culmination of the Noosphere in the Omega Point of collective Christ consciousness has a number of points in common with the Singularity, even if it is a religious, and specifically panentheistic and mystical, rather than a technological insight. Transhumanist thinkers like Julian Huxley and Frank Tipler were both strongly influenced by him.
+
+[^ed3]: Editorial note. The original quoted the translator's wording at length. It is paraphrased here because it is in copyright.
+
+## Notes
+
+*From draft material written for Machines of Loving Grace (2024) and not previously published online. Typographical errors have been corrected. The in-text author-date citations are kept as written; the reference list was not supplied. Third-party quotations of any length have been paraphrased where noted. Formatting by Claude Sonnet 5.5 (Anthropic); reviewed by M Alan Kazlev.*

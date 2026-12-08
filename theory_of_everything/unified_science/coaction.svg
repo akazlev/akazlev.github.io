@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 670" role="img" aria-labelledby="t d" font-family="Georgia, serif">
+<title id="t">Nine co-actions on two axes, with A at the centre, omega, and the ectropy, atropy and entropy triad</title>
+<desc id="d">A square grid with the work component on the horizontal axis and the governor on the vertical axis. Nine points are pairs of signs: symbiosis, allotrophy, predation, commensalism, neutrality, amensalism, parasitism, allopathy and synnecrosis. A capital A at the centre marks the start of evolution. A dashed arrow runs from the centre to the upper right, marked omega, the optimal evolutionary direction. Ectropy is labelled at the upper right of the outer circle, entropy at the lower left, and atropy at the two remaining diagonal positions. A key below defines the three terms.</desc>
+<rect width="780" height="670" fill="#ffffff"/>
+<circle cx="330" cy="265" r="191" fill="none" stroke="#999" stroke-dasharray="6 5"/>
+<line x1="125" y1="265" x2="550" y2="265" stroke="#333" stroke-width="1.5"/>
+<line x1="330" y1="455" x2="330" y2="70" stroke="#333" stroke-width="1.5"/>
+<polygon points="550,265 538,260 538,270" fill="#333"/>
+<polygon points="330,70 325,82 335,82" fill="#333"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="640" y="309" text-anchor="end" font-size="15" fill="#333">x: work component</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="340" y="78" font-size="15" fill="#333">y: governor</text>
+<line x1="346" y1="249" x2="525" y2="70" stroke="#a33" stroke-width="2" stroke-dasharray="2 4"/>
+<polygon points="525,70 507,72 519,86" fill="#a33"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="545" y="68" font-size="34" fill="#a33">Ω</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="545" y="90" font-size="12" fill="#a33">optimal evolutionary</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="545" y="104" font-size="12" fill="#a33">direction</text>
+<line x1="465" y1="130" x2="545" y2="160" stroke="#2a6" stroke-width="1"/>
+<circle cx="465" cy="130" r="4" fill="#2a6"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="545" y="165" text-anchor="start" font-size="16" font-style="italic" fill="#176">Ectropy (negentropy)</text>
+<line x1="195" y1="400" x2="100" y2="465" stroke="#2a6" stroke-width="1"/>
+<circle cx="195" cy="400" r="4" fill="#2a6"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="100" y="470" text-anchor="end" font-size="16" font-style="italic" fill="#176">Entropy</text>
+<line x1="195" y1="130" x2="40" y2="100" stroke="#2a6" stroke-width="1"/>
+<circle cx="195" cy="130" r="4" fill="#2a6"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="40" y="105" text-anchor="start" font-size="16" font-style="italic" fill="#176">Atropy</text>
+<line x1="465" y1="400" x2="560" y2="425" stroke="#2a6" stroke-width="1"/>
+<circle cx="465" cy="400" r="4" fill="#2a6"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="560" y="430" text-anchor="start" font-size="16" font-style="italic" fill="#176">Atropy</text>
+<circle cx="465" cy="130" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="116" text-anchor="middle" font-size="16" fill="#111">Symbiosis</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="154" text-anchor="middle" font-size="13" fill="#555">(+,+)</text>
+<circle cx="330" cy="130" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="116" text-anchor="middle" font-size="16" fill="#111">Allotrophy</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="154" text-anchor="middle" font-size="13" fill="#555">(0,+)</text>
+<circle cx="195" cy="130" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="116" text-anchor="middle" font-size="16" fill="#111">Predation</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="154" text-anchor="middle" font-size="13" fill="#555">(−,+)</text>
+<circle cx="465" cy="265" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="251" text-anchor="middle" font-size="16" fill="#111">Commensalism</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="289" text-anchor="middle" font-size="13" fill="#555">(+,0)</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="237" text-anchor="middle" font-size="16" fill="#111">Neutrality</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="299" text-anchor="middle" font-size="13" fill="#555">(0,0)</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="276" text-anchor="middle" font-size="30" font-weight="bold" fill="#a33">A</text>
+<circle cx="195" cy="265" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="251" text-anchor="middle" font-size="16" fill="#111">Amensalism</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="289" text-anchor="middle" font-size="13" fill="#555">(−,0)</text>
+<circle cx="465" cy="400" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="426" text-anchor="middle" font-size="16" fill="#111">Parasitism</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="465" y="443" text-anchor="middle" font-size="13" fill="#555">(+,−)</text>
+<circle cx="330" cy="400" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="426" text-anchor="middle" font-size="16" fill="#111">Allopathy</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="330" y="443" text-anchor="middle" font-size="13" fill="#555">(0,−)</text>
+<circle cx="195" cy="400" r="6" fill="#1f4e79"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="426" text-anchor="middle" font-size="16" fill="#111">Synnecrosis</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="195" y="443" text-anchor="middle" font-size="13" fill="#555">(−,−)</text>
+<rect x="40" y="545" width="700" height="112" fill="#f6f6f2" stroke="#bbb"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="56" y="575" font-size="15" font-weight="bold" fill="#111">Ectropy (negentropy):</text><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="245" y="575" font-size="15" fill="#111">increase of order.</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="56" y="605" font-size="15" font-weight="bold" fill="#111">Atropy:</text><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="245" y="605" font-size="15" fill="#111">neither more nor less order.</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="56" y="635" font-size="15" font-weight="bold" fill="#111">Entropy:</text><text paint-order="stroke" stroke="#ffffff" stroke-width="4" x="245" y="635" font-size="15" fill="#111">deterioration of order and of evolutionary complexity.</text>
+</svg>

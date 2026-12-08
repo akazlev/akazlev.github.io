@@ -11,7 +11,7 @@ redirect_from:
 - [Abhinavagupta](/india/kashmir_shaivism/abhinavagupta.html)
 - [The four means (upāyas)](/india/kashmir_shaivism/upayas.html)
 - [Glossary](/india/kashmir_shaivism/glossary.html)
-- [Annotated bibliography](/kashmir_shaivism/bibliography.html)
+- [Annotated bibliography](/india/kashmir_shaivism/bibliography.html)
 
 
   

@@ -25,7 +25,7 @@ redirect_from:
 | *Spandapradīpikā* | Bhagavadutpala |
 | *Spandasaṃdoha* and *Spandanirṇaya* | Kṣemarāja |
 
-Dyczkowski translates the *Spandakārikā* with four of these commentaries in *The Stanzas on Vibration*. See the [bibliography](/kashmir_shaivism/bibliography.html).
+Dyczkowski translates the *Spandakārikā* with four of these commentaries in *The Stanzas on Vibration*. See the [bibliography](/india/kashmir_shaivism/bibliography.html).
 
 ## Spanda and Pratyabhijñā
 

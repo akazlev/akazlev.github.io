@@ -299,7 +299,7 @@ Field of Reeds pertains to the Summerland - Primary Physical, Secondary Orectic 
 - [Duat](/egypt/duat.html)
 - [Judgement](/egypt/judgement.html)
 - [Egyptian soul](/egypt/soul.html)
-- [Radhasoami](/radhasoami/)
+- [Radhasoami](/india/radhasoami/)
 
 ## Notes
 

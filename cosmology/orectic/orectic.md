@@ -73,7 +73,7 @@ Using the four stratum typology would imply a whole additional major prakritic d
 
 ## Related pages on this site
 
-- [The Orectic Reality](/orectic/)
+- [The Orectic Reality](/cosmology/orectic/orectic_reality.html)
 - [The primary orectic](/cosmology/primary_orectic.html)
 
 ## Notes
