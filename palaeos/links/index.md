@@ -30,4 +30,4 @@ External sources for the essays on this site. Each link was opened and checked o
 
 - [PhyloPic](https://www.phylopic.org/): an open database of silhouette images of organisms, "available for reuse under Creative Commons licenses". The licence differs from image to image, so check each one before use and credit the author.
 
-*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*

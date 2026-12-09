@@ -23,10 +23,15 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 - [Reading the time scale](/palaeos/time/reading_the_time_scale.html)
 - [The Cambrian and its explosion](/palaeos/time/cambrian/)
 - [The Permian and the end-Permian extinction](/palaeos/time/permian/)
+- [The end-Cretaceous extinction](/palaeos/time/cretaceous/)
 
 **Life**
 
 - [Tetrapods leave the water](/palaeos/life/tetrapods.html)
+
+**How we know**
+
+- [Dating the past](/palaeos/how_we_know/dating.html)
 
 **Links**
 
@@ -34,4 +39,4 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 
 More essays will be added section by section. A companion Substack, [Life Through Deep Time](https://lifethroughdeeptime.substack.com/), carries related writing (external link).
 
-*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*

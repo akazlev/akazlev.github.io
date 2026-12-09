@@ -44,4 +44,4 @@ These need not be contradictory, since different regions and records are involve
 [^burgess2]: Burgess and Bowring (2015), as above: about two-thirds of the total lava and pyroclastic volume erupted before and concurrent with the extinction.
 [^sciadv]: "The terrestrial end-Permian mass extinction in the paleotropics postdates the marine extinction", *Science Advances* 10 (5) (2024), eadi7284, [doi:10.1126/sciadv.adi7284](https://doi.org/10.1126/sciadv.adi7284).
 
-*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
