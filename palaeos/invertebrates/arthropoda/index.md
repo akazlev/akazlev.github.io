@@ -17,7 +17,7 @@ The arthropod stem group is a grade of Cambrian forms that shows the order in wh
 
 ## Trilobites
 
-Trilobites were marine arthropods whose bodies had three parts, a head (cephalon), a thorax and a tail (pygidium).[^nhm] They appear suddenly in the Cambrian and diversified into thousands of species through the Palaeozoic.[^nhm] Sources differ on when they first appeared, with figures of 521, about 545 and about 550 million years ago given in popular accounts.[^amnh][^ng][^cam] More than 17,000 species are known.[^ng2] Their closest living relatives are probably the horseshoe crabs.[^cam] They belong to the Artiopoda, which includes many similar but largely unmineralised animals, and the relationship of Artiopoda to other arthropods is uncertain.[^wiki]
+Trilobites were marine arthropods whose bodies had three parts, a head (cephalon), a thorax and a tail (pygidium).[^nhm] They appear suddenly in the Cambrian and diversified into thousands of species through the Palaeozoic.[^nhm] They appear abruptly in the record about 521 million years ago.[^cbio] The first appearance is not simultaneous: the oldest Moroccan trilobite fragments are dated to about 520 million years ago, and about a million years younger than the oldest Siberian ones, so a trilobite first-appearance datum is a poor base for a chronostratigraphic boundary.[^landing] Their closest living relatives are probably the horseshoe crabs.[^cam] They belong to the Artiopoda, which includes many similar but largely unmineralised animals, and the relationship of Artiopoda to other arthropods is uncertain.[^wiki]
 
 Their decline was long. By the Devonian, all trilobite orders except the Proetida had died out, and the last trilobites disappeared in the end-Permian extinction about 251.9 million years ago.[^wiki] A study of Permian trilobites argues that they met most definitions of "living fossils" while they were still alive.[^front] See [the Permian](/palaeos/palaeozoic/permian/).
 
@@ -41,9 +41,9 @@ The molecular evidence is strong that insects (and other hexapods) are nested wi
 
 Insects account for roughly half of the biodiversity on Earth, and over half of all described living species.[^sr1][^sr2] The origin is obscure because the early fossils are few, and the record is sparse before the Carboniferous.[^sr1]
 
-The earliest fossil attributed to an insect is a pair of mandibles from the Rhynie chert of Scotland, *Rhyniognatha hirsti*.[^sr3] A 2004 study argued that it is the earliest true insect, with characters shared with winged insects, and concluded that insects originated in the Silurian.[^engel] That reading is contested. A later study using 3D imaging argued that *Rhyniognatha* could be an early centipede.[^haug] If it is not an insect, the earliest accepted insect remains are fragments from Gilboa, New York.[^pbs]
+The earliest fossil attributed to an insect is a pair of mandibles from the Rhynie chert of Scotland, *Rhyniognatha hirsti*.[^sr3] A 2004 study argued that it is the earliest true insect, with characters shared with winged insects, and concluded that insects originated in the Silurian.[^engel] That reading is contested. A later study using 3D imaging argued that *Rhyniognatha* could be an early centipede.[^haug] Another study cites definitive evidence of insects from the earliest Devonian, while noting that the early record is mysterious and almost all insect fossils come from the latest Carboniferous onward.[^misofclock]
 
-The earliest fossil evidence of a flying insect now seems to be a mayfly-like animal, *Delitzschala bitterfeldensis*, from 325 million years ago.[^pbs] Wings were a new structure rather than a modified limb, and scientists are still arguing about how and when they arose.[^whyy] The winged lineages (Pterygota) make up more than 99 per cent of all hexapod species.[^sr3] The relationships among the major winged groups, mayflies, dragonflies and winged insects that fold their wings, have been a debate for over a century, called the "Palaeoptera problem".[^eureka]
+The earliest fossils of winged insects are mid-Carboniferous (latest Mississippian, 328 to 324 million years ago), but fossil-calibrated molecular clocks put their origin at 440 to 370 million years ago.[^schachat] A 2023 study argues that the early clock dates are probably an artefact of taxon sampling and the choice of fossil calibrations.[^schachat] The winged lineages (Pterygota) make up more than 99 per cent of all hexapod species.[^sr3] The relationships among the major winged groups, mayflies, dragonflies and winged insects that fold their wings, have been a debate for over a century, called the "Palaeoptera problem".[^eureka]
 
 ## Three invasions of land
 
@@ -54,10 +54,11 @@ Arthropods left the sea more than once. Arachnids, myriapods and hexapods each r
 [^acad]: Review of arthropod origins and the stem group, [academia.edu](https://www.academia.edu/15185231).
 [^pmcstem]: Review of the Cambrian euarthropod stem lineage, [PMC6003487](https://pmc.ncbi.nlm.nih.gov/articles/PMC6003487).
 [^core]: Same research line, preprint version, [core.ac.uk](https://core.ac.uk/download/389866464.pdf).
-[^amnh]: [End of the line, the demise of the trilobites](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/trilobite-localities/end-of-the-line-the-demise-of-the-trilobites), American Museum of Natural History.
-[^ng]: [Cambrian](https://www.nationalgeographic.com/science/prehistoric-world/cambrian/), *National Geographic*.
+[^cbio]: "Trilobite first appearance and early diversification", *Communications Biology* (2022), [abstract](https://www.nature.com/articles/s42003-022-04146-6).
+[^landing]: E. Landing et al., "Precise early Cambrian U-Pb zircon dates bracket the oldest trilobites and archaeocyaths in Moroccan West Gondwana", *Geological Magazine* (2020), [Cambridge](https://resolve.cambridge.org/core/journals/geological-magazine/article/precise-early-cambrian-upb-zircon-dates-bracket-the-oldest-trilobites-and-archaeocyaths-in-moroccan-west-gondwana/8DB567D40EA4017A41D9EC7C6CDD33BA).
+[^schachat]: S. R. Schachat et al., "Illusion of flight? Absence, evidence and the age of winged insects", *Biological Journal of the Linnean Society* 138 (2023), 143-168, [doi:10.1093/biolinnean/blac137](https://doi.org/10.1093/biolinnean/blac137).
+[^misofclock]: Study of winged-insect divergence times, [PMC5154178](https://pmc.ncbi.nlm.nih.gov/articles/PMC5154178).
 [^cam]: [Darwin200 case study on trilobites](https://darwin200.christs.cam.ac.uk/node/62), Christ's College, Cambridge.
-[^ng2]: [Cambrian](https://www.nationalgeographic.com/science/article/cambrian?user.testname=none), *National Geographic*.
 [^wiki]: [Trilobite](https://en.wikipedia.com/wiki/Meraspid), Wikipedia.
 [^front]: Study of Permian trilobites as "living fossils", *Frontiers in Ecology and Evolution* (2023), [doi:10.3389/fevo.2023.1166126](https://doi.org/10.3389/fevo.2023.1166126).
 [^ucmp]: [Cheliceramorpha, fossil record](https://ucmp.berkeley.edu/arthropoda/chelicerata/chelicerafr.html), UC Museum of Paleontology, Berkeley.
@@ -78,8 +79,6 @@ Arthropods left the sea more than once. Arachnids, myriapods and hexapods each r
 [^sr3]: Same paper, full text, [doi:10.1038/srep38939](https://doi.org/10.1038/srep38939).
 [^engel]: M. S. Engel and D. A. Grimaldi, on *Rhyniognatha hirsti*, *Nature* 427 (2004), [doi:10.1038/nature02291](https://doi.org/10.1038/NATURE02291).
 [^haug]: Reinterpretation of *Rhyniognatha hirsti* with 3D imaging, [PMC5452959](https://pmc.ncbi.nlm.nih.gov/articles/PMC5452959).
-[^pbs]: [When insects first flew](https://www.pbs.org/video/when-insects-first-flew-w8ic3p), PBS.
-[^whyy]: [When insects first flew](https://video.whyy.org/video/when-insects-first-flew-w8ic3p/), WHYY.
 [^eureka]: [Genomic and fossil evidence sheds new light on the early evolution of winged insects](https://www.eurekalert.org/news-releases/1147350), Chinese Academy of Sciences, EurekAlert.
 [^front3]: Same *Frontiers in Genetics* paper as the chelicerate section, [frontiersin.org](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.00182/pdf).
 
