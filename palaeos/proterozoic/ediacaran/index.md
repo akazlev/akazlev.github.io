@@ -26,7 +26,7 @@ The relation between the Ediacaran biota and the Cambrian animals is unsettled. 
 [^uc]: UCMP, [The Ediacaran Period](https://ucmp.berkeley.edu/vendian/ediacaran.php).
 [^ucmp2]: UCMP, [Ediacara Hills, Australia](https://ucmp.berkeley.edu/vendian/ediacara.html).
 [^chart]: ICS International Chronostratigraphic Chart, version 2026/06, [PDF](https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf). The Cambrian base is 538.8 ±0.6 Ma. Older sources, including some of those cited here, give 541 or 542 Ma.
-[^brit]: [Ediacara fauna](https://www.britannica.com/science/Ediacara-fauna), *Encyclopaedia Britannica*.
+[^brit]: G. M. Narbonne, "The Ediacara biota: Neoproterozoic origin of animals and their ecosystems", *Annual Review of Earth and Planetary Sciences* 33 (2005), 421–442, [doi:10.1146/annurev.earth.33.092203.122519](https://doi.org/10.1146/annurev.earth.33.092203.122519).
 [^belt]: [The Ediacaran Biota](https://beltoforion.de/en/earth-stories/ediacara-fauna.php), a popular account, for the Ediacara Hills taxa and *Charnia masoni*.
 [^nerc]: P. R. Wilby et al., Charnwood Forest Avalon assemblage paper, British Geological Survey, [nora.nerc.ac.uk](https://nora.nerc.ac.uk/id/eprint/520367/1/PGEOLA-D-17-00110R1.pdf). It places the late Ediacaran at about 571 to 541 Ma.
 [^mp]: A. G. Liu and J. J. Matthews, "Great Canadian Lagerstätten 6. Mistaken Point Ecological Reserve, Southeast Newfoundland", *Geoscience Canada* 44 (2) (2017), 63–76, [erudit.org](https://releve.erudit.org/fr/revues/geocan/2017-v44-n2-geocan03164/1040786ar.pdf).

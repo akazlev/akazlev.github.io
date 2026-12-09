@@ -28,10 +28,10 @@ The Hangenberg event hit the plants too. Malformed spores from East Greenland sh
 [^chart]: ICS International Chronostratigraphic Chart, version 2026/06, [PDF](https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf). The base of the Devonian is 419.62 ±1.36 Ma and the base of the Carboniferous 358.86 ±0.19 Ma.
 [^raup]: D. M. Raup and J. J. Sepkoski Jr, "Mass extinctions in the marine fossil record", *Science* 215 (1982), 1501–1503.
 [^sc]: L. C. Sallan and M. I. Coates, "End-Devonian extinction and a bottleneck in the early evolution of modern jawed vertebrates", *PNAS* 107 (2010), 10131–10135, [PMC2890420](https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420).
-[^reef]: Review of Devonian reef builders and the Frasnian-Famennian extinction, *Paleontological Society Papers*, [Cambridge](https://www.cambridge.org/core/product/identifier/S1089332600002424/type/journal_article).
+[^reef]: P. Copper, "100 million years of reef prosperity and collapse: Ordovician to Devonian interval", *Paleontological Society Papers* 17 (2011), 15–32, [Cambridge](https://www.cambridge.org/core/product/identifier/S1089332600002424/type/journal_article).
 [^racki]: G. Racki, "The Frasnian-Famennian brachiopod extinction events: a preliminary review", *Acta Palaeontologica Polonica* 43 (1998), [PDF](https://app.pan.pl/archive/published/app43/app43-395.pdf).
 [^smart]: M. S. Smart et al., "The expansion of land plants during the Late Devonian contributed to the marine mass extinction", *Communications Earth & Environment* (2023), [doi:10.1038/s43247-023-01087-8](https://doi.org/10.1038/s43247-023-01087-8).
-[^hg]: Mercury-isotope study of Late Devonian ocean redox, *Earth and Planetary Science Letters* (2023), [par.nsf.gov](https://par.nsf.gov/servlets/purl/10424007).
+[^hg]: W. Zheng et al., "Mercury isotope evidence for recurrent photic-zone euxinia [...] nutrient inputs during the Late Devonian mass extinction", *Earth and Planetary Science Letters* 613 (2023), 118175, [par.nsf.gov](https://par.nsf.gov/servlets/purl/10424007).
 [^algeo]: T. J. Algeo and S. E. Scheckler, "'Rooted' in the evolution of vascular land plants?", *GSA Today* 5 (3) (1995), [geosociety.org](https://Geosociety.org/gsatoday/archive/5/3/pdf/i1052-5173-5-3-sci.pdf).
 [^marshall]: J. E. A. Marshall, J. Lakin, I. Troth and S. M. Wallace-Johnson, "UV-B radiation was the Devonian–Carboniferous boundary terrestrial extinction kill mechanism", *Science Advances* 6 (22) (2020), eaba0768, [doi:10.1126/sciadv.aba0768](https://doi.org/10.1126/sciadv.aba0768).
 

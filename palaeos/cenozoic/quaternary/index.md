@@ -25,6 +25,6 @@ Hominins were already outside Africa early in the period: skulls from Dmanisi in
 [^dmanisi]: L. Gabunia et al., "Earliest Pleistocene hominid cranial remains from Dmanisi, Georgia: taxonomy, geological setting, and age", *Science* 288 (2000), 1019–1025.
 [^richter]: D. Richter et al., "The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age", *Nature* 546 (2017), 293–296, [doi:10.1038/nature22335](https://doi.org/10.1038/nature22335).
 [^clark]: C. Clarkson et al., "Human occupation of northern Australia by 65,000 years ago", *Nature* 547 (2017), 306–310, [doi:10.1038/nature22968](https://doi.org/10.1038/nature22968); and the authors' [reply to comments](https://anthropology.washington.edu/sites/anthropology/files/documents/research/clarkson-roberts-jacobs-marwick-et-al-2018-aa-reply.pdf), *Australian Archaeology* (2018).
-[^cup]: Review of rapid Quaternary climate cycles and their effect on human evolution and dispersal, Cambridge University Press, [cambridge.org](https://www.cambridge.org/core/product/F48FC5562D7FF05FEB172158E60B8894).
+[^cup]: M. F. Sánchez Goñi, "Regional impacts of climate change and its relevance to human evolution", *Evolutionary Human Sciences* 2 (2020), e55, [doi:10.1017/ehs.2020.56](https://doi.org/10.1017/ehs.2020.56); [cambridge.org](https://www.cambridge.org/core/product/F48FC5562D7FF05FEB172158E60B8894).
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
