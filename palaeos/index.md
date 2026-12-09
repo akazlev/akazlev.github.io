@@ -42,6 +42,8 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 - [Fishes and the origin of jaws](/palaeos/life/fishes.html)
 - [Tetrapods leave the water](/palaeos/life/tetrapods.html)
 - [Plants, fungi and the greening of the land](/palaeos/life/plants_fungi.html)
+- [Arthropods from trilobites to insects](/palaeos/life/arthropods.html)
+- [The rise of the dinosaurs](/palaeos/life/dinosaurs.html)
 - [Birds from dinosaurs](/palaeos/life/birds.html)
 - [The rise of mammals](/palaeos/life/mammals.html)
 - [Hominins and the many kinds of human](/palaeos/life/hominins.html)
