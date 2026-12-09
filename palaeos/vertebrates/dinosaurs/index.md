@@ -7,7 +7,7 @@ redirect_from:
 
 *[Back to Palaeos](/palaeos/).*
 
-The end of the dinosaurs is well known. Their beginning is less so, and it was not a triumph.[^sn] The [end-Cretaceous extinction](/palaeos/mesozoic/cretaceous/) and the [bird](/palaeos/vertebrates/birds/) lineage are covered elsewhere; this essay is about the start.
+The end of the dinosaurs is well known. Their beginning is less so. The oldest unequivocal dinosaurs are Late Triassic, about 230 million years old, and they did not gradually replace the other land animals of the time.[^langer] The [end-Cretaceous extinction](/palaeos/mesozoic/cretaceous/) and the [bird](/palaeos/vertebrates/birds/) lineage are covered elsewhere; this essay is about the start.
 
 ## Where they come from
 
@@ -25,7 +25,7 @@ Early dinosaurs were a minor part of their ecosystems. In the Ischigualasto Form
 
 One study argues that the dinosaur diversification event, in herbivorous forms, followed the extinction of previously important herbivores such as dicynodonts and rhynchosaurs.[^nc] Another view is that the end-Triassic extinction, linked to volcanic activity in the Central Atlantic Magmatic Province and the break-up of Pangaea, wiped out most of the dinosaurs' rivals.[^holtz] Whether luck or good design explains their rise is an open question.[^holtz] The [Triassic essay](/palaeos/mesozoic/triassic/) covers that extinction.
 
-[^sn]: [Dawn of the dinosaurs](https://www.sciencenews.org/article/dawn-dinosaurs), *Science News*.
+[^langer]: M. C. Langer, M. D. Ezcurra, J. S. Bittencourt and F. E. Novas, "The origin and early evolution of dinosaurs", *Biological Reviews* 85 (2010), 55-110, [doi:10.1111/j.1469-185X.2009.00094.x](https://doi.org/10.1111/j.1469-185X.2009.00094.x).
 [^sues]: H.-D. Sues, "Dating the origin of dinosaurs", *PNAS* (2016), [PMC4725533](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725533).
 [^nhm]: [Where did dinosaurs come from?](https://nhm.ac.uk/discover/where-did-dinosaurs-come-from.html), Natural History Museum, London.
 [^langer]: M. C. Langer et al., "The origin and early evolution of dinosaurs", *Biological Reviews* (2010), [PubMed 19895605](https://www.pubmed.gov/19895605/).

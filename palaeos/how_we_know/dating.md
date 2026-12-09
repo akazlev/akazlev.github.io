@@ -27,7 +27,7 @@ Three limits recur in the essays on this site.
 
 ## An example: the end-Permian extinction
 
-The timing of the [end-Permian extinction](/palaeos/palaeozoic/permian/) shows what the method can do. U–Pb dates on ash beds at Meishan, China, allowed the extinction interval to be bounded at about 60 thousand years, give or take 48 thousand.[^mit] The same method dated the Siberian Traps lavas, which showed that the eruptions overlapped the extinction.[^burgess]
+The timing of the [end-Permian extinction](/palaeos/palaeozoic/permian/) shows what the method can do. U–Pb dates on ash beds at Meishan, China, allowed the extinction interval to be bounded at about 60 thousand years, give or take 48 thousand.[^burgess14] The same method dated the Siberian Traps lavas, which showed that the eruptions overlapped the extinction.[^burgess]
 
 [^icgc]: Institut Cartogràfic i Geològic de Catalunya, [International Chronostratigraphic Chart](https://www.icgc.cat/en/Public-Administration-and-Enterprises/Services/Geologia/Geologic-time-charts/International-Chronostratigraphic-Chart), foreword: the scale rests on standardised stratigraphic units such as the *Hildoceras bifrons* ammonite zone.
 [^unige]: A. N. Paul and U. Schaltegger, "High-precision calibration of the Early to Middle Triassic timescale with U–Pb on volcanic zircon", University of Geneva, [unige.ch](https://unige.ch/paleoc4/projects/high-precision-calibration-middle-triassic-timescale-u-pb-volcanic-zircon).
@@ -37,7 +37,7 @@ The timing of the [end-Permian extinction](/palaeos/palaeozoic/permian/) shows w
 [^wood]: "Cambrian explosion condensed: High-precision geochronology of the lower Wood Canyon Formation, Nevada", *PNAS* 120 (30), e2301478120 (2023), [doi:10.1073/pnas.2301478120](https://doi.org/10.1073/pnas.2301478120), which notes the scarcity of radioisotopic dates within critical stratigraphic intervals.
 [^yang]: C. Yang et al., *Journal of the Geological Society* 175 (2018), 659–666, [doi:10.1144/jgs2017-103](https://doi.org/10.1144/jgs2017-103).
 [^egu]: U. Schaltegger, "Quantifying time in sedimentary successions by radio-isotopic dating of ash beds", EGU General Assembly 2014, [copernicus.org](https://meetingorganizer.copernicus.org/EGU2014/EGU2014-1752.pdf).
-[^mit]: MIT News, "An extinction in the blink of an eye", 10 February 2014, [news.mit.edu](https://news.mit.edu/2014/an-extinction-in-the-blink-of-an-eye-0210.html).
+[^burgess14]: S. D. Burgess, S. Bowring and S.-z. Shen, "High-precision timeline for Earth's most severe extinction", *PNAS* 111 (2014), [PMC3948271](https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271).
 [^burgess]: S. D. Burgess and S. A. Bowring, *Science Advances* 1 (7) (2015), e1500470, [doi:10.1126/sciadv.1500470](https://doi.org/10.1126/sciadv.1500470).
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
