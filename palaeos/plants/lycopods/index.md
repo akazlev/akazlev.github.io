@@ -13,14 +13,13 @@ Baragwanathia, from the Silurian of Australia, is among the earliest identifiabl
 
 ## Scale trees and the coal swamps
 
-The Lepidodendrales were tree-sized lycopods that formed forests dominating major habitats for about 40 million years.[^ucmp] In the Mississippian and Pennsylvanian, scale trees over 35 metres tall grew in the coal swamps of eastern North America.[^ucmp] Wikipedia gives more than 40 metres for the tallest.[^wiki] They were heterosporous, and some of their cones formed seed-like structures.[^brit] They are well known because coal-ball permineralisations, compressions and casts preserve them in different ways.[^ucmp3] Herbaceous lycopods are rare as large fossils, but their spores are well represented in the record.[^ucmp] See [the Carboniferous](/palaeos/palaeozoic/carboniferous/).
+The Lepidodendrales were tree-sized lycopods that formed forests dominating major habitats for about 40 million years.[^ucmp] In the Mississippian and Pennsylvanian, scale trees over 35 metres tall grew in the coal swamps of eastern North America.[^ucmp] They were heterosporous, and some of their cones formed seed-like structures.[^brit] They are well known because coal-ball permineralisations, compressions and casts preserve them in different ways.[^ucmp3] Herbaceous lycopods are rare as large fossils, but their spores are well represented in the record.[^ucmp] See [the Carboniferous](/palaeos/palaeozoic/carboniferous/).
 
 ## After the coal swamps
 
-Fossil lycopsids continue through the Mesozoic: the group is known from the Triassic, Jurassic and Cretaceous.[^pmc] Unbranched, quillwort-like relatives lived alongside the tree forms and carried on well into the Mesozoic.[^bioone] Living lycopods keep one old trait: Lycopodiaceae and *Selaginella* are the only vascular plants with biflagellate sperm, a condition otherwise seen only in bryophytes.[^wiki2]
+Fossil lycopsids continue through the Mesozoic: the group is known from the Triassic, Jurassic and Cretaceous.[^pmc] Unbranched, quillwort-like relatives lived alongside the tree forms and carried on well into the Mesozoic.[^bioone]
 
 [^wiki]: [Lycophyte](https://www.wikipedia.org/wiki/Lycophyta), Wikipedia.
-[^wiki2]: [Lycopodiopsida](https://en.wikipedia.org/wiki/Lycopod), Wikipedia.
 [^ucmp]: [Lycophyta: Fossil Record](https://ucmp.berkeley.edu/plants/lycophyta/lycofr.html), University of California Museum of Paleontology.
 [^ucmp2]: [Lycophyta: Systematics](https://ucmp.berkeley.edu/plants/lycophyta/lycosy.html), University of California Museum of Paleontology.
 [^ucmp3]: [The clade Lycopsida](https://ucmp.berkeley.edu/IB181/VPL/Lyco/Lyco2.html), UCMP Integrative Biology 181 laboratory notes.

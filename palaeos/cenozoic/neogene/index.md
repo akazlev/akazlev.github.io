@@ -17,7 +17,7 @@ Open grassland was there long before it dominated. In North America, phytoliths 
 
 ## The Mediterranean dries
 
-Between 5.97 and 5.33 million years ago the Mediterranean was cut off from the Atlantic by restriction of its gateways, and it accumulated giant salt deposits.[^krij] Drawdowns of up to 2.5 kilometres have been proposed.[^ni] The end came with the reopening of the Strait of Gibraltar and the Zanclean flood.[^wiki] The flood is a hypothesis, and the Atlantic connection may have existed in part even before it.[^wiki]
+Between 5.97 and 5.33 million years ago the Mediterranean was cut off from the Atlantic by restriction of its gateways, and it accumulated giant salt deposits.[^krij] The end came with the reopening of the Strait of Gibraltar and the Zanclean flood. Garcia-Castellanos and colleagues modelled it from a 200-kilometre erosion channel across the strait and argued that it was extremely abrupt, possibly filling the basin in less than two years; its nature and speed remain poorly constrained.[^gc]
 
 Life in the basin was transformed. A compilation of the Mediterranean fossil record found that only 86 of 2006 pre-crisis endemic marine species survived it, and the eastward decline in richness seen today was established afterwards.[^agi]
 
@@ -25,8 +25,7 @@ Life in the basin was transformed. A compilation of the Mediterranean fossil rec
 [^fox]: D. L. Fox et al., "Climatic controls on C4 grassland distributions during the Neogene: a model-data comparison", *Frontiers in Ecology and Evolution* 6 (2018), 147, [doi:10.3389/fevo.2018.00147](https://doi.org/10.3389/fevo.2018.00147).
 [^strom]: C. A. E. Strömberg, "The Neogene transition from C3 to C4 grasslands in North America: assemblage analysis of fossil phytoliths", *Paleobiology* (2016), [cambridge.org](https://www.cambridge.org/core/journals/paleobiology/article/abs/neogene-transition-from-c3-to-c4-grasslands-in-north-america-assemblage-analysis-of-fossil-phytoliths/51C5148BB8764694F9A2EC4919A718F1).
 [^krij]: W. Krijgsman, E. J. Rohling, D. V. Palcu et al., "Causes and consequences of the Messinian salinity crisis", *Nature Reviews Earth & Environment* (2024), [nature.com](https://www.nature.com/articles/s43017-024-00533-1).
-[^ni]: [Messinian Salinity Crisis Dynamics in the Mediterranean Basin](https://www.nature.com/nature-index/topics/l4/messinian-salinity-crisis-dynamics-in-the-mediterranean-basin), Nature Index topic summary.
-[^wiki]: [Zanclean flood](https://en.wikipedia.org/wiki/Zanclean_flood), Wikipedia.
+[^gc]: D. Garcia-Castellanos et al., "Catastrophic flood of the Mediterranean after the Messinian salinity crisis", *Nature* 462 (2009), 778–781, [doi:10.1038/nature08555](https://doi.org/10.1038/nature08555).
 [^agi]: K. Agiadi et al., "The marine biodiversity impact of the Late Miocene Mediterranean salinity crisis", *Science* (2024), [unito.it](https://iris.unito.it/retrieve/handle/2318/2034730/1432518/Agiadi%20etal2024%20science.pdf).
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
