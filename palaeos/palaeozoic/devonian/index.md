@@ -11,13 +11,13 @@ The Devonian runs from about 419.62 to about 358.86 million years ago.[^chart] I
 
 ## The land is colonised
 
-By the Late Devonian, plants and insects were established on land. Plants had lived there in moss-like and liverwort-like forms since the Ordovician. In the Devonian they developed roots, seeds and water-transport systems that let them live away from permanently wet places, and they grew large forests on the highlands.[^wiki] In the sea, corals and stromatoporoids built massive reefs.[^wiki] The origin of the tetrapods belongs here: see [Tetrapods leave the water](/palaeos/vertebrates/tetrapods/).
+Land plants expanded greatly in the Late Devonian.[^smart] In the sea, tabulate and rugose corals and stromatoporoids built massive reefs.[^reef] The origin of the tetrapods belongs here: see [Tetrapods leave the water](/palaeos/vertebrates/tetrapods/).
 
 ## Two extinctions
 
-The Kellwasser event, also called the Frasnian–Famennian extinction, took place about 372 million years ago.[^smart] It is one of the "big five" Phanerozoic crises. Overall about 19 per cent of families and 50 per cent of genera are estimated to have disappeared, although the severity is contested.[^wiki] Tabulate and rugose corals and stromatoporoid sponges had been the main reef builders of the Middle Palaeozoic, and reef building stopped nearly everywhere at the extinction.[^reef] Brachiopods were also hard hit.[^racki] The placoderms, armoured fishes, were hit hard and finally died out in the second event.[^wiki]
+The Kellwasser event, also called the Frasnian–Famennian extinction, took place about 372 million years ago.[^smart] It is one of the "big five" Phanerozoic crises.[^raup] Tabulate and rugose corals and stromatoporoid sponges had been the main reef builders of the Middle Palaeozoic, and reef building stopped nearly everywhere at the extinction.[^reef] Brachiopods were also hard hit.[^racki] Sallan and Coates treat the second event, the Hangenberg, as the bottleneck for vertebrates, and the armoured placoderms did not survive it.[^sc]
 
-The Hangenberg event, or end-Devonian extinction, came about 359 million years ago, at the end of the Famennian and so at the end of the Devonian.[^wiki2]
+The Hangenberg event, or end-Devonian extinction, came about 359 million years ago, at the end of the Famennian and so at the end of the Devonian.[^sc]
 
 ## Did the plants do it?
 
@@ -26,8 +26,8 @@ The hypothesis with the most interest for this site is that the expansion of lan
 The Hangenberg event hit the plants too. Malformed spores from East Greenland show elevated ultraviolet-B radiation, evidence of a reduced ozone layer, and tree stems there mark the collapse of the main forest canopy. The recovery vegetation was dominated by small, simple plants.[^marshall]
 
 [^chart]: ICS International Chronostratigraphic Chart, version 2026/06, [PDF](https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf). The base of the Devonian is 419.62 ±1.36 Ma and the base of the Carboniferous 358.86 ±0.19 Ma.
-[^wiki]: [Late Devonian mass extinction](https://en.wikipedia.org/wiki/Late_Devonian_mass_extinction), Wikipedia, and [Kellwasser event](https://en.wikipedia.org/wiki/Kellwasser_event).
-[^wiki2]: [Hangenberg event](https://en.wikipedia.org/wiki/Hangenberg_event), Wikipedia.
+[^raup]: D. M. Raup and J. J. Sepkoski Jr, "Mass extinctions in the marine fossil record", *Science* 215 (1982), 1501–1503.
+[^sc]: L. C. Sallan and M. I. Coates, "End-Devonian extinction and a bottleneck in the early evolution of modern jawed vertebrates", *PNAS* 107 (2010), 10131–10135, [PMC2890420](https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420).
 [^reef]: Review of Devonian reef builders and the Frasnian-Famennian extinction, *Paleontological Society Papers*, [Cambridge](https://www.cambridge.org/core/product/identifier/S1089332600002424/type/journal_article).
 [^racki]: G. Racki, "The Frasnian-Famennian brachiopod extinction events: a preliminary review", *Acta Palaeontologica Polonica* 43 (1998), [PDF](https://app.pan.pl/archive/published/app43/app43-395.pdf).
 [^smart]: M. S. Smart et al., "The expansion of land plants during the Late Devonian contributed to the marine mass extinction", *Communications Earth & Environment* (2023), [doi:10.1038/s43247-023-01087-8](https://doi.org/10.1038/s43247-023-01087-8).
