@@ -11,13 +11,13 @@ The human lineage is a bush, not a ladder. Our species was never alone for most 
 
 ## The first hominins
 
-The lineage leading to humans split from that of chimpanzees and bonobos somewhere between 4 and 7 million years ago.[^wiki] The earliest fossils argued by some to belong to the human lineage are *Sahelanthropus tchadensis* (about 7 million years) and *Orrorin tugenensis* (about 6 million), followed by *Ardipithecus* (5.5 to 4.4 million).[^wiki] *Sahelanthropus*, described in 2002 from Chad, is 6 to 7 million years old on the associated fauna.[^brunet] Its place is disputed: one palaeoanthropologist thought it might belong to *Ardipithecus*.[^brunetn]
+Molecular studies put the split between the human and chimpanzee lineages at roughly 6.5 to 5.5 million years ago.[^hs] The earliest fossils argued by some to belong to the human lineage are *Sahelanthropus tchadensis* (about 7 million years), *Orrorin tugenensis* (about 6 million), and *Ardipithecus* from about 5.8 million years ago, the later species *A. ramidus* being dated to 4.4 million.[^hs][^orr][^white] *Sahelanthropus*, described in 2002 from Chad, is 6 to 7 million years old on the associated fauna.[^brunet] Its place is disputed: one palaeoanthropologist thought it might belong to *Ardipithecus*.[^brunetn]
 
 Later came *Australopithecus*. "Lucy", an *A. afarensis* skeleton, comes from Hadar in Ethiopia, where the species' fossils range from 3.0 to 3.4 million years old.[^kimbel] The first australopith found, the Taung Child, was named *A. africanus* by Raymond Dart in 1925.[^dart]
 
 ## The genus *Homo*
 
-The genus *Homo* is evidenced by *H. habilis* over 2 million years ago.[^wiki] The oldest known *H. sapiens* fossils come from Jebel Irhoud in Morocco, where thermoluminescence gave an age of 315 ± 34 thousand years.[^hub] A second method, uranium series with electron spin resonance on a tooth, gave 286 ± 32 thousand years.[^richter] The fossils show a mosaic of features: facial, mandibular and dental morphology that aligns with later *H. sapiens*, set against older-looking features elsewhere.[^hub]
+Early *Homo* is known from more than 2 million years ago.[^white] The oldest known *H. sapiens* fossils come from Jebel Irhoud in Morocco, where thermoluminescence gave an age of 315 ± 34 thousand years.[^hub] A second method, uranium series with electron spin resonance on a tooth, gave 286 ± 32 thousand years.[^richter] The fossils show a mosaic of features: facial, mandibular and dental morphology that aligns with later *H. sapiens*, set against older-looking features elsewhere.[^hub]
 
 The Irhoud fossils bear on whether modern morphology emerged rapidly about 200,000 years ago or evolved gradually over the last 400,000. Hublin and colleagues place them within a pan-African origin of the species.[^hub]
 
@@ -31,7 +31,9 @@ The first Neanderthal genome showed that non-Africans derive about 1 to 4 per ce
 
 Most of this work is recent and still changing. For the primary fossil databases, see the [links page](/palaeos/links/), and for the mammal background, [The rise of mammals](/palaeos/vertebrates/mammals/).
 
-[^wiki]: [Human evolution](https://en.wikipedia.org/wiki/Anthropogeny), Wikipedia.
+[^hs]: Y. Haile-Selassie, "Late Miocene hominids from the Middle Awash, Ethiopia", *Nature* 412 (2001), [doi:10.1038/35084063](https://doi.org/10.1038/35084063).
+[^orr]: B. Senut et al., "First hominid from the Miocene (Lukeino Formation, Kenya)", *Comptes Rendus de l'Académie des Sciences* 332 (2001); dates of 6.1 to 5.8 million years are given by the [Australian Museum](https://australian.museum/learn/science/human-evolution/orrorin-tugenensis/).
+[^white]: T. D. White et al., "*Ardipithecus ramidus* and the paleobiology of early hominids", *Science* 326 (2009), [doi:10.1126/science.1175802](https://doi.org/10.1126/science.1175802).
 [^hub]: J.-J. Hublin et al., "New fossils from Jebel Irhoud, Morocco and the pan-African origin of *Homo sapiens*", *Nature* 546 (2017), 289–292, [doi:10.1038/nature22336](https://doi.org/10.1038/nature22336).
 [^richter]: D. Richter et al., "The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age", *Nature* 546 (2017), 293–296, [doi:10.1038/nature22335](https://doi.org/10.1038/nature22335).
 [^kimbel]: W. H. Kimbel et al., Nature 368 (1994), 449–451, [doi:10.1038/368449a0](https://doi.org/10.1038/368449a0); the abstract gives the Hadar Formation specimens as 3.0 to 3.4 million years old.
