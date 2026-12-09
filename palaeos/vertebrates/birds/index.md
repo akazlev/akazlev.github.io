@@ -7,21 +7,21 @@ redirect_from:
 
 *[Back to Palaeos](/palaeos/).*
 
-Birds are a group of maniraptoran theropod dinosaurs that originated in the Mesozoic. That is the present scientific consensus, and only a few scientists still dispute it.[^orig] The consensus was reached in two steps: an argument from anatomy that took a century, and a run of Chinese fossils that ended it.
+Birds are a group of maniraptoran theropod dinosaurs that originated in the Mesozoic. That is the mainstream view among palaeontologists, which the Jurassic paravians from Liaoning have strengthened.[^nat] The consensus was reached in two steps: an argument from anatomy that took a century, and a run of Chinese fossils that ended it.
 
 ## The long argument
 
-Thomas Henry Huxley proposed shortly after the publication of Darwin's *On the Origin of Species* in 1859 that birds descended from dinosaurs.[^huxley] *Archaeopteryx* was named from a single feather in 1861, the same year its first complete skeleton was announced.[^arch] For well over a century it was the oldest known bird. The dinosaur connection was revived in the 1970s by John Ostrom,[^ostrom] and in the 1980s Jacques Gauthier and others applied cladistic method to dinosaur phylogeny and showed unequivocally that birds were a derived group of theropods.[^gauthier] What was missing was a feathered dinosaur that was not a bird.
+Thomas Henry Huxley proposed shortly after the publication of Darwin's *On the Origin of Species* in 1859 that birds descended from dinosaurs.[^huxley] *Archaeopteryx* was named by Hermann von Meyer in 1861, from a single feather, and the first skeleton followed in the same year.[^arch] For well over a century it was the oldest known bird. The dinosaur connection was revived in the 1970s by John Ostrom,[^ostrom] and in the 1980s Jacques Gauthier and others applied cladistic method to dinosaur phylogeny and showed unequivocally that birds were a derived group of theropods.[^gauthier] What was missing was a feathered dinosaur that was not a bird.
 
 ## Liaoning
 
-In 1996 Chinese palaeontologists described *Sinosauropteryx* from the Liaoning beds of northeastern China, a small carnivorous theropod related to *Compsognathus*.[^brit] It was the first dinosaur outside the Avialae, the birds and their immediate relatives, found with evidence of feathers, here simple filaments covering the body.[^sino]
+In 1996 Chinese palaeontologists described *Sinosauropteryx* from the Liaoning beds of northeastern China, a small carnivorous theropod related to *Compsognathus*.[^sino] It was the first dinosaur outside the Avialae, the birds and their immediate relatives, found with evidence of feathers, here simple filaments covering the body.[^sino]
 
 Some of these dinosaurs carried long, vaned feathers on both arms and legs. *Microraptor* and *Anchiornis* are the best known. Xu and colleagues described *Microraptor* in 2003 as four-winged and probably able to glide,[^xu03] and *Anchiornis* has long feathers on its hind limbs.[^hu09]
 
 ## Is *Archaeopteryx* still the first bird?
 
-Not necessarily. Feathered paravians from the Tiaojishan Formation of Liaoning, about 160 million years old, include *Anchiornis*, *Xiaotingia* and *Aurornis*, and they put in question the pivotal position of *Archaeopteryx*.[^nat] *Aurornis* lived about ten million years before *Archaeopteryx*.[^ng] In 2011 Xing Xu and colleagues placed *Xiaotingia* and *Archaeopteryx* with the deinonychosaurs and not with birds, which would have made the first bird no bird at all.[^xu11] A phylogenetic analysis published with the description of *Aurornis* in 2013 recovered it as the basal-most avialan, confirmed the avialan status of *Archaeopteryx*, and placed the troodontids as the sister group of the Avialae. It also supported a single origin of powered flight within the Paraves, and put the early diversification of the group in the Middle to Late Jurassic.[^naur] The placement of the earliest forms is sensitive to the analysis used, and has not been settled.
+Not necessarily. Feathered paravians from the Tiaojishan Formation of Liaoning, about 160 million years old, include *Anchiornis*, *Xiaotingia* and *Aurornis*, and they put in question the pivotal position of *Archaeopteryx*.[^nat] *Aurornis*, from rocks about 160 million years old, was described as the basal-most avialan, and its describers argue that it confirms *Archaeopteryx* as a bird.[^nat] In 2011 Xing Xu and colleagues placed *Xiaotingia* and *Archaeopteryx* with the deinonychosaurs and not with birds, which would have made the first bird no bird at all.[^xu11] A phylogenetic analysis published with the description of *Aurornis* in 2013 recovered it as the basal-most avialan, confirmed the avialan status of *Archaeopteryx*, and placed the troodontids as the sister group of the Avialae. It also supported a single origin of powered flight within the Paraves, and put the early diversification of the group in the Middle to Late Jurassic.[^naur] The placement of the earliest forms is sensitive to the analysis used, and has not been settled.
 
 ## Surviving the asteroid
 
@@ -35,18 +35,16 @@ When the crown group originated is argued. The fossil record suggests limited di
 - [The Jurassic](/palaeos/mesozoic/jurassic/)
 - [Palaeos links](/palaeos/links/)
 
-[^orig]: [Origin of birds](https://en.wikipedia.org/wiki/Origin_of_birds), Wikipedia.
 [^huxley]: T. H. Huxley, "On the animals which are most nearly intermediate between birds and reptiles", *Annals and Magazine of Natural History* (4th series) 2 (1868), 66–75.
 [^ostrom]: J. H. Ostrom, "The ancestry of birds", *Nature* 242 (1973), 136.
 [^gauthier]: J. Gauthier, "Saurischian monophyly and the origin of birds", *Memoirs of the California Academy of Sciences* 8 (1986), 1–55.
 [^xu03]: X. Xu et al., "Four-winged dinosaurs from China", *Nature* 421 (2003), 335–340, [doi:10.1038/nature01342](https://doi.org/10.1038/nature01342).
 [^hu09]: D. Hu, L. Hou, L. Zhang and X. Xu, "A pre-*Archaeopteryx* troodontid theropod from China with long feathers on the metatarsus", *Nature* 461 (2009), 640–643.
 [^xu11]: X. Xu, H. You, K. Du and F. Han, "An *Archaeopteryx*-like theropod from China and the origin of Avialae", *Nature* 475 (2011), 465–470, [doi:10.1038/nature10288](https://doi.org/10.1038/nature10288).
-[^arch]: [Archaeopteryx](https://en.wikipedia.org/wiki/Archaeopteryx), Wikipedia.
-[^brit]: [Feathered dinosaur](https://www.britannica.com/animal/feathered-dinosaur), *Encyclopaedia Britannica*.
-[^sino]: [Sinosauropteryx](https://en.wikipedia.org/wiki/Sinosauropteryx), Wikipedia. Described by Ji and Ji (1996). An alternative reading of the filaments as collagen fibres has not been widely accepted.
+[^arch]: H. von Meyer, "*Archaeopteryx lithographica* (Vogel-Feder) und *Pterodactylus* von Solenhofen", *Neues Jahrbuch für Mineralogie, Geognosie, Geologie und Petrefaktenkunde* (1861), 678–679.
+
+[^sino]: Chen Pei-ji, Dong Zhi-ming and Zhen Shuo-nan, "An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China", *Nature* 391 (1998), 147–152, [doi:10.1038/34356](https://doi.org/10.1038/34356). The genus was first described by Ji and Ji (1996). An alternative reading of the filaments as collagen fibres, argued [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC2270928), has not been widely accepted.
 [^nat]: P. Godefroit et al., "A Jurassic avialan dinosaur from China resolves the early phylogenetic history of birds", *Nature* 498 (2013), [doi:10.1038/nature12168](https://doi.org/10.1038/nature12168). Its introduction describes the Tiaojishan Formation as Middle–Late Jurassic.
-[^ng]: Riley Black, "New candidate for world's first bird", *National Geographic*, 31 May 2013, [nationalgeographic.com](https://www.nationalgeographic.com/animals/article/130530-earliest-bird-feathered-dinosaur-jurassic-science-archaeopteryx-aurornis). The rock is about 160 million years old.
 [^naur]: Godefroit et al. (2013), as above.
 [^bmc]: *BMC Ecology and Evolution* (2025), article on the phylogeny of fossil birds near the origin of the crown group, [link.springer.com](https://link.springer.com/article/10.1186/s12862-025-02487-4).
 [^brock]: N. Brocklehurst and D. J. Field, "Tip dating and Bayes factors provide insight into the divergences of crown bird clades across the end-Cretaceous mass extinction", [PMC10865003](https://pmc.ncbi.nlm.nih.gov/articles/PMC10865003) (2024).

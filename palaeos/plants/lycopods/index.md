@@ -19,7 +19,7 @@ The Lepidodendrales were tree-sized lycopods that formed forests dominating majo
 
 Fossil lycopsids continue through the Mesozoic: the group is known from the Triassic, Jurassic and Cretaceous.[^pmc] Unbranched, quillwort-like relatives lived alongside the tree forms and carried on well into the Mesozoic.[^bioone]
 
-[^wiki]: [Lycophyte](https://www.wikipedia.org/wiki/Lycophyta), Wikipedia.
+[^wiki]: [Lycophyte](https://en.wikipedia.org/wiki/Lycophyte), Wikipedia.
 [^ucmp]: [Lycophyta: Fossil Record](https://ucmp.berkeley.edu/plants/lycophyta/lycofr.html), University of California Museum of Paleontology.
 [^ucmp2]: [Lycophyta: Systematics](https://ucmp.berkeley.edu/plants/lycophyta/lycosy.html), University of California Museum of Paleontology.
 [^ucmp3]: [The clade Lycopsida](https://ucmp.berkeley.edu/IB181/VPL/Lyco/Lyco2.html), UCMP Integrative Biology 181 laboratory notes.

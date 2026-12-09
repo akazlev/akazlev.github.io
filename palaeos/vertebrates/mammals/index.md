@@ -11,7 +11,7 @@ Mammals are older than the dinosaurs' extinction by well over a hundred million 
 
 ## From jaw to ear
 
-Mammals descend from the synapsids, which first appear in the Pennsylvanian, the later part of the [Carboniferous](/palaeos/palaeozoic/carboniferous/). By the mid-Triassic there were many synapsid species that looked like mammals.[^wiki] The feature that defines living mammals in the fossil record is the middle ear. All living mammals hear with three small bones, and the fossils show where two of them came from: the bones at the back of the lower jaw in non-mammalian cynodonts, which were repurposed.[^nc] The quadrate and articular, which formed the jaw joint, became the incus and malleus.[^nc]
+Mammals descend from the synapsids, which first appear in the Pennsylvanian, the later part of the [Carboniferous](/palaeos/palaeozoic/carboniferous/).[^mr] The feature that defines living mammals in the fossil record is the middle ear. All living mammals hear with three small bones, and the fossils show where two of them came from: the bones at the back of the lower jaw in non-mammalian cynodonts, which were repurposed.[^nc] The quadrate and articular, which formed the jaw joint, became the incus and malleus.[^nc]
 
 The sequence is preserved in fossils such as *Thrinaxodon* from the Triassic and *Morganucodon* from near the Triassic–Jurassic boundary, in which the jaw joint of reptilian type had been functionally replaced by a new one.[^joa] Three stages are widely accepted: an ear still attached to the lower jaw's postdentary bones, one attached through Meckel's cartilage, and a fully detached ear.[^nc] Jurassic mammaliaform fossils reported in 2024 sit in the transition. The shuotheriid *Feredocodon* had a middle ear approaching the mammalian condition, built for hearing, but its post-dentary bones were still attached to the jaw.[^nat24]
 
@@ -30,7 +30,7 @@ Three models frame the argument. The Explosive Model has most of the placental r
 The scale of the clearing is not in dispute: an estimated 76 per cent of all species died out at the boundary.[^reis]
 
 [^uw]: Meng Chen, "Investigating the functional morphology, locomotor diversification, and paleoecology of Mesozoic mammals", University of Washington thesis, [digital.lib.washington.edu](https://digital.lib.washington.edu/researchworks/bitstreams/ce3fd386-aa74-4675-9744-a300cda5a36d/download).
-[^wiki]: [Evolution of mammals](https://en.wikipedia.org/wiki/Evolution_of_mammals), Wikipedia.
+[^mr]: A. Mann and R. R. Reisz, "Antiquity of 'sail-backed' neural spine hyper-elongation in mammal forerunners", *Frontiers in Earth Science* 8 (2020), 83, [doi:10.3389/feart.2020.00083](https://doi.org/10.3389/feart.2020.00083), which calls *Echinerpeton* and *Archaeothyris* from the Pennsylvanian of Nova Scotia the earliest definitive synapsids.
 [^nc]: H. Wang and Y. Wang, "Middle ear innovation in Early Cretaceous eutherian mammals", *Nature Communications* 14 (2023), 6831, [nature.com](https://www.nature.com/articles/s41467-023-42606-7).
 [^joa]: Figure showing an evolutionary series of fossil synapsids (*Dimetrodon*, *Thrinaxodon*, *Morganucodon*), *Journal of Anatomy*, [PMC4718169](https://pmc.ncbi.nlm.nih.gov/articles/PMC4718169/figure/joa12379-fig-0003).
 [^nat24]: F. Mao et al., "Fossils document evolutionary changes of jaw joint to mammalian middle ear", *Nature* 628 (2024), 576–581, [doi:10.1038/s41586-024-07235-0](https://doi.org/10.1038/s41586-024-07235-0).

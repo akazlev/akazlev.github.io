@@ -11,15 +11,15 @@ Arthropods, the animals with jointed legs and external skeletons, are the larges
 
 ## The stem groups
 
-Arthropods belong to Panarthropoda, a proposed clade with two living phyla besides them: Onychophora (velvet worms) and Tardigrada (water bears).[^wikipan] Panarthropods also include extinct marine legged worms called lobopodians, a paraphyletic group.[^wikipan] How the three living phyla are related is unresolved: there are three competing hypotheses, joining arthropods with tardigrades, with onychophorans, or onychophorans with tardigrades.[^wikipan] One review concluded that Onychophora, not Tardigrada, are the closest relatives of arthropods.[^acad]
+Arthropods belong to Panarthropoda, which also holds Onychophora (velvet worms) and Tardigrada (water bears).[^wikipan] All three phyla are thought to descend from Cambrian lobopodians, extinct marine legged worms.[^pnas] How the three are related is contested: morphological data cannot statistically discriminate between the three competing arrangements.[^wikipan] One review concluded that Onychophora, not Tardigrada, are the closest relatives of arthropods.[^acad]
 
 The arthropod stem group is a grade of Cambrian forms that shows the order in which arthropod features appeared. It includes gilled lobopodians, the dinocaridids (such as *Anomalocaris*), fuxianhuiids and canadaspidids.[^acad] The Burgess Shale and similar deposits preserve the stem lineage, which includes the lobopodian *Aysheaia*, *Opabinia*, the radiodonts, the megacheiran *Leanchoilia* and bivalved arthropods such as *Perspicaris*.[^pmcstem] The euarthropod stem lineage dates from the Cambrian, from about 518 million years ago, and includes non-biomineralised groups such as the radiodonts.[^core] See [the Cambrian](/palaeos/palaeozoic/cambrian/).
 
 ## Trilobites
 
-Trilobites were marine arthropods whose bodies had three parts, a head (cephalon), a thorax and a tail (pygidium).[^nhm] They appear suddenly in the Cambrian and diversified into thousands of species through the Palaeozoic.[^nhm] They appear abruptly in the record about 521 million years ago.[^cbio] The first appearance is not simultaneous: the oldest Moroccan trilobite fragments are dated to about 520 million years ago, and about a million years younger than the oldest Siberian ones, so a trilobite first-appearance datum is a poor base for a chronostratigraphic boundary.[^landing] Their closest living relatives are probably the horseshoe crabs.[^cam] They belong to the Artiopoda, which includes many similar but largely unmineralised animals, and the relationship of Artiopoda to other arthropods is uncertain.[^wiki]
+Trilobites were marine arthropods whose bodies had three parts, a head (cephalon), a thorax and a tail (pygidium).[^nhm] They appear suddenly in the Cambrian and diversified into thousands of species through the Palaeozoic.[^nhm] They appear abruptly in the record about 521 million years ago.[^cbio] The first appearance is not simultaneous: the oldest Moroccan trilobite fragments are dated to about 520 million years ago, and about a million years younger than the oldest Siberian ones, so a trilobite first-appearance datum is a poor base for a chronostratigraphic boundary.[^landing] Their closest living relatives are probably the horseshoe crabs.[^cam]
 
-Their decline was long. By the Devonian, all trilobite orders except the Proetida had died out, and the last trilobites disappeared in the end-Permian extinction about 251.9 million years ago.[^wiki] A study of Permian trilobites argues that they met most definitions of "living fossils" while they were still alive.[^front] See [the Permian](/palaeos/palaeozoic/permian/).
+Their decline was long. After the Devonian extinctions the Proetida were probably the only surviving order,[^proet] and the last trilobites disappeared at the end of the Permian, about 252 million years ago.[^amnh] A study of Permian trilobites argues that they met most definitions of "living fossils" while they were still alive.[^front] See [the Permian](/palaeos/palaeozoic/permian/).
 
 ## Chelicerates
 
@@ -50,7 +50,8 @@ The earliest fossils of winged insects are mid-Carboniferous (latest Mississippi
 Arthropods left the sea more than once. Arachnids, myriapods and hexapods each represent a distinct and ancient event of terrestrialisation, and terrestrial isopods are a younger addition.[^front3] In both myriapods and arachnids the molecular dates are in the Cambrian while the oldest fossils are Silurian.[^front3] For the plants and fungi that made the land habitable, see [Plants](/palaeos/plants/).
 
 [^nhm]: [How trilobites conquered prehistoric oceans](https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html), Natural History Museum, London.
-[^wikipan]: [Panarthropoda](https://www.wikipedia.org/wiki/Panarthropod), Wikipedia.
+[^wikipan]: R. Wu, D. Pisani and P. C. J. Donoghue, "The unbearable uncertainty of panarthropod relationships", *Biology Letters* 19 (2023), [doi:10.1098/rsbl.2022.0497](https://doi.org/10.1098/rsbl.2022.0497).
+[^pnas]: PNAS 120(28), e2211251120 (2023), [doi:10.1073/pnas.2211251120](https://doi.org/10.1073/pnas.2211251120), on the origin of tardigrades from Cambrian lobopodians.
 [^acad]: Review of arthropod origins and the stem group, [academia.edu](https://www.academia.edu/15185231).
 [^pmcstem]: Review of the Cambrian euarthropod stem lineage, [PMC6003487](https://pmc.ncbi.nlm.nih.gov/articles/PMC6003487).
 [^core]: Same research line, preprint version, [core.ac.uk](https://core.ac.uk/download/389866464.pdf).
@@ -59,7 +60,8 @@ Arthropods left the sea more than once. Arachnids, myriapods and hexapods each r
 [^schachat]: S. R. Schachat et al., "Illusion of flight? Absence, evidence and the age of winged insects", *Biological Journal of the Linnean Society* 138 (2023), 143-168, [doi:10.1093/biolinnean/blac137](https://doi.org/10.1093/biolinnean/blac137).
 [^misofclock]: Study of winged-insect divergence times, [PMC5154178](https://pmc.ncbi.nlm.nih.gov/articles/PMC5154178).
 [^cam]: [Darwin200 case study on trilobites](https://darwin200.christs.cam.ac.uk/node/62), Christ's College, Cambridge.
-[^wiki]: [Trilobite](https://en.wikipedia.com/wiki/Meraspid), Wikipedia.
+[^proet]: K. J. Jordan-Burmeister, "Global evolutionary relationships of Devonian proetide trilobites", *Journal of Paleontology* 99 (2025), [doi:10.1017/jpa.2025.10163](https://doi.org/10.1017/jpa.2025.10163).
+[^amnh]: [End of the line: the demise of the trilobites](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/trilobite-localities/end-of-the-line-the-demise-of-the-trilobites), American Museum of Natural History.
 [^front]: Study of Permian trilobites as "living fossils", *Frontiers in Ecology and Evolution* (2023), [doi:10.3389/fevo.2023.1166126](https://doi.org/10.3389/fevo.2023.1166126).
 [^ucmp]: [Cheliceramorpha, fossil record](https://ucmp.berkeley.edu/arthropoda/chelicerata/chelicerafr.html), UC Museum of Paleontology, Berkeley.
 [^holtz]: T. R. Holtz Jr., [Arthropoda II lecture notes](https://www.geol.umd.edu/~tholtz/G331/lectures/331arthr2.html), University of Maryland.
