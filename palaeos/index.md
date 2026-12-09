@@ -21,7 +21,11 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 **Time**
 
 - [Reading the time scale](/palaeos/time/reading_the_time_scale.html)
+- [The Ediacaran](/palaeos/time/ediacaran/)
 - [The Cambrian and its explosion](/palaeos/time/cambrian/)
+- [The Ordovician and its extinction](/palaeos/time/ordovician/)
+- [The Devonian and its extinctions](/palaeos/time/devonian/)
+- [The Carboniferous](/palaeos/time/carboniferous/)
 - [The Permian and the end-Permian extinction](/palaeos/time/permian/)
 - [The end-Cretaceous extinction](/palaeos/time/cretaceous/)
 
