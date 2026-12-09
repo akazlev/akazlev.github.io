@@ -1,0 +1,37 @@
+---
+layout: page
+title: Palaeos
+---
+
+Palaeos is a set of short essays on the history of life on Earth. It is not a catalogue of taxa. Each essay follows one story, such as an origin, a radiation or an extinction, and then sends the reader to the best in-depth material elsewhere.
+
+The first Palaeos was a large site written by several authors. This one is new, written from scratch, and none of the old text is reused. It is small on purpose: text, a few thumbnails, and links.
+
+## How the site is organised
+
+- **Time**: the history of Earth and life, period by period.
+- **Life**: the major groups of organisms, told through their transitions and radiations.
+- **How we know**: fossils, dating, and the methods behind the stories.
+- **Links**: external sources, each checked before it was added.
+
+Groups below the level of the major clades appear as terms inside the essays. For their detail, the essays link to databases such as the Paleobiology Database and the Open Tree of Life.
+
+## Seed essays
+
+**Time**
+
+- [Reading the time scale](/palaeos/time/reading_the_time_scale.html)
+- [The Cambrian and its explosion](/palaeos/time/cambrian/)
+- [The Permian and the end-Permian extinction](/palaeos/time/permian/)
+
+**Life**
+
+- [Tetrapods leave the water](/palaeos/life/tetrapods.html)
+
+**Links**
+
+- [External links](/palaeos/links/)
+
+More essays will be added section by section. A companion Substack, [Life Through Deep Time](https://lifethroughdeeptime.substack.com/), carries related writing (external link).
+
+*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*

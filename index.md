@@ -13,5 +13,6 @@ Independent philosopher and writer. Evolutionary panpsychism, esotericism, human
 - [Substack: Palaeos](https://lifethroughdeeptime.substack.com/) (external link)
 - [Academia edu](https://independent.academia.edu/MKazlev) (external link)
 - [Kheper net](/kheper.html) - restored and enlarged
+- [Palaeos](/palaeos/) - new essays on the history of life (in progress)
   
 (more to be added)
