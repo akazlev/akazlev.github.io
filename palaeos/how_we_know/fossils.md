@@ -13,7 +13,7 @@ Seilacher distinguished two kinds of Lagerstätte (a deposit unusually rich in i
 
 ## They are not evenly spread
 
-Konservat-Lagerstätten are unevenly distributed through time and space, which suggests that global phenomena play a key role in exceptional preservation.[^mus] One review concluded that conditions favouring exceptional preservation declined worldwide during the early Paleozoic, and that afterwards it rarely occurred in open-marine settings.[^mus] A related review stresses that Ediacaran, Cambrian and Early Ordovician deposits are over-represented, and that some modes of fossilisation of that age (called anactualistic) no longer occur at all.[^gd] See [the Cambrian](/palaeos/time/cambrian/) for the best-known case.
+Konservat-Lagerstätten are unevenly distributed through time and space, which suggests that global phenomena play a key role in exceptional preservation.[^mus] One review concluded that conditions favouring exceptional preservation declined worldwide during the early Paleozoic, and that afterwards it rarely occurred in open-marine settings.[^mus] A related review stresses that Ediacaran, Cambrian and Early Ordovician deposits are over-represented, and that some modes of fossilisation of that age (called anactualistic) no longer occur at all.[^gd] See [the Cambrian](/palaeos/palaeozoic/cambrian/) for the best-known case.
 
 ## Anoxia
 
