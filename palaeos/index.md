@@ -35,6 +35,8 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 
 **Life**
 
+- [The oldest life and the oxygen revolution](/palaeos/life/early_life.html)
+- [Eukaryotes - the great merger](/palaeos/life/eukaryotes.html)
 - [Tetrapods leave the water](/palaeos/life/tetrapods.html)
 - [Birds from dinosaurs](/palaeos/life/birds.html)
 - [The rise of mammals](/palaeos/life/mammals.html)
