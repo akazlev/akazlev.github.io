@@ -21,12 +21,36 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 **Time**
 
 - [Reading the time scale](/palaeos/time/reading_the_time_scale.html)
+- [The Ediacaran](/palaeos/time/ediacaran/)
 - [The Cambrian and its explosion](/palaeos/time/cambrian/)
+- [The Ordovician and its extinction](/palaeos/time/ordovician/)
+- [The Silurian](/palaeos/time/silurian/)
+- [The Devonian and its extinctions](/palaeos/time/devonian/)
+- [The Carboniferous](/palaeos/time/carboniferous/)
 - [The Permian and the end-Permian extinction](/palaeos/time/permian/)
+- [The Triassic and its extinction](/palaeos/time/triassic/)
+- [The Jurassic](/palaeos/time/jurassic/)
+- [The end-Cretaceous extinction](/palaeos/time/cretaceous/)
+- [The Paleogene and the thermal maximum](/palaeos/time/paleogene/)
+- [The Neogene](/palaeos/time/neogene/)
+- [The Quaternary](/palaeos/time/quaternary/)
 
 **Life**
 
+- [The oldest life and the oxygen revolution](/palaeos/life/early_life.html)
+- [Eukaryotes - the great merger](/palaeos/life/eukaryotes.html)
+- [Fishes and the origin of jaws](/palaeos/life/fishes.html)
 - [Tetrapods leave the water](/palaeos/life/tetrapods.html)
+- [Plants, fungi and the greening of the land](/palaeos/life/plants_fungi.html)
+- [Birds from dinosaurs](/palaeos/life/birds.html)
+- [The rise of mammals](/palaeos/life/mammals.html)
+- [Hominins and the many kinds of human](/palaeos/life/hominins.html)
+
+**How we know**
+
+- [Dating the past](/palaeos/how_we_know/dating.html)
+- [Why the fossil record is lumpy](/palaeos/how_we_know/fossils.html)
+- [Reading a family tree](/palaeos/how_we_know/cladistics.html)
 
 **Links**
 
@@ -34,4 +58,4 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 
 More essays will be added section by section. A companion Substack, [Life Through Deep Time](https://lifethroughdeeptime.substack.com/), carries related writing (external link).
 
-*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*

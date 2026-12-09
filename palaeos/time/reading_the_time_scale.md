@@ -43,4 +43,4 @@ For that reason the essays here give ages to the precision the evidence supports
 [^ver]: K. M. Cohen, D. A. T. Harper, P. L. Gibbard and N. Car, "The ICS International Chronostratigraphic Chart this decade", *Episodes* 48 (2025), 105–115, [doi:10.18814/epiiugs/2025/025001](https://doi.org/10.18814/epiiugs/2025/025001). Year and month of a release make up the chart version number.
 [^news]: ICS, "ICS International Chronostratigraphic Chart receives update 2026/06", [stratigraphy.org/news/156](https://stratigraphy.org/news/156).
 
-*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
