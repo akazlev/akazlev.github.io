@@ -5,7 +5,7 @@ title: Dating the Past
 
 *[Back to Palaeos](/palaeos/).*
 
-Every number on the [geological time scale](/palaeos/time/reading_the_time_scale.html) rests on two kinds of evidence that check each other. Fossils say which rocks are older or younger than which. Radioactive decay says how many years ago a particular layer formed. Neither works alone.
+Every number on the [geological time scale](/palaeos/how_we_know/time_scale.html) rests on two kinds of evidence that check each other. Fossils say which rocks are older or younger than which. Radioactive decay says how many years ago a particular layer formed. Neither works alone.
 
 ## Fossils: order without numbers
 
@@ -21,13 +21,13 @@ The technique used for the best results is chemical abrasion, isotope dilution, 
 
 Three limits recur in the essays on this site.
 
-- **Ash is rare where you need it.** Radioisotopic dates are scarce in some key intervals. The condensed-or-protracted argument over the [Cambrian explosion](/palaeos/time/cambrian/) is partly an argument about how few dated ash beds there are.[^wood]
+- **Ash is rare where you need it.** Radioisotopic dates are scarce in some key intervals. The condensed-or-protracted argument over the [Cambrian explosion](/palaeos/palaeozoic/cambrian/) is partly an argument about how few dated ash beds there are.[^wood]
 - **A date can be a limit, not an age.** The Chengjiang fossils have no dateable rock of their own, so their age comes from zircons carried into the sediment from older rocks. The youngest of these gives a maximum age of about 518 million years, not a depositional age.[^yang]
 - **Zircon grows over time.** With modern precision, zircons in a single magma are seen to have crystallised over an extended period, so the age of the grain can differ from the age of the eruption that deposited it.[^egu]
 
 ## An example: the end-Permian extinction
 
-The timing of the [end-Permian extinction](/palaeos/time/permian/) shows what the method can do. U–Pb dates on ash beds at Meishan, China, allowed the extinction interval to be bounded at about 60 thousand years, give or take 48 thousand.[^mit] The same method dated the Siberian Traps lavas, which showed that the eruptions overlapped the extinction.[^burgess]
+The timing of the [end-Permian extinction](/palaeos/palaeozoic/permian/) shows what the method can do. U–Pb dates on ash beds at Meishan, China, allowed the extinction interval to be bounded at about 60 thousand years, give or take 48 thousand.[^mit] The same method dated the Siberian Traps lavas, which showed that the eruptions overlapped the extinction.[^burgess]
 
 [^icgc]: Institut Cartogràfic i Geològic de Catalunya, [International Chronostratigraphic Chart](https://www.icgc.cat/en/Public-Administration-and-Enterprises/Services/Geologia/Geologic-time-charts/International-Chronostratigraphic-Chart), foreword: the scale rests on standardised stratigraphic units such as the *Hildoceras bifrons* ammonite zone.
 [^unige]: A. N. Paul and U. Schaltegger, "High-precision calibration of the Early to Middle Triassic timescale with U–Pb on volcanic zircon", University of Geneva, [unige.ch](https://unige.ch/paleoc4/projects/high-precision-calibration-middle-triassic-timescale-u-pb-volcanic-zircon).

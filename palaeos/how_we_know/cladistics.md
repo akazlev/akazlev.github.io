@@ -21,7 +21,7 @@ A **synapomorphy** is a shared derived trait that defines a clade. A trait that 
 
 ## Why it matters for popular names
 
-Many familiar names are paraphyletic. "Reptilia" in the old sense meant the scaly descendants of the first amniotes, leaving out the feathered diapsid and furry synapsid relatives.[^mun] The same problem comes up in the [tetrapod](/palaeos/life/tetrapods.html), [bird](/palaeos/life/birds.html) and [mammal](/palaeos/life/mammals.html) essays. Under the Hennigian system, only monophyletic groups should be formally named.[^mishler]
+Many familiar names are paraphyletic. "Reptilia" in the old sense meant the scaly descendants of the first amniotes, leaving out the feathered diapsid and furry synapsid relatives.[^mun] The same problem comes up in the [tetrapod](/palaeos/vertebrates/tetrapods/), [bird](/palaeos/vertebrates/birds/) and [mammal](/palaeos/vertebrates/mammals/) essays. Under the Hennigian system, only monophyletic groups should be formally named.[^mishler]
 
 ## Stem and crown
 
@@ -35,7 +35,7 @@ This explains a confusing detail in the literature. Crown-Aves and Crown-Mammali
 
 ## Where the detail lives
 
-This site names only major clades. For the full tree of any group, use the [Open Tree of Life](/palaeos/links/) or the Paleobiology Database. A tree is a hypothesis: different data, such as the morphology versus the molecules in [the jawless fish debate](/palaeos/life/fishes.html), can give different trees.
+This site names only major clades. For the full tree of any group, use the [Open Tree of Life](/palaeos/links/) or the Paleobiology Database. A tree is a hypothesis: different data, such as the morphology versus the molecules in [the jawless fish debate](/palaeos/vertebrates/fishes/), can give different trees.
 
 [^ucmp]: [Phylogenetics, the science of who's related to who](https://ucmp.berkeley.edu/IB181/VPL/Phylo/Phylo2.html), UC Museum of Paleontology, Berkeley.
 [^wiki]: [Cladistics](https://www.wikipedia.org/wiki/Cladist), Wikipedia.
