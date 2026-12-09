@@ -27,8 +27,8 @@ Because this is such a large project, it will likely be a while before all the p
 **Esotericism and occultism**
 
 - [Introduction to Esotericism](/esotericism/introduction.html) - short general intro essay
-- [Western esotericism](/western_esotericism/) – Neoplatonism, Gnosticism, Hermeticism, theosophy, Gurdjieff and more
-- [Occultism](/occultism/) – Thelema, chaos magic, Théon and the cosmic philosophy
+- [Western esotericism](/western_esotericism/) – Neoplatonism, Gnosticism, Hermeticism, Theosophy, Gurdjieff, and more
+- [Occultism](/occultism/) – Théon and the cosmic philosophy, Thelema, Chaos Magic
 - [Sri Aurobindo and the Mother](/aurobindo/)
 - [Jewish mysticism](/jewish_mysticism/) – the Zohar, Luria, and the Christian and Hermetic Kabbalah
 - [Islamic esotericism](/islamic_esotericism/) – Sufism, Suhrawardi, Corbin, Ismailism
