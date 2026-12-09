@@ -43,4 +43,4 @@ Explanations include rising oxygen, changes in ocean chemistry, the evolution of
 [^wood]: "Cambrian explosion condensed: High-precision geochronology of the lower Wood Canyon Formation, Nevada", *PNAS* 120 (30), e2301478120 (2023), [doi:10.1073/pnas.2301478120](https://doi.org/10.1073/pnas.2301478120).
 [^morris]: S. Conway Morris, "Darwin's dilemma: the realities of the Cambrian 'explosion'", *Philosophical Transactions of the Royal Society B* 361 (2006), 1069–1083, [doi:10.1098/rstb.2006.1846](https://doi.org/10.1098/rstb.2006.1846).
 
-*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*

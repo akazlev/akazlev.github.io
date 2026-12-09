@@ -42,4 +42,4 @@ The older reading and the newer one differ on one point: whether the transition 
 [^lucas]: S. G. Lucas, "Thinopus and a critical review of Devonian tetrapod footprints", *Ichnos* (2015), as reviewed in the Wikipedia article cited above.
 [^pmc]: M. Friedman and M. D. Brazeau, "Sequences, stratigraphy and scenarios: what can we say about the fossil record of the earliest tetrapods?", *Proceedings of the Royal Society B* 278 (2011), 432–439, [doi:10.1098/rspb.2010.1321](https://doi.org/10.1098/rspb.2010.1321).
 
-*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; awaiting review by M Alan Kazlev.*
+*New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
