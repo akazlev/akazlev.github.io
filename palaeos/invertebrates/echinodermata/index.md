@@ -18,7 +18,7 @@ The strangest early echinoderms are the carpoids: flattened, non-radial forms th
 - Carpoids as a bilateral stage. They are the bilateral precursors from which radial echinoderms arose, which is the reading of the analyses above.[^oxford][^zamora]
 - Carpoids as derived. Two papers argue that they are blastozoans (stemmed echinoderms with arms) that lost radial symmetry when they became mobile on the seafloor, that pentaradial symmetry is the ancestral condition, and that larval forms are not represented in the fossil record.[^par1][^par2]
 
-I have not resolved this, and the sources do not.
+The question is unsettled.
 
 ## Crinoids
 
