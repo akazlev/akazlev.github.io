@@ -37,6 +37,7 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 
 - [Tetrapods leave the water](/palaeos/life/tetrapods.html)
 - [Birds from dinosaurs](/palaeos/life/birds.html)
+- [The rise of mammals](/palaeos/life/mammals.html)
 
 **How we know**
 
