@@ -38,7 +38,7 @@ This explains a confusing detail in the literature. Crown-Aves and Crown-Mammali
 This site names only major clades. For the full tree of any group, use the [Open Tree of Life](/palaeos/links/) or the Paleobiology Database. A tree is a hypothesis: different data, such as the morphology versus the molecules in [the jawless fish debate](/palaeos/vertebrates/fishes/), can give different trees.
 
 [^ucmp]: [Phylogenetics, the science of who's related to who](https://ucmp.berkeley.edu/IB181/VPL/Phylo/Phylo2.html), UC Museum of Paleontology, Berkeley.
-[^wiki]: [Cladistics](https://www.wikipedia.org/wiki/Cladist), Wikipedia.
+[^wiki]: W. Hennig, *Phylogenetic Systematics*, trans. D. D. Davis and R. Zangerl (Urbana: University of Illinois Press, 1966); [publisher's page](https://press.uillinois.edu/books/?id=p068140).
 [^merck]: J. Merck, [The pattern of evolution, phylogenetic systematics review](https://www.geol.umd.edu/~jmerck/geol431/lectures/d03phylo.html), University of Maryland.
 [^uwo]: [Taxon structure](https://instruct.uwo.ca/biology/489a/Apes.htm), University of Western Ontario.
 [^mun]: [Principles of systematics review](https://mun.ca/biology/scarr/4250_Principles_of_Systematics_Review.html), Memorial University of Newfoundland.
@@ -46,6 +46,6 @@ This site names only major clades. For the full tree of any group, use the [Open
 [^crown]: [Crown group](https://en.wikipedia.org/wiki/Crown_group), Wikipedia.
 [^bj]: G. E. Budd and S. Jensen, "A critical reappraisal of the fossil record of the bilaterian phyla", *Biological Reviews* 75 (2000), 253-295, [doi:10.1017/S000632310000548X](https://doi.org/10.1017/S000632310000548X). It applies stem- and crown-group concepts strictly to phyla.
 [^arch]: X. Xu et al., "An Archaeopteryx-like theropod from China and the origin of Avialae", *Nature* 475 (2011), 465–470; and P. Godefroit et al., "A Jurassic avialan dinosaur from China resolves the early phylogenetic history of birds", *Nature* 498 (2013), [doi:10.1038/nature12168](https://doi.org/10.1038/nature12168).
-[^crown2]: [Crown group](https://wikipedia.com/wiki/Plesion), Wikipedia, section on crown-group content.
+[^crown2]: [Crown group](https://en.wikipedia.org/wiki/Crown_group), Wikipedia, section on crown-group content.
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
