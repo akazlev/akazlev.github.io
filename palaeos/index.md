@@ -20,6 +20,6 @@ The first Palaeos was a large site written by several authors. This one is new, 
 
 Groups below the level of the major clades appear as terms inside the essays. For their detail, the essays link to databases such as the Paleobiology Database and the Open Tree of Life.
 
-More essays will be added section by section. A companion Substack, [Life Through Deep Time](https://lifethroughdeeptime.substack.com/), carries related writing (external link).
+More essays will be added section by section. A companion Substack, [Life Through Deep Time](https://lifethroughdeeptime.substack.com/), carries related writing (external link), this is a slower work in progress.
 
-*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
+*New section. Drafts prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised, this page edited, by M Alan Kazlev. Uploaded 9 December 2026*
