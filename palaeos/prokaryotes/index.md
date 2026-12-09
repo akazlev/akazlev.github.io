@@ -11,7 +11,7 @@ Life began on a planet about 4.5 billion years old, and it began early. How earl
 
 ## The oldest traces
 
-Life emerged soon after the Earth coalesced, but exactly how soon is hotly contested. Claims exist for microbial mats in 3.7-billion-year-old rocks in Greenland and for an even older formation in Quebec, but these are not widely accepted.[^cbs] The oldest stromatolites that scientists generally agree were made by living organisms are 3.43 billion years old, from the Strelley Pool Formation of Western Australia.[^sa]
+Life emerged soon after the Earth coalesced, but exactly how soon is hotly contested. Claims exist for microbial mats in 3.7-billion-year-old rocks in Greenland and for an even older formation in Quebec, but these are not widely accepted.[^cbs] The oldest stromatolites that scientists generally agree were made by living organisms are 3.43 billion years old, from the Strelley Pool Formation of Western Australia.[^allwood]
 
 Slightly older are the stromatolites of the Dresser Formation in the Pilbara, 3.48 billion years old. Whether they are biological was disputed for decades. A detailed re-examination concluded that they were formed by early life, as photosynthetic microbial mats in a shallow lagoon.[^nhm] Their setting is also in question. Some Dresser stromatolites grew around terrestrial hot springs, whereas the lowermost horizons show influence from marine influxes.[^gla] The rocks contain microbial palisade fabrics and gas bubbles preserved in what appears to be the mineralised slime of the microbes.[^nc] The Dresser Formation was deposited in a volcanic caldera, with strong hydrothermal circulation.[^nc]
 
@@ -26,7 +26,7 @@ The details are argued. Sulfur isotopes in 2.71-billion-year-old shales from Ont
 What came next was the rise of cells with nuclei and mitochondria. See [Eukaryotes: the great merger](/palaeos/protists/).
 
 [^cbs]: [Scientists may have found the oldest evidence of life on Earth](https://www.cbsnews.com/news/oldest-evidence-of-life-on-earth-possibly-found-australian-rocks), CBS News.
-[^sa]: [These mysterious rocks are the oldest evidence of life on Earth](https://www.sciencealert.com/these-mysterious-rocks-are-the-oldest-evidence-of-life-on-earth-scientists-say), ScienceAlert; and [3.5 billion-year-old rock structures](https://livescience.com/oldest-stromatolites-australia), *Live Science*.
+[^allwood]: A. C. Allwood, M. R. Walter, B. S. Kamber, C. P. Marshall and I. W. Burch, "Stromatolite reef from the Early Archaean era of Australia", *Nature* 441 (2006), 714–718, [doi:10.1038/nature04764](https://doi.org/10.1038/nature04764). The authors describe the structures as of "probable biological origin"; the debate over biogenicity continues.
 [^nhm]: [The oldest evidence of life on Earth could help us discover ancient life on Mars](https://www.nhm.ac.uk/discover/news/2022/november/oldest-evidence-life-earth-could-help-discover-ancient-life-mars.html), Natural History Museum, London, on K. Hickman-Lewis et al., *Geology* 51 (2023), 33–38, [doi:10.1130/G50390.1](https://doi.org/10.1130/G50390.1).
 [^gla]: Hickman-Lewis et al. (2023), as above, [eprints.gla.ac.uk](https://eprints.gla.ac.uk/285805/1/285805.pdf).
 [^nc]: Study of the 3.48 Ga Dresser Formation hot-spring setting, *Nature Communications* (2017), [doi:10.1038/ncomms15263](https://doi.org/10.1038/ncomms15263).

@@ -15,7 +15,7 @@ By the Late Devonian, plants and insects were established on land. Plants had li
 
 ## Two extinctions
 
-The Kellwasser event, also called the Frasnian–Famennian extinction, took place about 372 million years ago.[^smart] It is one of the "big five" Phanerozoic crises. Overall about 19 per cent of families and 50 per cent of genera are estimated to have disappeared, although the severity is contested.[^wiki] The extinction seems to have affected marine life mainly, with brachiopods, trilobites and the reef-builders hit hardest; the reef-builders almost completely disappeared.[^epfl] The placoderms, armoured fishes, were hit hard and finally died out in the second event.[^wiki]
+The Kellwasser event, also called the Frasnian–Famennian extinction, took place about 372 million years ago.[^smart] It is one of the "big five" Phanerozoic crises. Overall about 19 per cent of families and 50 per cent of genera are estimated to have disappeared, although the severity is contested.[^wiki] Tabulate and rugose corals and stromatoporoid sponges had been the main reef builders of the Middle Palaeozoic, and reef building stopped nearly everywhere at the extinction.[^reef] Brachiopods were also hard hit.[^racki] The placoderms, armoured fishes, were hit hard and finally died out in the second event.[^wiki]
 
 The Hangenberg event, or end-Devonian extinction, came about 359 million years ago, at the end of the Famennian and so at the end of the Devonian.[^wiki2]
 
@@ -28,8 +28,9 @@ The Hangenberg event hit the plants too. Malformed spores from East Greenland sh
 [^chart]: ICS International Chronostratigraphic Chart, version 2026/06, [PDF](https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf). The base of the Devonian is 419.62 ±1.36 Ma and the base of the Carboniferous 358.86 ±0.19 Ma.
 [^wiki]: [Late Devonian mass extinction](https://en.wikipedia.org/wiki/Late_Devonian_mass_extinction), Wikipedia, and [Kellwasser event](https://en.wikipedia.org/wiki/Kellwasser_event).
 [^wiki2]: [Hangenberg event](https://en.wikipedia.org/wiki/Hangenberg_event), Wikipedia.
+[^reef]: Review of Devonian reef builders and the Frasnian-Famennian extinction, *Paleontological Society Papers*, [Cambridge](https://www.cambridge.org/core/product/identifier/S1089332600002424/type/journal_article).
+[^racki]: G. Racki, "The Frasnian-Famennian brachiopod extinction events: a preliminary review", *Acta Palaeontologica Polonica* 43 (1998), [PDF](https://app.pan.pl/archive/published/app43/app43-395.pdf).
 [^smart]: M. S. Smart et al., "The expansion of land plants during the Late Devonian contributed to the marine mass extinction", *Communications Earth & Environment* (2023), [doi:10.1038/s43247-023-01087-8](https://doi.org/10.1038/s43247-023-01087-8).
-[^epfl]: "Late Devonian extinction", EPFL GraphSearch, [graphsearch.epfl.ch](https://graphsearch.epfl.ch/concept/1350609).
 [^hg]: Mercury-isotope study of Late Devonian ocean redox, *Earth and Planetary Science Letters* (2023), [par.nsf.gov](https://par.nsf.gov/servlets/purl/10424007).
 [^algeo]: T. J. Algeo and S. E. Scheckler, "'Rooted' in the evolution of vascular land plants?", *GSA Today* 5 (3) (1995), [geosociety.org](https://Geosociety.org/gsatoday/archive/5/3/pdf/i1052-5173-5-3-sci.pdf).
 [^marshall]: J. E. A. Marshall, J. Lakin, I. Troth and S. M. Wallace-Johnson, "UV-B radiation was the Devonian–Carboniferous boundary terrestrial extinction kill mechanism", *Science Advances* 6 (22) (2020), eaba0768, [doi:10.1126/sciadv.aba0768](https://doi.org/10.1126/sciadv.aba0768).

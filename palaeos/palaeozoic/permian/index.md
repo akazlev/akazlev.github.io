@@ -15,13 +15,13 @@ Estimates of the loss depend on the method and the data set, and the range is wi
 
 - More than 90 per cent of marine species and 75 per cent of terrestrial species, in an extinction interval of at most about 61 thousand years (±48 thousand).[^burgess]
 - 81 to 94 per cent of marine species and about 70 per cent of terrestrial vertebrate families.[^corso]
-- More than 96 per cent of marine species and about 70 per cent of land species, including the largest insects known, in the widely quoted summary from the MIT group that dated the event.[^mit]
+- More than 96 per cent of marine species and about 70 per cent of land species, including the largest insects known, in the widely quoted summary from the MIT group that dated the event (a university press release, not the paper itself).[^mit]
 
 All of these accounts agree that this was the largest extinction in the history of animals, and that it was geologically abrupt.
 
 ## The Siberian Traps
 
-The leading explanation is volcanic. The Siberian Traps are the remains of the largest continental volcanic event in Earth's history.[^mit2] High-precision uranium–lead dating of the lava flows, sills and explosively erupted rocks indicates that about two-thirds of the lava and pyroclastic volume erupted over roughly 300 thousand years, before and during the extinction, and that the rest continued for at least 500 thousand years afterwards.[^burgess2] The timing fits a trigger. The proposed chain of effects runs through a disrupted carbon cycle, abnormally high air and sea temperatures, and an increasingly acidic ocean.[^mit2]
+The leading explanation is volcanic. The Siberian Traps are the remains of a huge continental volcanic event. High-precision uranium–lead dating of the lava flows, sills and explosively erupted rocks indicates that about two-thirds of the lava and pyroclastic volume erupted over roughly 300 thousand years, before and during the extinction, and that the rest continued for at least 500 thousand years afterwards.[^burgess2] The timing fits a trigger. The proposed kill mechanisms include ocean anoxia, high atmospheric carbon dioxide and high temperatures.[^burgess14]
 
 The same study suggests a further role for the magmatism: that it helped suppress the biotic recovery in the Triassic.[^burgess]
 
@@ -42,7 +42,7 @@ These need not be contradictory, since different regions and records are involve
 [^burgess]: S. D. Burgess and S. A. Bowring, "High-precision geochronology confirms voluminous magmatism before, during, and after Earth's most severe extinction", *Science Advances* 1 (7) (2015), e1500470, [doi:10.1126/sciadv.1500470](https://doi.org/10.1126/sciadv.1500470).
 [^corso]: J. Dal Corso, H. Song et al., "Environmental crises at the Permian–Triassic mass extinction", *Nature Reviews Earth & Environment* 3 (2022), 197–214, [doi:10.1038/s43017-021-00259-4](https://doi.org/10.1038/s43017-021-00259-4).
 [^mit]: MIT News, "An extinction in the blink of an eye", 10 February 2014, [news.mit.edu](https://news.mit.edu/2014/an-extinction-in-the-blink-of-an-eye-0210.html).
-[^mit2]: MIT News, "Siberian Traps likely culprit for end-Permian extinction", 16 September 2015, [news.mit.edu](https://news.mit.edu/2015/siberian-traps-end-permian-extinction-0916).
+[^burgess14]: S. D. Burgess, S. Bowring and S.-z. Shen, "High-precision timeline for Earth's most severe extinction", *PNAS* 111 (2014), [PMC3948271](https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271).
 [^burgess2]: Burgess and Bowring (2015), as above: about two-thirds of the total lava and pyroclastic volume erupted before and concurrent with the extinction.
 [^sciadv]: "The terrestrial end-Permian mass extinction in the paleotropics postdates the marine extinction", *Science Advances* 10 (5) (2024), eadi7284, [doi:10.1126/sciadv.adi7284](https://doi.org/10.1126/sciadv.adi7284).
 

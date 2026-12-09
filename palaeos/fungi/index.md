@@ -11,9 +11,9 @@ Fungi are a kingdom of their own, closer to animals than to plants. They are dec
 
 ## How old are fungi?
 
-Molecular clocks put the common ancestor of living fungi at about a billion years ago.[^wef] Until recently the oldest fossils were only about 400 million years old.[^wef] Fungi have been supplying land plants with phosphorus and other minerals for perhaps 500 million years.[^berbee]
+Molecular clocks put the common ancestor of living fungi at about a billion years ago. Until 2019 the oldest unambiguous fungal fossils were only about 400 million years old.[^loron] Fungi have been supplying land plants with phosphorus and other minerals for perhaps 500 million years.[^berbee]
 
-In 2019 Loron and colleagues described *Ourasphaira giraldae*, microfossils from the Grassy Bay Formation of Arctic Canada, dated to about 1,000 to 900 million years ago. They resemble modern hyphae and spores and have walls containing chitin.[^laurentian][^wef] If they are fungi, they are more than half a billion years older than earlier unambiguous fungi and agree with the clocks.[^moore] The identification rests on form and wall chemistry, and one account allows that they could belong to an unknown branch of fungus-like organisms.[^moore] A review of early fungi accepts them as a billion-year-old fungus.[^berbee]
+In 2019 Loron and colleagues described *Ourasphaira giraldae*, microfossils from the Grassy Bay Formation of Arctic Canada, dated to about 1,000 to 900 million years ago. They resemble modern hyphae and spores and have walls containing chitin.[^loron] If they are fungi, they are more than half a billion years older than earlier unambiguous fungi and agree with the clocks.[^moore] The identification rests on form and wall chemistry, and one account allows that they could belong to an unknown branch of fungus-like organisms.[^moore] A review of early fungi accepts them as a billion-year-old fungus.[^berbee]
 
 ## Rhynie and its fungi
 
@@ -24,8 +24,7 @@ The Early Devonian Rhynie chert of Scotland preserves plants, animals and microb
 *Prototaxites* is the largest organism of the early land. Its fossils, some of tree-trunk size, were found in Canadian Lower Devonian rocks in 1859.[^proto1] It ranges from the late Silurian to the Late Devonian, 420 to 370 million years ago, and was the largest terrestrial organism for much of that time, until large trees overtook it in the Middle to Late Devonian.[^proto2] The debate is old. Two hypotheses remain: it was a fungus, or a member of an entirely extinct lineage.[^proto2] A recent study of *Prototaxites taiti* from the Rhynie chert found it chemically distinct from fungi of its time and structurally distinct from all known fungi.[^proto2]
 
 [^moore]: [Fossil fungi](https://davidmoore.org.uk/21st_Century_Guidebook_to_Fungi_PLATINUM/Ch02_07.htm), in *21st Century Guidebook to Fungi*, David Moore and others.
-[^wef]: [This billion-year-old fungus could reveal how life migrated to land](https://weforum.org/stories/2019/05/scientists-found-a-billion-year-old-fungus-and-it-could-change-our-understanding-of-how-life-migrated-to-land), World Economic Forum (2019), on Loron and others, *Nature* (2019).
-[^laurentian]: [Ourasphaira giraldae](https://laurentian.ca/node/7030), Laurentian University.
+[^loron]: C. C. Loron, C. François, R. H. Rainbird, E. C. Turner, S. Borensztajn and E. J. Javaux, "Early fungi from the Proterozoic era in Arctic Canada", *Nature* 570 (2019), 232–235, [doi:10.1038/s41586-019-1217-0](https://doi.org/10.1038/s41586-019-1217-0).
 [^berbee]: Review of the early fungal record, [Muséum national d'Histoire naturelle copy](https://isyeb.mnhn.fr/sites/isyeb/files/atoms/files/2021/02/174a.pdf).
 [^rh]: Fungal fossils of the Rhynie chert, from the discussion-meeting issue "The Rhynie cherts: our earliest terrestrial ecosystem revisited", [PMC5745336](https://pmc.ncbi.nlm.nih.gov/articles/PMC5745336).
 [^ken]: Review of the Palaeozoic land plant record, [PMC3248713](https://pmc.ncbi.nlm.nih.gov/articles/PMC3248713/).

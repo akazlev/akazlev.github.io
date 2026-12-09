@@ -25,7 +25,7 @@ Many familiar names are paraphyletic. "Reptilia" in the old sense meant the scal
 
 ## Stem and crown
 
-Fossils pose a particular problem: an extinct animal may belong to a group without having all its features. The terms "crown" and "stem" group were coined by R. P. S. Jefferies in 1979, and became common after Graham Budd and Sören Jensen reintroduced them in 2000.[^crown] The crown group is the last common ancestor of all living members of a clade plus all its descendants, living or extinct, so the dodo is in the bird crown group even though it is extinct.[^fandom] The stem group is made up of extinct relatives that branched off earlier, and so always lacks one or more features present at the base of the crown group.[^fandom] *Archaeopteryx* is usually treated as a stem-group bird.[^fossil] Its placement is disputed (see the caption below).
+Fossils pose a particular problem: an extinct animal may belong to a group without having all its features. The terms "crown" and "stem" group were coined by R. P. S. Jefferies in 1979, and became common after Graham Budd and Sören Jensen reintroduced them in 2000.[^crown] The crown group is the last common ancestor of all living members of a clade plus all its descendants, living or extinct, so the dodo is in the bird crown group even though it is extinct. The stem group is made up of extinct relatives that branched off earlier, and so always lacks one or more features present at the base of the crown group.[^bj] *Archaeopteryx* is usually treated as a stem-group bird, though its placement is disputed (see the caption below and [Birds](/palaeos/vertebrates/birds/)).
 
 <p><img src="/palaeos/images/stem_crown.svg" alt="A family tree. Crocodiles branch off first. Next the extinct Archaeopteryx branches off along the stem lineage of birds. The remaining branches, palaeognaths, ducks and chickens, and neoaves, form the crown group of living birds." style="max-width:100%;height:auto"></p>
 
@@ -44,8 +44,7 @@ This site names only major clades. For the full tree of any group, use the [Open
 [^mun]: [Principles of systematics review](https://mun.ca/biology/scarr/4250_Principles_of_Systematics_Review.html), Memorial University of Newfoundland.
 [^mishler]: B. D. Mishler, [Evolution lecture 4, phylogenetic analysis (cladistics)](https://ib.berkeley.edu/courses/bio1b/evolutionfall07/pdfs/Mishler4_Cladistics.pdf), University of California, Berkeley.
 [^crown]: [Crown group](https://en.wikipedia.org/wiki/Crown_group), Wikipedia.
-[^fandom]: [Crown group](https://fossil.fandom.com/wiki/Crown_group), Fossil Wiki.
-[^fossil]: [Stem group](https://fossil.fandom.com/wiki/Stem_group), Fossil Wiki.
+[^bj]: G. E. Budd and S. Jensen, "A critical reappraisal of the fossil record of the bilaterian phyla", *Biological Reviews* 75 (2000), 253-295, [doi:10.1017/S000632310000548X](https://doi.org/10.1017/S000632310000548X). It applies stem- and crown-group concepts strictly to phyla.
 [^arch]: X. Xu et al., "An Archaeopteryx-like theropod from China and the origin of Avialae", *Nature* 475 (2011), 465–470; and P. Godefroit et al., "A Jurassic avialan dinosaur from China resolves the early phylogenetic history of birds", *Nature* 498 (2013), [doi:10.1038/nature12168](https://doi.org/10.1038/nature12168).
 [^crown2]: [Crown group](https://wikipedia.com/wiki/Plesion), Wikipedia, section on crown-group content.
 

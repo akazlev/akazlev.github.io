@@ -27,9 +27,9 @@ The best-known early fossils changed a standard picture. Before the discovery of
 
 ## The Age of Fishes
 
-By the start of the Devonian all major groups of jawed fishes had appeared.[^si] Arthrodires, the jointed-neck placoderms, make up about 60 per cent of known placoderm species.[^si] Armoured placoderms such as *Dunkleosteus* and lobe-finned fishes dominated the waters, while ray-finned fishes, sharks and tetrapods were in the minority.[^uc]
+By the start of the Devonian all major groups of jawed fishes had appeared.[^si] Arthrodires, the jointed-neck placoderms, make up about 60 per cent of known placoderm species.[^si] Armoured placoderms such as *Dunkleosteus* and lobe-finned fishes dominated the waters, while ray-finned fishes, sharks and tetrapods were scarce.[^sc]
 
-That changed at the end of the period. Sallan and Coates, in a 2010 analysis of the vertebrate fossil record, found that placoderms disappeared between the latest Devonian and the Carboniferous, and that ray-finned fishes rapidly replaced lobe-finned fishes as the dominant group, a shift that persists today.[^uc] The cause of the extinction is not known, and it remains unclear why abundant groups failed to recover while others spread.[^phys] The [Devonian essay](/palaeos/palaeozoic/devonian/) covers the extinctions, and [Tetrapods leave the water](/palaeos/vertebrates/tetrapods/) follows the lobe-finned lineage onto land.
+That changed at the end of the period. Sallan and Coates, in a 2010 analysis of over 1,250 taxa from 66 localities, identified the end-Devonian Hangenberg event as a bottleneck in vertebrate history. Tetrapods, ray-finned fishes and cartilaginous fishes, all scarce in the Devonian, diversified after it and dominated every later fauna.[^sc] The cause of the extinction is not known.[^phys] The [Devonian essay](/palaeos/palaeozoic/devonian/) covers the extinctions, and [Tetrapods leave the water](/palaeos/vertebrates/tetrapods/) follows the lobe-finned lineage onto land.
 
 [^king]: B. King, T. Qiao, M. S. Y. Lee, M. Zhu and J. A. Long, "Bayesian morphological clock methods resurrect placoderm monophyly and reveal rapid early evolution in jawed vertebrates", *Systematic Biology* 66 (2017), cited in the reference list of the [2022 *Nature* paper on early Silurian jawed fishes](https://link.springer.com/article/10.1038/s41586-022-05136-8).
 [^ebsco]: [Fossils of the earliest vertebrates](https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/fossils-earliest-vertebrates), EBSCO Research Starters.
@@ -41,7 +41,7 @@ That changed at the end of the period. Sallan and Coates, in a 2010 analysis of 
 [^cui]: X. Cui, M. Friedman, Y. Yu, Y. Zhu and M. Zhu, "Bony-fish-like scales in a Silurian maxillate placoderm", *Nature Communications* (2023), [doi:10.1038/s41467-023-43557-9](https://doi.org/10.1038/s41467-023-43557-9).
 [^plos]: [The (Now Older) Age of Fishes: new bony fish from the Silurian of China](https://theplosblog.plos.org/?p=16063), PLOS blog, on *Sparalepis* and *Guiyu*.
 [^si]: [Bony beginnings: the rise of vertebrate innovation in the Devonian](https://ocean.si.edu/through-time/bony-beginnings-rise-vertebrate-innovation-devonian), Smithsonian Ocean.
-[^uc]: [Prehistoric fish extinction paved the way for modern vertebrates](https://www.uchicagomedicine.org/forefront/news/2010/may/prehistoric-fish-extinction-paved-the-way-for-modern-vertebrates), University of Chicago Medicine (2010), on L. C. Sallan and M. I. Coates.
-[^phys]: [Prehistoric fish extinction paved the way for modern vertebrates](https://phys.org/news/2010-05-prehistoric-fish-extinction-paved-modern.pdf), Phys.org (2010).
+[^sc]: L. C. Sallan and M. I. Coates, "End-Devonian extinction and a bottleneck in the early evolution of modern jawed vertebrates", *PNAS* 107 (2010), 10131-10135, [PMC2890420](https://pmc.ncbi.nlm.nih.gov/articles/PMC2890420).
+[^phys]: [Prehistoric fish extinction paved the way for modern vertebrates](https://phys.org/news/2010-05-prehistoric-fish-extinction-paved-modern.pdf), Phys.org (2010), a press report on the same study; the authors say what triggered the extinction is unknown.
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*

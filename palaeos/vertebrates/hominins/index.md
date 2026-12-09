@@ -11,19 +11,19 @@ The human lineage is a bush, not a ladder. Our species was never alone for most 
 
 ## The first hominins
 
-The lineage leading to humans split from that of chimpanzees and bonobos somewhere between 4 and 7 million years ago.[^wiki] The earliest fossils argued by some to belong to the human lineage are *Sahelanthropus tchadensis* (about 7 million years) and *Orrorin tugenensis* (about 6 million), followed by *Ardipithecus* (5.5 to 4.4 million).[^wiki] *Sahelanthropus*, from Chad, may be the earliest known hominin.[^sn]
+The lineage leading to humans split from that of chimpanzees and bonobos somewhere between 4 and 7 million years ago.[^wiki] The earliest fossils argued by some to belong to the human lineage are *Sahelanthropus tchadensis* (about 7 million years) and *Orrorin tugenensis* (about 6 million), followed by *Ardipithecus* (5.5 to 4.4 million).[^wiki] *Sahelanthropus*, described in 2002 from Chad, is 6 to 7 million years old on the associated fauna.[^brunet] Its place is disputed: one palaeoanthropologist thought it might belong to *Ardipithecus*.[^brunetn]
 
 Later came *Australopithecus*. "Lucy", an *A. afarensis* from East Africa, lived about 3.2 million years ago.[^sn17] The first australopith found, the Taung Child, was named *A. africanus* in the 1920s and sparked the search for hominin fossils in Africa.[^sn]
 
 ## The genus *Homo*
 
-The genus *Homo* is evidenced by *H. habilis* over 2 million years ago.[^wiki] Our own species emerged in Africa about 300,000 years ago.[^sn] The oldest known *H. sapiens* fossils come from Jebel Irhoud in Morocco, where thermoluminescence gave an age of 315 ± 34 thousand years.[^hub] Two newer dating methods put the site between 254,000 and 349,000 years.[^csm] The fossils combine a modern face with a more primitive, longer and lower braincase.[^nhm]
+The genus *Homo* is evidenced by *H. habilis* over 2 million years ago.[^wiki] The oldest known *H. sapiens* fossils come from Jebel Irhoud in Morocco, where thermoluminescence gave an age of 315 ± 34 thousand years.[^hub] Two newer dating methods put the site between 254,000 and 349,000 years.[^csm] The fossils combine a modern face with a more primitive, longer and lower braincase.[^nhm]
 
 Whether Jebel Irhoud counts as *H. sapiens* at all is argued: one can widen the species definition to include it, or treat these people as on their way to modern humans.[^ng] Some researchers suspect that our species arose not in one place but across the whole continent, from a network of interconnected populations.[^sci]
 
 ## Not alone
 
-Other kinds of human survived into the time of our species. *Homo naledi* lived in South Africa about 300,000 years ago, and *H. floresiensis*, a one-metre-tall hominin, lived on the Indonesian island of Flores as recently as about 50,000 years ago.[^sn] Another species, *H. luzonensis*, was described from the Philippines.[^ng2]
+Other kinds of human survived into the time of our species. *Homo naledi* lived in South Africa between 236,000 and 335,000 years ago.[^dirks] *H. floresiensis*, a tiny hominin from the Indonesian island of Flores, was first reported in 2004 with dates as recent as about 18,000 years ago.[^brown] *H. luzonensis*, from Callao Cave in the Philippines, was described in 2019 from fossils dated to about 50,000 to 67,000 years ago.[^detroit]
 
 ## Meeting and mixing
 
@@ -39,7 +39,11 @@ Most of this work is recent and still changing. For the primary fossil databases
 [^nhm]: [Oldest known Homo sapiens fossils discovered in Morocco](https://www.nhm.ac.uk/discover/news/2017/june/oldest-known-homo-sapiens-fossils-discovered-in-morocco.html), Natural History Museum, London (2017).
 [^ng]: [Morocco early human fossils](https://www.nationalgeographic.com/history/article/morocco-early-human-fossils-anthropology-science), *National Geographic*.
 [^sci]: [Meet your ancient ancestors and relatives in Africa](https://the-scientist.com/infographics/infographic-meet-your-ancient-ancestors-and-relatives-in-africa-67880), *The Scientist*.
-[^ng2]: [Multiple lines of mysterious ancient humans interbred with us](https://www.nationalgeographic.com/science/article/enigmatic-human-relative-outlived-neanderthals), *National Geographic*, which also announces *H. luzonensis*.
+[^brunet]: M. Brunet et al., "A new hominid from the Upper Miocene of Chad, Central Africa", *Nature* 418 (2002), [nature.com](https://www.nature.com/articles/nature00879).
+[^brunetn]: ["Oldest member of human family found"](https://www.nature.com/news/2002/020711/full/news020708-12.html), *Nature* News (2002), quoting Tim White.
+[^dirks]: P. H. G. M. Dirks et al., "The age of *Homo naledi* and associated sediments in the Rising Star Cave, South Africa", *eLife* 6 (2017), [doi:10.7554/eLife.24231](https://doi.org/10.7554/eLife.24231).
+[^brown]: P. Brown et al., *Nature* 431 (2004), 1055-1061 and M. J. Morwood et al., *Nature* 431 (2004), 1087-1091, with dating summarised in [the Morwood abstract](https://www.nature.com/articles/nature02956.pdf).
+[^detroit]: F. Détroit et al., "A new species of *Homo* from the Late Pleistocene of the Philippines", *Nature* 568 (2019), 181-186, [doi:10.1038/s41586-019-1067-9](https://doi.org/10.1038/s41586-019-1067-9). The 50,000 to 67,000 year range is from the [CNRS summary](https://www.cnrs.fr/en/node/3752).
 [^wikib]: [Interbreeding between archaic and modern humans](https://www.wikipedia.org/wiki/Denisovan_admixture), Wikipedia.
 [^ng3]: Same *National Geographic* article as the note on *H. luzonensis*.
 [^sa]: [New DNA analysis shows ancient humans interbred with Denisovans](https://www.scientificamerican.com/article/denisovan-genome/), *Scientific American*.
