@@ -31,6 +31,13 @@ The Early Devonian Rhynie chert of Scotland preserves plants, animals and microb
 
 The origin of trees and forests in the Middle Devonian, 393 to 383 million years ago, was a turning point, with permanent changes to ecology, geochemical cycles, atmospheric carbon dioxide and climate.[^stein] The oldest forest identified worldwide is a mid-Givetian fossil soil at Cairo, New York, with root systems of *Archaeopteris*, which had a highly advanced root system comparable to modern seed plants, alongside the treefern-like *Eospermatopteris* known from Gilboa, New York.[^stein] See also [the Devonian](/palaeos/palaeozoic/devonian/). The great forests of the [Carboniferous](/palaeos/palaeozoic/carboniferous/) came next.
 
+## Land plant groups
+
+- [Lycopods](/palaeos/plants/lycopods/): club mosses and the scale trees of the coal swamps
+- [Ferns](/palaeos/plants/ferns/): an old line that mostly diversified after the flowering plants
+- [Gymnosperms](/palaeos/plants/gymnosperms/): the first seed plants
+- [Flowering plants](/palaeos/plants/angiosperms/): an origin still disputed
+
 [^su]: D. Su et al., "Large-scale phylogenomic analyses reveal the monophyly of bryophytes and Neoproterozoic origin of land plants", *Molecular Biology and Evolution* (2021), [PMC8321542](https://pmc.ncbi.nlm.nih.gov/articles/PMC8321542).
 [^morris]: J. L. Morris et al., "The timescale of early land plant evolution", *PNAS* 115 (10) (2018), E2274–E2283, [doi:10.1073/pnas.1719588115](https://doi.org/10.1073/pnas.1719588115).
 [^dur]: "Revisiting the great Ordovician diversification of land plants: recent data and perspectives", *Palaeogeography, Palaeoclimatology, Palaeoecology*, [Durham repository](https://durham-repository.worktribe.com/OutputFile/1277653).
