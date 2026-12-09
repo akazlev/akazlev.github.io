@@ -13,13 +13,13 @@ Flowering plants appear in great diversity in the Early Cretaceous.[^wiki] The p
 
 ## The molecular clocks
 
-Molecular-clock studies have repeatedly put the origin of flowering plants earlier than the fossils do, which implies a cryptic early history not documented in the record.[^qmul] One 2018 clock analysis found an early to mid-Cretaceous origin for the crown group, so plants may be older than the fossils suggest but not as old as some earlier clock estimates.[^qmul] A 2021 Bristol-led study argued the other way, that analyses of the fossil record which correct for incomplete sampling also support a pre-Cretaceous origin, with several families originating in the Jurassic.[^bristol][^nee]
+Molecular-clock studies have repeatedly put the origin of flowering plants earlier than the fossils do, which implies a cryptic early history not documented in the record.[^bm] A 2018 Bayesian analysis of 83 genes rejected a post-Jurassic origin, but found the cryptic history could be as long as 121 million years or as short as 23, and blamed false precision on both the clock and the purely fossil-based sides.[^bm] A 2021 analysis of the fossil record itself, corrected for incomplete sampling, also put the origin of several families in the Jurassic and rejected a Cretaceous origin for the group.[^nee] A reply by Budd and colleagues, so far a preprint, argues that this result conflicts with the known temporal distribution of angiosperm fossils.[^budd]
 
 ## Triassic and Jurassic claims
 
 Claims for older angiosperms exist. Angiosperm-like pollen from the Middle Triassic has been cited, and *Nanjinganthus* from the Early Jurassic of China has been argued to share several features found only in angiosperms.[^wiki] Herendeen and colleagues assessed the Triassic and Jurassic reports and concluded that none yet shows convincing evidence of angiosperms. Some are interesting but too poorly preserved, and many claimed features do not hold up.[^heren] They expect stem-group angiosperms may turn up in Jurassic or older rocks but have not found one, and they argue that the Early Cretaceous pattern, with pollen, small flower fossils and large fossils appearing in step, is hard to square with a long hidden history.[^heren]
 
-The Bristol authors, for their part, say Jurassic angiosperms are an expectation of their reading of the record and not an artefact of genome-based dates.[^bristol] The question is open. See [the Jurassic](/palaeos/mesozoic/jurassic/) and [the Triassic](/palaeos/mesozoic/triassic/).
+The question is open. See [the Jurassic](/palaeos/mesozoic/jurassic/) and [the Triassic](/palaeos/mesozoic/triassic/).
 
 ## Related
 
@@ -29,8 +29,8 @@ The rise of the flowering plants reshaped the older groups; see [Ferns](/palaeos
 [^wiki]: [Fossil history of flowering plants](https://en.wikipedia.org/wiki/Fossil_history_of_flowering_plants), Wikipedia.
 [^heren]: Herendeen, P. S. and others, "Palaeobotanical redux: revisiting the age of the angiosperms", *Nature Plants* (2017), [PDF](https://geo.au.dk/fileadmin/www.geo.au.dk/nyheder/2017/2017_Herendeen_et_al_Nature_Plants.pdf).
 [^ucmp]: [Anthophyta: Fossil Record](https://ucmp.berkeley.edu/anthophyta/anthophytafr.html), University of California Museum of Paleontology.
-[^qmul]: [Researchers unravel the time of origin of flowering plants](https://www.qmul.ac.uk/news/latest-news/2018/se/researchers-unravel-the-time-of-origin-of-flowering-plants.html), Queen Mary University of London press release (2018), on Barba-Montoya and others.
-[^bristol]: [New study unravels Darwin's abominable mystery](https://www.bristol.ac.uk/news/2021/january/jurassic-gap.html), University of Bristol press release (2021), on Silvestro and others, "Fossil data support a pre-Cretaceous origin of flowering plants", *Nature Ecology & Evolution*.
-[^nee]: Silvestro, D. and others, *Nature Ecology & Evolution* (2021), [doi:10.1038/s41559-020-01387-8](https://link.springer.com/10.1038/s41559-020-01387-8).
+[^bm]: J. Barba-Montoya, M. dos Reis, H. Schneider, P. C. J. Donoghue and Z. Yang, "Constraining uncertainty in the timescale of angiosperm evolution and the veracity of a Cretaceous Terrestrial Revolution", *New Phytologist* 218 (2018), 819–834, [doi:10.1111/nph.15011](https://doi.org/10.1111/nph.15011).
+[^budd]: G. E. Budd, R. P. Mann, J. A. Doyle, M. Coiro and J. Hilton, "Fossil data do not support a long pre-Cretaceous history of flowering plants", [bioRxiv preprint](https://www.biorxiv.org/content/biorxiv/early/2021/02/17/2021.02.16.431478.full.pdf) (2021).
+[^nee]: D. Silvestro and others, "Fossil data support a pre-Cretaceous origin of flowering plants", *Nature Ecology & Evolution* (2021), [doi:10.1038/s41559-020-01387-8](https://link.springer.com/10.1038/s41559-020-01387-8).
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
