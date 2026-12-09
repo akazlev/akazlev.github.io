@@ -27,7 +27,11 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 - [The Devonian and its extinctions](/palaeos/time/devonian/)
 - [The Carboniferous](/palaeos/time/carboniferous/)
 - [The Permian and the end-Permian extinction](/palaeos/time/permian/)
+- [The Triassic and its extinction](/palaeos/time/triassic/)
+- [The Jurassic](/palaeos/time/jurassic/)
 - [The end-Cretaceous extinction](/palaeos/time/cretaceous/)
+- [The Paleogene and the thermal maximum](/palaeos/time/paleogene/)
+- [The Quaternary](/palaeos/time/quaternary/)
 
 **Life**
 
