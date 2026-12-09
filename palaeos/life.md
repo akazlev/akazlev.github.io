@@ -10,6 +10,7 @@ The history of the major groups of organisms, told through their transitions and
 - [Prokaryotes](/palaeos/prokaryotes/): the oldest life and the oxygen revolution
 - [Protists](/palaeos/protists/): eukaryotes and the great merger
 - [Plants](/palaeos/plants/): the greening of the land
+- [Fungi](/palaeos/fungi/): Rhynie, mycorrhizas and *Prototaxites*
 - [Invertebrates](/palaeos/invertebrates/): animals without backbones
 - [Vertebrates](/palaeos/vertebrates/): from fishes to humans
 
