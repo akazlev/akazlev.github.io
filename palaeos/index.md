@@ -24,6 +24,7 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 - [The Ediacaran](/palaeos/time/ediacaran/)
 - [The Cambrian and its explosion](/palaeos/time/cambrian/)
 - [The Ordovician and its extinction](/palaeos/time/ordovician/)
+- [The Silurian](/palaeos/time/silurian/)
 - [The Devonian and its extinctions](/palaeos/time/devonian/)
 - [The Carboniferous](/palaeos/time/carboniferous/)
 - [The Permian and the end-Permian extinction](/palaeos/time/permian/)
@@ -31,6 +32,7 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 - [The Jurassic](/palaeos/time/jurassic/)
 - [The end-Cretaceous extinction](/palaeos/time/cretaceous/)
 - [The Paleogene and the thermal maximum](/palaeos/time/paleogene/)
+- [The Neogene](/palaeos/time/neogene/)
 - [The Quaternary](/palaeos/time/quaternary/)
 
 **Life**
@@ -44,6 +46,7 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 **How we know**
 
 - [Dating the past](/palaeos/how_we_know/dating.html)
+- [Why the fossil record is lumpy](/palaeos/how_we_know/fossils.html)
 
 **Links**
 
