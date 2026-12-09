@@ -20,10 +20,15 @@ External sources for the essays on this site. Each link was opened and checked o
 - [Open Tree of Life](https://tree.opentreeoflife.org/) (redirects to the [synthetic tree viewer](https://browse.opentreeoflife.org/opentree/argus)): a browsable synthetic phylogenetic tree of all life.
 - [Tree of Life Web Project](https://tolweb.org/): over 10,000 pages on biodiversity, traits and phylogeny, browsable from the root of life to individual species.
 
+## Methods
+
+- [Phylogenetics, the science of who's related to who](https://ucmp.berkeley.edu/IB181/VPL/Phylo/Phylo2.html): a University of California Museum of Paleontology lab chapter on cladistic vocabulary. See [Reading a family tree](/palaeos/how_we_know/cladistics.html).
+
 ## Specific stories
 
 - [The Burgess Shale](https://burgess-shale.rom.on.ca/): a Royal Ontario Museum and Parks Canada project on the fossil site in Yoho National Park, with pages on the fossils and on the Cambrian explosion. See [The Cambrian and its explosion](/palaeos/time/cambrian/).
 - [Understanding Evolution: Tiktaalik](https://evolution.berkeley.edu/evolibrary/news/060501_tiktaalik): the University of California Museum of Paleontology's account of the fossil, with updates to 2010. See [Tetrapods leave the water](/palaeos/life/tetrapods.html).
+- [Life of the Silurian](https://ucmp.berkeley.edu/silurian/silulife.html): the University of California Museum of Paleontology's overview of Silurian life, including the first land plants. See [The Silurian](/palaeos/time/silurian/).
 - [Wikipedia: Cambrian explosion](https://en.wikipedia.org/wiki/Cambrian_explosion), [Tiktaalik](https://en.wikipedia.org/wiki/Tiktaalik) and [Zachelmie trackways](https://en.wikipedia.org/wiki/Zachelmie_trackways): useful overviews, with references to the primary literature.
 
 ## Images
