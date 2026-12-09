@@ -27,7 +27,7 @@ What came next was the rise of cells with nuclei and mitochondria. See [Eukaryot
 
 [^cbs]: [Scientists may have found the oldest evidence of life on Earth](https://www.cbsnews.com/news/oldest-evidence-of-life-on-earth-possibly-found-australian-rocks), CBS News.
 [^allwood]: A. C. Allwood, M. R. Walter, B. S. Kamber, C. P. Marshall and I. W. Burch, "Stromatolite reef from the Early Archaean era of Australia", *Nature* 441 (2006), 714–718, [doi:10.1038/nature04764](https://doi.org/10.1038/nature04764). The authors describe the structures as of "probable biological origin"; the debate over biogenicity continues.
-[^nhm]: [The oldest evidence of life on Earth could help us discover ancient life on Mars](https://www.nhm.ac.uk/discover/news/2022/november/oldest-evidence-life-earth-could-help-discover-ancient-life-mars.html), Natural History Museum, London, on K. Hickman-Lewis et al., *Geology* 51 (2023), 33–38, [doi:10.1130/G50390.1](https://doi.org/10.1130/G50390.1).
+[^nhm]: K. Hickman-Lewis et al., *Geology* 51 (2023), 33–38, [doi:10.1130/G50390.1](https://doi.org/10.1130/G50390.1).
 [^gla]: Hickman-Lewis et al. (2023), as above, [eprints.gla.ac.uk](https://eprints.gla.ac.uk/285805/1/285805.pdf).
 [^nc]: Study of the 3.48 Ga Dresser Formation hot-spring setting, *Nature Communications* (2017), [doi:10.1038/ncomms15263](https://doi.org/10.1038/ncomms15263).
 [^betts]: H. C. Betts et al., "Integrated genomic and fossil evidence illuminates life's early evolution and eukaryote origin", *Nature Ecology & Evolution* 2 (2018), 1556–1562, [PMC6152910](https://pmc.ncbi.nlm.nih.gov/articles/PMC6152910).

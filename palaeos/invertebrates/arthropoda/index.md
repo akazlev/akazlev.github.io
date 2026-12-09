@@ -31,7 +31,7 @@ Whether arachnids form a single natural group is argued. Some phylogenomic analy
 
 ## Myriapods
 
-Myriapods (millipedes, centipedes and their relatives) have trace fossils from the Late Ordovician.[^pneu] The body-fossil record starts with *Pneumodesmus newmani*, a millipede from Cowie, Scotland, thought to be about 428 million years old and the oldest air-breathing land animal. A 2017 study dated zircons from volcanic ash above and below the specimen and found it about 14 million years younger, so it cannot be the original land breather.[^jsg] Other Silurian myriapod records, which include one of about 425 million years from Kerrera, mean that the claim of "oldest" is contested either way.[^pneu]
+Myriapods (millipedes, centipedes and their relatives) have trace fossils from the Late Ordovician.[^pneu] The body-fossil record starts with *Pneumodesmus newmani*, a millipede from Cowie, Scotland, thought to be about 428 million years old and the oldest air-breathing land animal. A 2017 study dated zircons from volcanic ash above and below the specimen and found it about 14 million years younger, so it cannot be the original land breather.[^jsg] Other Silurian myriapod records, which include one of about 425 million years from Kerrera, mean that the claim of "oldest" is contested either way.[^jsg]
 
 Where myriapods sit in the tree is also unsettled. Molecular trees tend to join myriapods with chelicerates, while morphology has traditionally joined them with hexapods; one fossil-rich analysis argues that the old myriapod–hexapod link is an artefact of convergence during terrestrialisation.[^legg]
 
@@ -43,7 +43,7 @@ Insects account for roughly half of the biodiversity on Earth, and over half of 
 
 The earliest fossil attributed to an insect is a pair of mandibles from the Rhynie chert of Scotland, *Rhyniognatha hirsti*.[^sr3] A 2004 study argued that it is the earliest true insect, with characters shared with winged insects, and concluded that insects originated in the Silurian.[^engel] That reading is contested. A later study using 3D imaging argued that *Rhyniognatha* could be an early centipede.[^haug] Another study cites definitive evidence of insects from the earliest Devonian, while noting that the early record is mysterious and almost all insect fossils come from the latest Carboniferous onward.[^misofclock]
 
-The earliest fossils of winged insects are mid-Carboniferous (latest Mississippian, 328 to 324 million years ago), but fossil-calibrated molecular clocks put their origin at 440 to 370 million years ago.[^schachat] A 2023 study argues that the early clock dates are probably an artefact of taxon sampling and the choice of fossil calibrations.[^schachat] The winged lineages (Pterygota) make up more than 99 per cent of all hexapod species.[^sr3] The relationships among the major winged groups, mayflies, dragonflies and winged insects that fold their wings, have been a debate for over a century, called the "Palaeoptera problem".[^eureka]
+The earliest fossils of winged insects are mid-Carboniferous (latest Mississippian, 328 to 324 million years ago), but fossil-calibrated molecular clocks put their origin at 440 to 370 million years ago.[^schachat] A 2023 study argues that the early clock dates are probably an artefact of taxon sampling and the choice of fossil calibrations.[^schachat] The winged lineages (Pterygota) make up more than 99 per cent of all hexapod species.[^sr3]
 
 ## Three invasions of land
 
@@ -67,7 +67,7 @@ Arthropods left the sea more than once. Arachnids, myriapods and hexapods each r
 [^waukesha]: Description of a scorpion from the Waukesha Biota, *Scientific Reports* (2019), [doi:10.1038/s41598-019-56010-z](https://doi.org/10.1038/s41598-019-56010-z).
 [^howard]: "Arachnid monophyly: morphological, palaeontological and molecular support for a single terrestrialization within Chelicerata", *Arthropod Structure & Development* 59 (2020), 100997, [ADS](https://ui.adsabs.harvard.edu/abs/2020ArtSD..5900997H).
 [^pneu]: [Pneumodesmus](https://en.wikipedia.org/wiki/Pneumodesmus), Wikipedia.
-[^jsg]: [Ancient animal thought to be first air breather on land loses claim to fame](https://www.jsg.utexas.edu/news/2017/07/ancient-animal-thought-to-be-first-air-breather-on-land-loses-claim-to-fame/), UT Jackson School of Geosciences (2017), on S. E. Suarez et al., "A U-Pb zircon age constraint on the oldest-recorded air-breathing land animal", *PLOS ONE* (2017), [doi:10.1371/journal.pone.0179262](https://doi.org/10.1371/journal.pone.0179262).
+[^jsg]: S. E. Suarez et al., "A U-Pb zircon age constraint on the oldest-recorded air-breathing land animal", *PLOS ONE* (2017), [doi:10.1371/journal.pone.0179262](https://doi.org/10.1371/journal.pone.0179262).
 [^legg]: D. A. Legg et al., *Nature Communications* 4 (2013), 2485, [nature.com](https://www.nature.com/articles/ncomms3485).
 [^gbe]: Study of pancrustacean relationships, *Genome Biology and Evolution* 11 (2019), 2055, [academic.oup.com](https://academic.oup.com/gbe/article/11/8/2055/5528088).
 [^pmc16]: Molecular analysis of Pancrustacea, [PMC1634985](https://pmc.ncbi.nlm.nih.gov/articles/PMC1634985).
@@ -79,7 +79,6 @@ Arthropods left the sea more than once. Arachnids, myriapods and hexapods each r
 [^sr3]: Same paper, full text, [doi:10.1038/srep38939](https://doi.org/10.1038/srep38939).
 [^engel]: M. S. Engel and D. A. Grimaldi, on *Rhyniognatha hirsti*, *Nature* 427 (2004), [doi:10.1038/nature02291](https://doi.org/10.1038/NATURE02291).
 [^haug]: Reinterpretation of *Rhyniognatha hirsti* with 3D imaging, [PMC5452959](https://pmc.ncbi.nlm.nih.gov/articles/PMC5452959).
-[^eureka]: [Genomic and fossil evidence sheds new light on the early evolution of winged insects](https://www.eurekalert.org/news-releases/1147350), Chinese Academy of Sciences, EurekAlert.
 [^front3]: Same *Frontiers in Genetics* paper as the chelicerate section, [frontiersin.org](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.00182/pdf).
 
 *New page. Prepared by Claude Sonnet 5.5 (Anthropic), sources checked; supervised by M Alan Kazlev.*
