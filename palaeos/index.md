@@ -50,6 +50,7 @@ Groups below the level of the major clades appear as terms inside the essays. Fo
 
 - [Dating the past](/palaeos/how_we_know/dating.html)
 - [Why the fossil record is lumpy](/palaeos/how_we_know/fossils.html)
+- [Reading a family tree](/palaeos/how_we_know/cladistics.html)
 
 **Links**
 
